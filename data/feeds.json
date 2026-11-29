@@ -1,7 +1,7 @@
 {
   "site": "Security News",
-  "lastUpdated": "2026-11-29T06:27:44.622507+00:00",
-  "totalArticles": 179,
+  "lastUpdated": "2026-11-29T20:09:06.211848+00:00",
+  "totalArticles": 178,
   "articles": [
     {
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -7535,93 +7535,6 @@
       ],
       "tags": [
         "Microsoft Message Center"
-      ]
-    },
-    {
-      "title": "What’s new in Microsoft Sentinel: October 2026",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/what-s-new-in-microsoft-sentinel-october-2026/ba-p/4568804",
-      "published": "2026-10-30T16:44:57+00:00",
-      "summary": "Welcome back to What's new in Microsoft Sentinel. In October, cross-tenant delegated access reaches general availability so you can run security operations across tenants with least privilege, the Advanced Security Information Model (ASIM) EmailEvent schema gives you one consistent structure for...",
-      "author": "vkokkengada",
-      "source": "Microsoft Sentinel",
-      "source_id": "sentinel",
-      "source_group": "TechCommunity",
-      "source_kind": "techcommunity",
-      "vendor": "Microsoft",
-      "source_category": "SIEM / SOAR",
-      "board_id": "microsoftsentinelblog",
-      "products": [
-        {
-          "id": "defender-xdr",
-          "name": "Microsoft Defender XDR",
-          "score": 11
-        },
-        {
-          "id": "sentinel",
-          "name": "Microsoft Sentinel",
-          "score": 10
-        },
-        {
-          "id": "security-copilot",
-          "name": "Microsoft Security Copilot",
-          "score": 5
-        }
-      ],
-      "tags": [
-        "Microsoft Defender XDR",
-        "Microsoft Sentinel",
-        "Microsoft Security Copilot"
-      ],
-      "body": "Welcome back to What's new in Microsoft Sentinel. In October, cross-tenant delegated access reaches general availability so you can run security operations across tenants with least privilege, the Advanced Security Information Model (ASIM) EmailEvent schema gives you one consistent structure for email events across sources, an SAP analytics rule helps you spot active use of custom apps with high or critical vulnerabilities, and Unified Data Management brings connectors, tables, and ingestion health together in the Microsoft Defender portal. Read on for the details, and don’t forget to register for our upcoming Microsoft Ignite conference below in additional resources. Sentinel innovations: Sentinel SIEM Sentinel data lake Sentinel SIEM Cross-tenant delegated access (Generally available) Cross-tenant delegated access in Defender lets you run security operations across tenants using the same governance relationship model as Microsoft Entra Tenant Governance. Whether you’re a managed security service provider (MSSP) or a central security team working across business units, regions, or subsidiaries, you sign in with your home-tenant account instead of maintaining local administrator or Microsoft Entra B2B guest accounts in every tenant. Delegated access also extends to Sentinel resources, with granular permissions assigned through Defender unified role-based access control (RBAC). Each governed tenant approves the relationship and decides exactly which roles and resource scopes to grant, while you keep access current by managing membership in your own security groups. This means you can scale cross-tenant security operations with least privilege and without separate access models for identity and security. Learn more. ASIM EmailEvent schema (Generally available) Email products often describe the same activity with different table names, fields, and values, which makes it harder to build detections and investigations that work consistently. The Advanced Security Information Model (ASIM) EmailEvent schema in Sentinel gives you a common structure for email delivery and inspection events across supported email data sources. EmailEvent normalizes the details you need to understand what happened to an email and why, including sender and recipient information, message subject, delivery location, URLs, file attachments, and email authentication results. This means you can write hunting queries, analytics rules, and workbooks against one consistent set of fields and...",
-      "links": [
-        {
-          "label": "Sentinel SIEM",
-          "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoftsentinelblog#community--1-siem"
-        },
-        {
-          "label": "Sentinel data lake",
-          "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoftsentinelblog#community--1-datalake"
-        },
-        {
-          "label": "Learn more.",
-          "url": "https://techcommunity.microsoft.com/blog/microsoftsentinelblog/expanded-cross-tenant-delegated-access-in-microsoft-defender-is-generally-availa/4565941"
-        },
-        {
-          "label": "Learn more about the EmailEvent schema",
-          "url": "https://learn.microsoft.com/en-us/azure/sentinel/normalization-schema-email"
-        },
-        {
-          "label": "deploy ASIM parsers",
-          "url": "https://aka.ms/DeployASIM"
-        },
-        {
-          "label": "Learn more.",
-          "url": "https://learn.microsoft.com/en-us/azure/sentinel/sap/sap-btp-security-content#sap-application-vulnerability-report-service-preview"
-        },
-        {
-          "label": "Learn more.",
-          "url": "https://techcommunity.microsoft.com/blog/microsoftsentinelblog/manage-all-your-microsoft-sentinel-data-in-one-place-with-unified-data-managemen/4565940"
-        },
-        {
-          "label": "Configure delegated access with governance relationships for multitenant organizations",
-          "url": "https://learn.microsoft.com/en-us/defender-xdr/governance-relationships"
-        },
-        {
-          "label": "Manage unified role-based access control in multitenant management",
-          "url": "https://learn.microsoft.com/en-us/defender-xdr/mto-urbac"
-        },
-        {
-          "label": "Create custom roles with Microsoft Defender unified RBAC",
-          "url": "https://learn.microsoft.com/en-us/defender-xdr/create-custom-rbac-roles"
-        },
-        {
-          "label": "Deploy the Microsoft Sentinel solution for SAP BTP",
-          "url": "https://learn.microsoft.com/en-us/azure/sentinel/sap/deploy-sap-btp-solution"
-        },
-        {
-          "label": "Manage data in Microsoft Sentinel and Defender",
-          "url": "https://learn.microsoft.com/azure/sentinel/manage-data-overview"
-        }
       ]
     }
   ]
