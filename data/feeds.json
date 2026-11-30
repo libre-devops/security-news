@@ -1,8 +1,75 @@
 {
   "site": "Security News",
-  "lastUpdated": "2026-11-29T20:09:06.211848+00:00",
-  "totalArticles": 178,
+  "lastUpdated": "2026-11-30T07:08:26.421867+00:00",
+  "totalArticles": 176,
   "articles": [
+    {
+      "title": "Defending against ARTEX with Microsoft Perception",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+      "published": "2026-11-29T18:15:41+00:00",
+      "summary": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog.",
+      "author": "Hari Pulapaka",
+      "source": "Microsoft Security Blog",
+      "source_id": "mssecurity",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Security Blog",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ],
+      "body": "In this article Protect against a threat playbookTwo articles, one playbookTry it In a matter of weeks, ARTEX went from an open-source GitHub project to a working attack tool. Built for autonomous AI penetration testing, the framework can plan and execute an attack loop with little human intervention: a planner agent chooses the next move, worker agents run tools like nmap, curl and Impacket, and the operation continues at machine speed. That rapid evolution has caught the attention of Microsoft Threat Intelligence. Our October report on Storm-0940 examined the actor’s use of ARTEX, and our in-product Microsoft Defender Threat Intelligence report is tracking its abuse by cybercriminals targeting the financial sector. Microsoft Perception is a multi-agent system that drives security outcomes, and it puts that intelligence to work. Through playbooks, Perception brings agents together to carry out security workflows. With the Protect against a threat playbook, you can pick the Defender article from the drop-down, and four Perception agents work the threat end to end. Threat Intelligence breaks down the article, then Recon checks whether you’re exposed, Detection Authoring builds the detections, and Posture Prioritization ranks what to fix first. With ARTEX the attacker moves at machine speed, and having a single action that goes from threat intelligence to detections and fixes, and can rerun on every new report, is hugely valuable. Microsoft threat intelligence is built in with Perception, but it isn’t the only intelligence you can use. As threats like ARTEX evolve, Perception can also act on third-party sources. For this post, we ran the same playbook against two sources: our in-product Microsoft Defender Activity Profile covering ARTEX abuse targeting the financial sector and a Wiz Research article covering ARTEX activity targeting IT and software vendors. A good threat article tells you what the attacker does. It can’t tell you whether you’re exposed or what to fix first and closing that gap is usually days of analyst work. With only the article as input, we evaluated how far Perception could take the analysis, from understanding the threat to identifying exposure and recommended actions. Everything ran in Microsoft’s internal simulation environment, built to reflect a typical enterprise setup. Because it is simulated, the findings below do not represent a real production deployment. Protect against a threat playbook From Microsoft Perception, we launched...",
+      "links": [
+        {
+          "label": "Protect against a threat playbook",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#protect-against-a-threat-playbook"
+        },
+        {
+          "label": "Two articles, one playbook",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#two-articles-one-playbook"
+        },
+        {
+          "label": "Try it",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#try-it"
+        },
+        {
+          "label": "October report on Storm-0940",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+        },
+        {
+          "label": "tracking its abuse by cybercriminals",
+          "url": "https://security.microsoft.com/threatanalytics3/26427224-e8dc-4a7c-808e-6456c300e164/overview"
+        },
+        {
+          "label": "Wiz Research article",
+          "url": "https://www.wiz.io/blog/artex-in-the-wild-storm-0940-expands-targeting-of-it-and-software-vendors"
+        },
+        {
+          "label": "here",
+          "url": "https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-overview"
+        },
+        {
+          "label": "get started",
+          "url": "https://www.microsoft.com/en-us/security/business/microsoft-perception-agentic-system"
+        },
+        {
+          "label": "Defending against ARTEX with Microsoft Perception",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/"
+        },
+        {
+          "label": "Microsoft Security Blog",
+          "url": "https://www.microsoft.com/en-us/security/blog"
+        }
+      ]
+    },
     {
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
@@ -6356,81 +6423,6 @@
       ]
     },
     {
-      "title": "Lessons from 59 Linux Kernel Bug Reports",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/11/lessons-from-59-linux-kernel-bug-reports/",
-      "published": "2026-11-11T16:55:00+00:00",
-      "summary": "Microsoft FORGE Lab researchers used codename MDASH to investigate Linux kernel vulnerabilities, resulting in 59 upstream bug reports, 33 assigned CVEs, and 38 merged fixes. The research includes eight demonstrated local root privilege-escalation exploits and examines the challenges of turning...",
-      "author": "Cen Zhang",
-      "source": "Microsoft Security Blog",
-      "source_id": "mssecurity",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Security Blog",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ],
-      "body": "In this article From scans to reportsSelected findingsClosing thoughts At Microsoft’s FORGE Lab, we used codename MDASH to scan a subset of Linux kernel subsystems from late May to mid-June 2026. One full-time researcher and one intern led this three-month effort, which has so far produced 59 public upstream reports and 33 assigned CVEs. We confirmed working root privilege-escalation exploits for eight of those CVEs, and fixes for 38 of our reports have been merged into mainline. Finding the bugs was only part of the work. The initial scans produced 26,502 raw findings in about two weeks, but turning those results into reproducible bugs, upstream reports, and patches took months of expert investigation and collaboration with Linux maintainers. In this post, we look back at how we went from thousands of potential findings to validated vulnerabilities and upstream fixes, and what we learned about scaling vulnerability discovery with AI. From scans to reports We focused on several core kernel subsystems, such as networking, filesystems, and security modules. Our selection criteria were straightforward: we picked security-sensitive components with no obvious dependence on specialized hardware, making QEMU-based validation simple and unified. Code scanning mainly used Sonnet 4.6 (71.1% of code-scanning tokens), GPT-5.4 (20.1%), and GPT-5.5 (7.1%). The codename MDASH scans produced 26,502 raw scan findings in about two weeks on two servers (64 cores/256 GB RAM and 32 cores/128 GB RAM), but turning that output into patches and reports took months of expert work. We filtered out low-confidence claims using codename MDASH’s confidence levels and separate fast screening agents we built, reducing the pool to 11,769 candidates. PoC-generating agents then attempted reproduction in QEMU, mainly using GPT-5.5 (77.3% of reproduction tokens), Opus 4.6 (13.2%), and GPT-5.5-cyber (9.4%). Experts then reviewed the 621 cases with PoC evidence to identify root causes, merge duplicates, and prepare upstream submissions. Figure 1 . Scan-to-report workflow. 26,502 raw findings → 11,769 screened candidates → 621 PoC-backed cases → 59 upstream reports. Where the 621 cases went Roughly one public upstream report landed from every ten PoC-backed cases: 59 reports from 621 cases (9.5%). Across those cases, the main reasons for not filing a separate new report were: 266 (42.8%) shared a root cause with another case, so one patch could fix them together. 163 (26.2%) were not reported...",
-      "links": [
-        {
-          "label": "From scans to reports",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#from-scans-to-reports"
-        },
-        {
-          "label": "Selected findings",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#selected-findings"
-        },
-        {
-          "label": "Closing thoughts",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#closing-thoughts"
-        },
-        {
-          "label": "Microsoft’s FORGE Lab",
-          "url": "https://forge-blog.github.io/posts/linux-kernel-3-month-lookback/"
-        },
-        {
-          "label": "59 public upstream reports",
-          "url": "https://lore.kernel.org/all/?q=mid%3A20261013051553.71887-1-cenzhang%40linux.microsoft.com+OR+mid%3A20261012215703.30592-1-cenzhang%40linux.microsoft.com+OR+mid%3A20260925024408.32143-1-cenzhang%40linux.microsoft.com+OR+mid%3A20260925015251.21168-1-cenzhang%40linux.microsoft.com+OR+mid%3A20260901183151.16648-1-cenzhang%40linux.microsoft.com+OR+mid%3A20260818164825.63967-1-blbllhy%40gmail.com+OR+mid%3A20260827051859.45511-1-blbllhy%40gmail.com+OR+mid%3A20260819145658.29872-1-blbllhy%40gmail.com+OR+mid%3A20260826154456.85974-1-blbllhy%40gmail.com+OR+mid%3A20260901182136.13745-1-cenzhang%40linux.microsoft.com+OR+mid%3A20260901180600.10394-1-cenzhang%40linux.microsoft.com+OR+mid%3A20260901175834.8557-1-cenzhang%40linux.microsoft.com+OR+mid%3A20260901174934.6275-1-cenzhang%40linux.microsoft.com+OR+mid%3A20260828041925.36758-1-blbllhy%40gmail.com+OR+mid%3A20260821182449.79785-2-blbllhy%40gmail.com+OR+mid%3A20260821182449.79785-3-blbllhy%40gmail.com+OR+mid%3A20260820200245.44312-1-blbllhy%40gmail.com+OR+mid%3A20260820010617.46851-1-blbllhy%40gmail.com+OR+mid%3A20260816035205.57966-1-blbllhy%40gmail.com+OR+mid%3A20260825052404.45665-3-blbllhy%40gmail.com+OR+mid%3A20260822045407.28983-1-blbllhy%40gmail.com+OR+mid%3A20260819014858.76707-1-blbllhy%40gmail.com+OR+mid%3A20260817013237.2797-1-blbllhy%40gmail.com+OR+mid%3A20260816173713.28998-1-blbllhy%40gmail.com+OR+mid%3A20260722193719.81157-1-blbllhy%40gmail.com+OR+mid%3A20260717210143.4734-1-blbllhy%40gmail.com+OR+mid%3A20260724164719.99563-1-blbllhy%40gmail.com+OR+mid%3A20260721143602.64677-1-blbllhy%40gmail.com+OR+mid%3A20260719232153.1405569-1-xmei5%40asu.edu+OR+mid%3A20260706212556.3199234-1-xmei5%40asu.edu+OR+mid%3A20260720204430.1886091-1-xmei5%40asu.edu+OR+mid%3A20260720223400.1939998-1-xmei5%40asu.edu+OR+mid%3A20260720034514.23053-1-blbllhy%40gmail.com+OR+mid%3A20260723000016.84091-1-blbllhy%40gmail.com+OR+mid%3A20260722223832.3524006-1-xmei5%40asu.edu+OR+mid%3A20260722004818.72310-1-blbllhy%40gmail.com+OR+mid%3A20260720155210.34229-1-blbllhy%40gmail.com+OR+mid%3A20260722002951.2614721-1-xmei5%40asu.e"
-        },
-        {
-          "label": "33 assigned CVEs",
-          "url": "https://github.com/microsoft/forge-lab/blob/main/blog/content/posts/linux-kernel-3-month-lookback/cves.txt"
-        },
-        {
-          "label": "first public report",
-          "url": "https://lore.kernel.org/all/20260627024023.2201160-1-xmei5@asu.edi/"
-        },
-        {
-          "label": "cls_u32 shift-out-of-bounds bug (CVE-2026-74544)",
-          "url": "https://lore.kernel.org/all/20260720034514.23053-1-blbllhy@gmail.com/"
-        },
-        {
-          "label": "64554",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-64554"
-        },
-        {
-          "label": "Use-after-free in bridged IPv6 fragmentation: a saved pointer into a packet was reused after the packet’s buffer was...",
-          "url": "https://lore.kernel.org/all/20260706232850.3333016-1-xmei5@asu.edu/"
-        },
-        {
-          "label": "64563",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-64563"
-        },
-        {
-          "label": "Use-after-free in hash-table walks: a walk resumed after the table was resized reused a pointer to a possibly freed...",
-          "url": "https://lore.kernel.org/all/CAB8m9Wh559e+=n8z51gB8DrbEyCc2mc0MgGjrRR6_VXBmU=2AQ@mail.gmail.com/"
-        }
-      ]
-    },
-    {
       "title": "NCSC scheme will help critical organisations test their cyber defences",
       "link": "https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences",
       "published": "2026-11-11T12:00:00+00:00",
@@ -7453,88 +7445,6 @@
           "label": "here",
           "url": "https://microsoft.github.io/purview/purview-classification-labeling-reference-architecture.html"
         }
-      ]
-    },
-    {
-      "title": "(Updated) General Availability: Microsoft Entra passkeys on Windows",
-      "link": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1282568",
-      "published": "2026-10-30T23:22:34.160000+00:00",
-      "summary": "Updated October 30, 2026: We have updated the timeline. Thank you for your patience.[Introduction]Microsoft Entra passkeys on Windows will soon be Generally Available, enabling phishing‑resistant, passwordless sign‑in to Microsoft Entra‑protected resources from Windows devices.The Public Preview of...",
-      "author": "Microsoft",
-      "source": "Microsoft 365 Message Center",
-      "source_id": "message_center",
-      "source_group": "Official Microsoft",
-      "source_kind": "graph",
-      "vendor": "Microsoft",
-      "source_category": "Service Announcements",
-      "board_id": null,
-      "message_id": "MC1282568",
-      "services": [
-        "Microsoft Entra"
-      ],
-      "body": "Updated October 30, 2026: We have updated the timeline. Thank you for your patience.[Introduction]Microsoft Entra passkeys on Windows will soon be Generally Available, enabling phishing‑resistant, passwordless sign‑in to Microsoft Entra‑protected resources from Windows devices.The Public Preview of this capability was previously announced in MC1247893.Users can create device‑bound passkeys stored in the Windows Hello container and authenticate using Windows Hello methods (face, fingerprint, or PIN). This expands passwordless authentication support to Windows devices that aren’t Microsoft Entra‑joined or registered, helping organizations strengthen security and reduce reliance on passwords across corporate‑managed, personal, and shared device scenarios.[When this will happen:]General Availability (Worldwide, GCC): We will begin rolling out in late April 2026 and expect to complete by mid‑June 2026.General Availability (GCC High, DoD): We will begin rolling out in early February 2027 (previously early October 2026) and expect to complete by late February 2027 (previously late October 2026)For Airgap: We will begin rolling out in early May 2027 and expect to complete by late May 2027.How this affects your organization:Who is affected:Organizations using Microsoft Entra ID with passkeys enabled in the Authentication Methods policy whose users sign in from Windows devices, including:Corporate‑managed PCsPersonal devicesShared devicesWhat will happen:With this General Availability release:Microsoft Entra passkeys on Windows will no longer require explicit opt‑in through Windows Hello AAGUID allow‑listing in a passkey (FIDO2) profile.This represents a change from Public Preview behavior, where administrators were required to explicitly allow Windows Hello AAGUIDs in a passkey profile for Microsoft Entra passkeys on Windows to function.If your passkey profile allows device‑bound, non‑attested passkeys:Users scoped to that profile will now be able to register and use Microsoft Entra passkeys on Windows by default without additional administrator configuration.As a result:Users in scope of passkey profiles that allow device‑bound, non‑attested passkeys may begin registering and using passkeys on Windows devices.If Conditional Access policies allow:Passkeys can be created and used on Windows devices that are not Microsoft Entra‑joined or registered, including personal or shared PCs.Each Windows device requires separate passkey registration per Entra account.Windows Hello for Business remains recommended for managed, Microsoft Entra‑joined or registered devices.Passkeys on Windows supplement unmanaged or shared device scenarios and do not support device sign‑in.Attestation is not currently supported for Microsoft Entra passkeys on Windows but is planned for a future update.What you can do to prepare:No action is required for most organizations.If you do not want users to register or use Microsoft Entra passkeys on Windows:Update the relevant passkey (FIDO2) profile to block Windows Hello AAGUIDs.Review existing passkey profiles that allow device‑bound, non‑attested passkeys.Add Windows Hello AAGUIDs to the block list in passkey profiles where passkey usage on Windows devices should not be permitted.Learn more: Enable Microsoft Entra passkey on Windows | Microsoft Learn (will be updated before GA rollout)[Compliance considerations:]Compliance areaExplanationDoes the change modify, interrupt, or disable Conditional Access policies?Existing Conditional Access policies continue to govern whether passkeys can be created or used on unmanaged Windows devices.Does the change include an admin control and can it be controlled through Entra ID group membership?Admins can control passkey availability through Authentication Methods policies and FIDO2 passkey profiles scoped to Microsoft Entra ID groups.Does the change allow a user to enable and disable the feature themselves?Users may register Microsoft Entra passkeys on Windows devices if permitted by administrator policy configuration.",
-      "links": [
-        {
-          "label": "Windows Hello AAGUIDs",
-          "url": "https://learn.microsoft.com/entra/identity/authentication/how-to-authentication-entra-passkeys-on-windows#supported-windows-hello-passkey-authenticator-attestation-guids-aaguids)"
-        }
-      ],
-      "products": [
-        {
-          "id": "message-center",
-          "name": "Microsoft Message Center",
-          "score": 10
-        }
-      ],
-      "tags": [
-        "Microsoft Message Center"
-      ]
-    },
-    {
-      "title": "(Update)Microsoft Entra ID: General Availability of passkey profiles and migration for existing Passkeys (FIDO2) tenants",
-      "link": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1221452",
-      "published": "2026-10-30T23:17:03.347000+00:00",
-      "summary": "Updated October 30, 2026: We have updated the timeline. Thank you for your patience.[Introduction]Starting in March 2026, Microsoft Entra ID will introduce passkey profiles and synced passkeys to General Availability (GA). This update allows administrators to opt in to a new passkey profiles...",
-      "author": "Microsoft",
-      "source": "Microsoft 365 Message Center",
-      "source_id": "message_center",
-      "source_group": "Official Microsoft",
-      "source_kind": "graph",
-      "vendor": "Microsoft",
-      "source_category": "Service Announcements",
-      "board_id": null,
-      "message_id": "MC1221452",
-      "services": [
-        "Microsoft Entra"
-      ],
-      "body": "Updated October 30, 2026: We have updated the timeline. Thank you for your patience.[Introduction]Starting in March 2026, Microsoft Entra ID will introduce passkey profiles and synced passkeys to General Availability (GA). This update allows administrators to opt in to a new passkey profiles experience that supports group-based passkey configurations and introduces a new passkeyType property.Important: Only tenants that already have Passkeys (FIDO2) enabled are affected by this update.The passkeyType property enables admins to configure:Device-bound passkeysSynced passkeysBothIf your tenant already has Passkeys (FIDO2) enabled and you do not opt in to passkey profiles during the initial rollout window, your tenant will be automatically migrated to the passkey profiles schema at the date range specified below. When this occurs:Existing Passkey (FIDO2) authentication method configurations will be moved into a Default passkey profile.The passkeyType value will be set based on the tenant’s current attestation settings. Synced passkeys will be enabled for tenants with attestation enforcement disabled.No new authentication methods are enabled as part of this migration.This migration also impacts Authentication methods registration campaign set to “Microsoft managed” state, which uses passkey configuration settings to determine which registration prompts are shown to users.Authentication Methods Registration Campaign changes (Microsoft-Managed Only)Tenants are impacted when all the following conditions are met:The Passkeys (FIDO2) authentication method policy is EnabledAuthentication methods registration campaign is set to “Microsoft managed” stateAllow self-service setup is EnabledTarget specific AAGUIDs is not selected (no AAGUID restrictions configured)The Authentication Methods Registration Campaign state is set to Microsoft-managedThe tenant has at least one user enabled for both synced passkeys and device‑bound passkeysOnly users who are enabled for both synced passkeys and device‑bound passkeys, with no passkey profile restrictions configured (i.e. attestation enforcement, AAGUID restrictions), will receive a passkey registration nudge during sign‑in.For these tenants, Microsoft-managed registration campaign settings will be updated after passkey profile automatic migration is complete. We will roll out changes incrementally to in-scope tenants according to the timeline outlined below.[When this will happen]Passkey profile and Synced passkeys General AvailabilityPublic cloud Worldwide, GCC: Rollout begins in early March 2026 and is expected to complete by late March 2026GCC High, DoD clouds: Rollout begins in early May 2026 and is expected to complete by late May 2026USNat, USSec: Rollout begins in early April 2027 (previously early October 2026) and is expected to complete by late April 2027 (previously late October 2026)Automatic migration for existing passkeys (FIDO2) enabled tenantsPublic cloud Worldwide, GCC: Rollout begins in early May 2026 and is expected to complete by late June 2026GCC High, DoD clouds: Rollout begins in early February 2027 (previously early October 2026) and is expected to complete by late February 2027 (previously late October 2026)USNat, USSec: Rollout begins in early May 2027 (previously early October 2026) and is expected to complete by late May 2027 (previously late October 2026)Authentication Methods registration campaign changes in Microsoft-Managed state (for in-scope tenants):Public cloud Worldwide, GCC: Rollout begins in early May 2026 and is expected to complete by late June 2026[How this affects your organization]Automatic migration for existing passkeys (FIDO2) enabled tenants What will happen:If you have not opted in to passkey profiles by your automatic enablement period, your tenant will be migrated to passkey profiles.Your existing Passkey (FIDO2) configurations will be migrated into a Default passkey profileNew passkeyType property will be auto-populatedIf enforce attestation is enabled, then device-bound allowedIf enforce attestation is disabled, then device-bound and synced allowedAny existing key restrictions will remain intactAny existing user targets will be assigned to the Default passkey profileAuthentication Methods registration campaign changes in Microsoft-Managed state (for in-scope tenants) What will happen:Microsoft-managed registration campaign settings will be updated:\"Targeted authentication method” will change from Microsoft Authenticator to “passkeys (FIDO2)”.“Days allowed to snooze” setting will change from 3days to “1 day”. This setting will no longer be configurable.“Limited number of snoozes” setting will change from Enabled to \"Disabled”. This setting will no longer be configurable.The default user targeting will be updated from voice call or text message users to all multifactor authentication (MFA) capable users.What is the end user impact:Once the above changes have taken effect, users targeted in the registration campaign will begin to receive passkey registration nudges during sign-in flows after they have completed multifactor authentication.[What you can do to prepare]If you want a configuration different from the migration defaults, review the timeline above and opt in to passkey profiles before your tenant’s automatic enablement window begins. Then configure the Default passkey profile’s passkeyType to your preferred values.We also recommend:Review your registration campaign configuration, especially if its set to Microsoft-managed. If you do not want registration campaign to target passkeys, you can:Switch the registration campaign state to Enabled and continue targeting Microsoft Authenticator, orSet the registration campaign state to Disabled.Update runbooks and help content so your help desk and end users understand any changes in passkey availability or behavior.Learn more:Enable passkeys for your organization - Microsoft Entra ID | Microsoft LearnHow to Enable Passkey (FIDO2) Profiles in Microsoft Entra...",
-      "links": [
-        {
-          "label": "Enable passkeys for your organization - Microsoft Entra ID | Microsoft Learn",
-          "url": "https://learn.microsoft.com/entra/identity/authentication/how-to-enable-passkey-fido2#enable-passkey-fido2-authentication-method"
-        },
-        {
-          "label": "How to Enable Passkey (FIDO2) Profiles in Microsoft Entra ID (preview) - Microsoft Entra ID | Microsoft Learn",
-          "url": "https://learn.microsoft.com/entra/identity/authentication/how-to-authentication-passkey-profiles"
-        },
-        {
-          "label": "How to Enable Synced Passkeys (FIDO2) in Microsoft Entra ID (preview) - Microsoft Entra ID | Microsoft Learn",
-          "url": "https://learn.microsoft.com/entra/identity/authentication/how-to-authentication-synced-passkeys"
-        },
-        {
-          "label": "Synced passkeys FAQ - Microsoft Entra ID | Microsoft Learn",
-          "url": "https://learn.microsoft.com/entra/identity/authentication/synced-passkey-faq"
-        }
-      ],
-      "products": [
-        {
-          "id": "message-center",
-          "name": "Microsoft Message Center",
-          "score": 10
-        }
-      ],
-      "tags": [
-        "Microsoft Message Center"
       ]
     }
   ]
