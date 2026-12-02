@@ -1,8 +1,485 @@
 {
   "site": "Security News",
-  "lastUpdated": "2026-12-01T01:28:26.716635+00:00",
-  "totalArticles": 177,
+  "lastUpdated": "2026-12-02T01:48:11.530665+00:00",
+  "totalArticles": 178,
   "articles": [
+    {
+      "title": "Threat actors use AI-assisted framework to target Linux systems",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+      "published": "2026-12-01T22:34:57+00:00",
+      "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog.",
+      "author": "Microsoft Security Research",
+      "source": "Microsoft Security Blog",
+      "source_id": "mssecurity",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Security Blog",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ],
+      "body": "In this article Inside the CyberStrikeAI-linked ISP intrusionEnterprise-data access within minutesSimilar operating patterns in seven other intrusionsWhy it mattersMitigation and protection guidance ReferencesLearn more Microsoft investigated an intrusion at an internet service provider where rapid, adaptive activity across Linux systems was consistent with AI-assisted orchestration. Microsoft also linked infrastructure used in the operation to an instance of CyberStrikeAI. About seven minutes after the first recovered command, the operation queried subscriber records; within 13 minutes, it uploaded PHP shells to three peer servers, and it later configured an internal relay after direct outbound connections failed. Endpoint telemetry confirms commands, processes, file operations, database queries, and specific transport events, and while Microsoft assesses that AI capabilities assisted portions of the operation, the evidence does not establish complete autonomy or a continuous end-to-end command-and-control session. Beyond the ISP intrusion, Microsoft has observed seven additional intrusions that share a common task-ID naming and shell command patterns along with high-tempo, iterative tradecraft. Microsoft assesses that these intrusions were driven by AI-enabled offensive tooling; however, Microsoft could not link them to a known AI console, and no shared infrastructure has been identified. Microsoft Defender for Endpoint generated relevant alerts during stages of the activity, with detection timing and coverage varying by incident. Organizations should contain suspicious application-origin shell activity promptly, rotate exposed credentials and tokens, and review downstream databases, identity systems, and altered application state. Validated Microsoft Defender XDR detections, indicators, and advanced hunting queries in this post can support investigation and response across the eight intrusions identified. Inside the CyberStrikeAI-linked ISP intrusion In the ISP intrusion, familiar techniques were combined within a short, observed time window. Through a custom PHP application, the operation inspected an initial Linux server, recovered database access material, and began querying subscriber records within minutes of the first command. It then uploaded PHP shells to several peer servers, deployed native executables, and established internal relay paths after direct outbound attempts failed. All of this happened within a few hours, from the first recovered...",
+      "links": [
+        {
+          "label": "Inside the CyberStrikeAI-linked ISP intrusion",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#inside-the-cyberstrikeai-linked-isp-intrusion"
+        },
+        {
+          "label": "Enterprise-data access within minutes",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#enterprise-data-access-within-minutes"
+        },
+        {
+          "label": "Similar operating patterns in seven other intrusions",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#similar-operating-patterns-in-seven-other-intrusions"
+        },
+        {
+          "label": "Why it matters",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#why-it-matters"
+        },
+        {
+          "label": "Mitigation and protection guidance",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#mitigation-and-protection-guidance"
+        },
+        {
+          "label": "References",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#references"
+        },
+        {
+          "label": "Learn more",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#learn-more"
+        },
+        {
+          "label": "Microsoft Defender for Endpoint",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/05/29/microsoft-is-named-a-leader-in-the-2026-gartner-magic-quadrant-for-endpoint-protection/"
+        },
+        {
+          "label": "deception",
+          "url": "https://learn.microsoft.com/security/zero-trust/adopt/prevent-reduce-business-damage-breach-infrastructure#create-honeypot-resources"
+        },
+        {
+          "label": "Microsoft Sentinel Deception",
+          "url": "https://github.com/Azure/Azure-Sentinel/tree/master/Solutions/HoneyTokens"
+        },
+        {
+          "label": "AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+        },
+        {
+          "label": "Threat actors use agentic AI tooling to find and abuse exposed secrets",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+      "published": "2026-12-01T17:00:00+00:00",
+      "summary": "​We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems. The post Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems appeared first on...",
+      "author": "Rob Lefferts",
+      "source": "Microsoft Security Blog",
+      "source_id": "mssecurity",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Security Blog",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ],
+      "body": "We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems. We believe this new report reflects an important shift in the market: security operations can no longer be treated as a collection of separate tools and workflows. To defend at AI speed, security operations and protection must work as one system. When attackers are using agents to automate execution at unprecedented speed and scale, thereby compressing the time between intrusion and impact, defenders need more than faster versions of traditional, linear security operations center (SOC) workflows. They need an integrated foundation where signals, context, and actions come together so people and AI agents can see, understand, and act across the environment. Integrated for defense On September 23, 2026, we announced the Integrated Security Operations Center (ISOC) in Microsoft Defender, with the goal of making a strong security foundation more accessible to security teams and simplifying the path to an agentic SOC. Explore integrated security operations in Microsoft Defender ISOC brings together comprehensive security information and event management (SIEM) capabilities and native threat protection across endpoints, identities, email and collaboration, software as a service (SaaS) applications, and cloud workloads. Exposure management, threat intelligence, security data, AI, and response operate from a shared foundation rather than across separate systems. This changes the starting point for security teams. Instead of stitching together tools, rebuilding context, and moving between consoles, practitioners can investigate, hunt, automate, manage cases, understand threats, and take action in one experience. Signals from Microsoft and third-party environments are enriched with threat intelligence and organizational context, helping teams understand not only what happened, but what it means for their environment and what to do next. Turning connected intelligence into continuous protection Integration matters most when it improves protection. ISOC connects detection, investigation, disruption, containment, remediation, and exposure insights in an integrated protection loop. What defenders learn during an investigation can strengthen protection before the next attack, while threat intelligence focuses the system on the threats that matter most. Attack disruption puts this integrated defense into action. By combining...",
+      "links": [
+        {
+          "label": "we announced",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/09/23/reimagining-the-soc-for-the-agentic-era-in-microsoft-defender/?msockid=0139329c3fb06e3a084e266d3e666fc6"
+        },
+        {
+          "label": "Microsoft Defender",
+          "url": "https://www.microsoft.com/en-us/security/business/microsoft-defender"
+        },
+        {
+          "label": "Explore integrated security operations in Microsoft Defender",
+          "url": "https://www.microsoft.com/en-us/security/business/solutions/integrated-security-operations-center"
+        },
+        {
+          "label": "Microsoft Perception",
+          "url": "https://www.microsoft.com/en-us/security/business/microsoft-perception-agentic-system"
+        },
+        {
+          "label": "Reimagining the SOC for the agentic era in Microsoft Defender",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/09/23/reimagining-the-soc-for-the-agentic-era-in-microsoft-defender/"
+        },
+        {
+          "label": "website",
+          "url": "https://www.microsoft.com/en-us/security/business"
+        },
+        {
+          "label": "Security blog",
+          "url": "https://www.microsoft.com/security/blog/"
+        },
+        {
+          "label": "Microsoft Security",
+          "url": "https://www.linkedin.com/showcase/microsoft-security/"
+        },
+        {
+          "label": "@MSFTSecurity",
+          "url": "https://twitter.com/@MSFTSecurity"
+        },
+        {
+          "label": "Angel Berrios",
+          "url": "https://www.gartner.com/analyst/b9c906bb7ca3"
+        },
+        {
+          "label": "Kevin Schmidt",
+          "url": "https://www.gartner.com/analyst/b9c800b97aa6"
+        },
+        {
+          "label": "Eric Ahlm",
+          "url": "https://www.gartner.com/analyst/bcc909b978"
+        }
+      ]
+    },
+    {
+      "title": "Sign in Improvements for Entra accounts using Authenticator App",
+      "link": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1574656",
+      "published": "2026-12-01T16:48:06.327000+00:00",
+      "summary": "[What and Why:]We're improving the sign-in experience on iOS for users setting up a new iPhone with restored Microsoft Authenticator account names. For work or school accounts, only account names are restored; Authenticator credentials are never restored. Clearer guidance will help users understand...",
+      "author": "Microsoft",
+      "source": "Microsoft 365 Message Center",
+      "source_id": "message_center",
+      "source_group": "Official Microsoft",
+      "source_kind": "graph",
+      "vendor": "Microsoft",
+      "source_category": "Service Announcements",
+      "board_id": null,
+      "message_id": "MC1574656",
+      "services": [
+        "Microsoft Entra"
+      ],
+      "body": "[What and Why:]We're improving the sign-in experience on iOS for users setting up a new iPhone with restored Microsoft Authenticator account names. For work or school accounts, only account names are restored; Authenticator credentials are never restored. Clearer guidance will help users understand how their old phone can help them sign in using their existing Authenticator credentials. This guidance supports sign-in to apps such as Microsoft Teams, Outlook, and third-party apps.[Rollout Schedule:]General Availability (Worldwide): We will begin rolling out early December 2026 and expect to complete by early December 2026.General Availability (GCC): We will begin rolling out early December 2026 and expect to complete by early December 2026.General Availability (GCC High): We will begin rolling out early December 2026 and expect to complete by early December 2026.General Availability (DoD): We will begin rolling out early December 2026 and expect to complete by early December 2026.[Impact on Your Organization:]When signing in to apps such as Microsoft Teams, Outlook, or third-party apps on their new iPhone, users may see a new \"Do you have your old phone?\" screen. In apps such as Teams, users begin by selecting an account from the account list. If only the account name has been restored in Authenticator and sign-in setup is incomplete, the new screen explains how Authenticator on their old phone can help them sign in on the new device, with Yes and No options.For users with a passkey on their old phone, additional guidance explains how to use it: choose the option to scan a QR code on the next screen, then scan the code with the old phone to continue signing in. The guidance also notes that users without a passkey will be able to try another way.This update applies to users signing in to apps such as Outlook/Teams or 3rd party apps and using Microsoft Authenticator credentials on iOS to sign in.[Action Required/Recommendations:]Consider updating your help-desk guidance and user communications to explain the new old-phone prompt. Encourage users moving to a new phone to keep their old phone available until they have completed setup and verified sign-in on the new device. Users who cannot complete sign-in should contact your organization's support team for help with available recovery options.[Compliance considerations:]No compliance considerations identified, review as appropriate for your organization.",
+      "links": [],
+      "products": [
+        {
+          "id": "message-center",
+          "name": "Microsoft Message Center",
+          "score": 10
+        }
+      ],
+      "tags": [
+        "Microsoft Message Center"
+      ]
+    },
+    {
+      "title": "Nextgen Healthcare Mirth Connect",
+      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "published": "2026-12-01T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected:...",
+      "author": "CISA",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "cisa_security",
+      "source_group": "Official CISA",
+      "source_kind": "rss",
+      "vendor": "CISA",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "cisa-advisories",
+          "name": "CISA Advisories",
+          "score": 6
+        }
+      ],
+      "tags": [
+        "CISA Advisories"
+      ],
+      "body": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: BridgeLink <26.3.1 (CVE-2026-128050, CVE-2026-128061, CVE-2026-128062) CVSS Vendor Equipment v3 9.8 Innovar Healthcare BridgeLink 3 Vulnerabilities Use of Default Credentials, Insufficiently Protected Credentials, Weak Password Requirements Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Nextgen Healthcare - United States BridgeLink - United States Open Integration Engine - Germany Vulnerabilities Expand All + CVE-2026-128050 If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network, and the Role Based Access Control extension (Mirth Connect only) is not installed or configured to limit API privileges. A potential attacker could login to that server with the default admin credentials and create channels that execute arbitrary scripts that will run on that local machine. Read More 3 Affected Products Nextgen Healthcare Mirth Connect <4.7.0 Product Status: known_affected Remediations MitigationNextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. MitigationUsers can download the latest official Docker image from the NextGen Healthcare customer portal. Innovar Healthcare BridgeLink <26.3.1 Product Status: known_affected Remediations Vendor fixIf users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. MitigationBridgeLink has addressed the issue in version 26.3.1 and later. Open Integration Engine Open Integration Engine <=4.6.0 Product Status: known_affected Remediations Vendor fixIf users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Vendor fixOpen Integration Engine recommends users update to version 4.6.1. Additional Metrics Relevant CWE: CWE-1392 Use of Default Credentials CVSS Version Base Score Base Severity Vector...",
+      "links": [
+        {
+          "label": "View CSAF",
+          "url": "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-335-01.json"
+        },
+        {
+          "label": "Expand All +",
+          "url": "https://www.cisa.gov/#"
+        },
+        {
+          "label": "CWE-1392 Use of Default Credentials",
+          "url": "https://cwe.mitre.org/data/definitions/1392.html"
+        },
+        {
+          "label": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "label": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "url": "https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "label": "View CVE Details",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-128050"
+        },
+        {
+          "label": "CWE-522 Insufficiently Protected Credentials",
+          "url": "https://cwe.mitre.org/data/definitions/522.html"
+        },
+        {
+          "label": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "label": "CVSS:4.0/AV:L/AC:H/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "url": "https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:L/AC:H/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "label": "View CVE Details",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-128061"
+        },
+        {
+          "label": "CWE-521 Weak Password Requirements",
+          "url": "https://cwe.mitre.org/data/definitions/521.html"
+        },
+        {
+          "label": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+        }
+      ]
+    },
+    {
+      "title": "OFFIS DCMTK (DICOM Toolkit)",
+      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "published": "2026-12-01T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4|<=3.7.0 (CVE-2026-125130,...",
+      "author": "CISA",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "cisa_security",
+      "source_group": "Official CISA",
+      "source_kind": "rss",
+      "vendor": "CISA",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "cisa-advisories",
+          "name": "CISA Advisories",
+          "score": 6
+        }
+      ],
+      "tags": [
+        "CISA Advisories"
+      ],
+      "body": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4|<=3.7.0 (CVE-2026-125130, CVE-2026-126500) CVSS Vendor Equipment v3 9.1 OFFIS DCMTK Toolkit 2 Vulnerabilities Missing Authorization, Partial String Comparison Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-125130 An unauthenticated attacker could delete stored objects from a read-only storage area and insert different objects in their place. Read More 1 Affected Product OFFIS DCMTK Toolkit >=3.5.4|<=3.7.0 Product Status: known_affected Remediations MitigationOFFIS DCMTK was notified of these vulnerabilities and has provided a fix. MitigationThe fix is included in the latest commits. Additional Metrics Relevant CWE: CWE-862 Missing Authorization CVSS Version Base Score Base Severity Vector String 3.1 9.1 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H 4.0 8.8 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-126500 Quota eviction selects the oldest study, then deletes every index record where the Study Instance UID of the study to be deleted is a textual prefix of the Study Instance UID used in that index record. Read More 2 Affected Products OFFIS DCMTK Toolkit >=3.5.4|<=3.7.0 Product Status: known_affected Remediations MitigationOFFIS DCMTK was notified of these vulnerabilities and has provided a fix. MitigationThe fix is included in the latest commits. OFFIS DCMTK Toolkit >=3.5.4|<=3.7.0 Product Status: known_affected Remediations MitigationOFFIS DCMTK was notified of these vulnerabilities and has provided a fix. MitigationThe fix is included in the latest commits. Additional Metrics Relevant CWE: CWE-187 Partial String Comparison CVSS Version Base Score Base Severity Vector String 3.1 5.9 MEDIUM CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:L 4.0 6 MEDIUM CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N View CVE Details Acknowledgments Abhinav Agarwal reported these vulnerabilities to CISA Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or...",
+      "links": [
+        {
+          "label": "View CSAF",
+          "url": "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-335-02.json"
+        },
+        {
+          "label": "Expand All +",
+          "url": "https://www.cisa.gov/#"
+        },
+        {
+          "label": "CWE-862 Missing Authorization",
+          "url": "https://cwe.mitre.org/data/definitions/862.html"
+        },
+        {
+          "label": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H"
+        },
+        {
+          "label": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "url": "https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "label": "View CVE Details",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-125130"
+        },
+        {
+          "label": "CWE-187 Partial String Comparison",
+          "url": "https://cwe.mitre.org/data/definitions/187.html"
+        },
+        {
+          "label": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:L",
+          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:L"
+        },
+        {
+          "label": "CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N",
+          "url": "https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N"
+        },
+        {
+          "label": "View CVE Details",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-126500"
+        },
+        {
+          "label": "not accessible from the internet",
+          "url": "https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01"
+        },
+        {
+          "label": "control systems security recommended practices",
+          "url": "https://www.cisa.gov/resources-tools/resources/ics-recommended-practices"
+        }
+      ]
+    },
+    {
+      "title": "WAGO OS Linux",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+      "published": "2026-12-01T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WAGO OS Linux are...",
+      "author": "CISA",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "cisa_security",
+      "source_group": "Official CISA",
+      "source_kind": "rss",
+      "vendor": "CISA",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "cisa-advisories",
+          "name": "CISA Advisories",
+          "score": 6
+        }
+      ],
+      "tags": [
+        "CISA Advisories"
+      ],
+      "body": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WAGO OS Linux are affected: custom wago_os_linux <4.10.0 (70) installed on CC100 0751-9x01 (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on Edge Controller 0752-8303-8000-0002 (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on PFC100 G2 0750-811x-xxxx-xxxx (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on PFC200 G2 0750-821x-xxx-xxx (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on TP600 0762-420x-8000-000x, 0762-430x-8000-000x, 0762-520x-8000-000x, 0762-530x-8000-000x, 0762-620x-8000-000x, 0762-630x-8000-000x (CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on WP400 0762-340x (CVE-2026-80466, CVE-2026-88850) wago_os_linux <4.10.0 (FW32) installed on CC100 0751-9x01 (CVE-2026-80466, CVE-2026-88850) wago_os_linux <4.10.0 (FW32) installed on Edge Controller 0752-8303-8000-0002 (CVE-2026-80466, CVE-2026-88850) wago_os_linux <4.10.0 (FW32) installed on PFC100 G2 0750-811x-xxxx-xxxx (CVE-2026-80466, CVE-2026-88850) wago_os_linux <4.10.0 (FW32) installed on PFC200 G2 0750-821x-xxx-xxx (CVE-2026-80466, CVE-2026-88850) wago_os_linux <4.10.0 (FW32) installed on TP600 0762-420x-8000-000x, 0762-430x-8000-000x, 0762-520x-8000-000x, 0762-530x-8000-000x, 0762-620x-8000-000x, 0762-630x-8000-000x (CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850, CVE-2026-80466, CVE-2026-88850) wago_os_linux <4.10.0 (FW32) installed on WP400 0762-340x (CVE-2026-80466, CVE-2026-88850) CVSS Vendor Equipment v3 8.8 WAGO custom wago_os_linux <4.10.0 (70) installed on CC100 2 Vulnerabilities Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection'), Missing Authorization Background Critical Infrastructure Sectors: Chemical, Critical Manufacturing, Commercial Facilities, Energy, Transportation Systems, Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company...",
+      "links": [
+        {
+          "label": "View CSAF",
+          "url": "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-335-01.json"
+        },
+        {
+          "label": "Expand All +",
+          "url": "https://www.cisa.gov/#"
+        },
+        {
+          "label": "CWE-78 Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+          "url": "https://cwe.mitre.org/data/definitions/78.html"
+        },
+        {
+          "label": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "label": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "url": "https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "label": "View CVE Details",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-80466"
+        },
+        {
+          "label": "CWE-862 Missing Authorization",
+          "url": "https://cwe.mitre.org/data/definitions/862.html"
+        },
+        {
+          "label": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H"
+        },
+        {
+          "label": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "url": "https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "label": "View CVE Details",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-88850"
+        },
+        {
+          "label": "not accessible from the internet",
+          "url": "https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01"
+        },
+        {
+          "label": "control systems security recommended practices",
+          "url": "https://www.cisa.gov/resources-tools/resources/ics-recommended-practices"
+        }
+      ]
+    },
+    {
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "link": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "published": "2026-12-01T12:00:00+00:00",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "author": "",
+      "source": "NCSC Security Feed",
+      "source_id": "ncsc_security",
+      "source_group": "Official NCSC",
+      "source_kind": "rss",
+      "vendor": "NCSC",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "ncsc-guidance",
+          "name": "NCSC Guidance",
+          "score": 6
+        }
+      ],
+      "tags": [
+        "NCSC Guidance"
+      ]
+    },
+    {
+      "title": "NCSC statement on recent post-quantum cryptography research",
+      "link": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "published": "2026-12-01T12:00:00+00:00",
+      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+      "author": "",
+      "source": "NCSC Security Feed",
+      "source_id": "ncsc_security",
+      "source_group": "Official NCSC",
+      "source_kind": "rss",
+      "vendor": "NCSC",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "ncsc-guidance",
+          "name": "NCSC Guidance",
+          "score": 6
+        }
+      ],
+      "tags": [
+        "NCSC Guidance"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-87564: Type confusion in V8",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87564",
+      "published": "2026-12-01T09:30:30+00:00",
+      "summary": "Information published.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
     {
       "title": "Microsoft Entra: Strengthening Seamless SSO security with Kerberos channel binding",
       "link": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1574657",
@@ -27,36 +504,6 @@
           "url": "https://learn.microsoft.com/entra/identity/authentication/kerberos-channel-binding"
         }
       ],
-      "products": [
-        {
-          "id": "message-center",
-          "name": "Microsoft Message Center",
-          "score": 10
-        }
-      ],
-      "tags": [
-        "Microsoft Message Center"
-      ]
-    },
-    {
-      "title": "Sign in Improvements for Entra accounts using Authenticator App",
-      "link": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1574656",
-      "published": "2026-12-01T01:04:08.430000+00:00",
-      "summary": "[What and Why:]We're improving the sign-in experience on iOS for users setting up a new iPhone with restored Microsoft Authenticator account names. For work or school accounts, only account names are restored; Authenticator credentials are never restored. Clearer guidance will help users understand...",
-      "author": "Microsoft",
-      "source": "Microsoft 365 Message Center",
-      "source_id": "message_center",
-      "source_group": "Official Microsoft",
-      "source_kind": "graph",
-      "vendor": "Microsoft",
-      "source_category": "Service Announcements",
-      "board_id": null,
-      "message_id": "MC1574656",
-      "services": [
-        "Microsoft Entra"
-      ],
-      "body": "[What and Why:]We're improving the sign-in experience on iOS for users setting up a new iPhone with restored Microsoft Authenticator account names. For work or school accounts, only account names are restored; Authenticator credentials are never restored. Clearer guidance will help users understand how their old phone can help them sign in using their existing Authenticator credentials. This guidance supports sign-in to apps such as Microsoft Teams, Outlook, and third-party apps.[Rollout Schedule:]General Availability (Worldwide): We will begin rolling out early December 2026 and expect to complete by early December 2026.General Availability (GCC): We will begin rolling out early December 2026 and expect to complete by early December 2026.General Availability (GCC High): We will begin rolling out early December 2026 and expect to complete by early December 2026.General Availability (DoD): We will begin rolling out early December 2026 and expect to complete by early December 2026.[Impact on Your Organization:]When signing in to apps such as Microsoft Teams, Outlook, or third-party apps on their new iPhone, users may see a new \"Do you have your old phone?\" screen. In apps such as Teams, users begin by selecting an account from the account list. If only the account name has been restored in Authenticator and sign-in setup is incomplete, the new screen explains how Authenticator on their old phone can help them sign in on the new device, with Yes and No options.For users with a passkey on their old phone, additional guidance explains how to use it: choose the option to scan a QR code on the next screen, then scan the code with the old phone to continue signing in. The guidance also notes that users without a passkey will be able to try another way.This update applies to users signing in to apps such as Outlook/Teams or 3rd party apps and using Microsoft Authenticator credentials on iOS to sign in.[Action Required/Recommendations:]Consider updating your help-desk guidance and user communications to explain the new old-phone prompt. Encourage users moving to a new phone to keep their old phone available until they have completed setup and verified sign-in on the new device. Users who cannot complete sign-in should contact your organization's support team for help with available recovery options.[Compliance considerations:]No compliance considerations identified, review as appropriate for your organization.",
-      "links": [],
       "products": [
         {
           "id": "message-center",
@@ -1541,15 +1988,15 @@
         },
         {
           "label": "Storm-0940",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/"
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
         },
         {
           "label": "Storm-3358",
           "url": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/"
         },
         {
-          "label": "Microsoft Perception",
-          "url": "https://www.microsoft.com/security/business/microsoft-perception-agentic-system"
+          "label": "Onyx Sleet",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/"
         }
       ]
     },
@@ -1700,6 +2147,136 @@
         {
           "label": "Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk",
           "url": "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
+        }
+      ]
+    },
+    {
+      "title": "CVE-2026-135614 - Sensitive data redaction bypass in the troubleshooting tool in Amazon ECS MCP Server",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-200-aws/",
+      "published": "2026-11-24T19:27:19+00:00",
+      "summary": "Bulletin ID: 2026-200-AWS Publication Date: 11/24/2026 11:00 AM PST Description: Amazon ECS MCP Server is an open-source Model Context Protocol server that lets AI agents and assistants manage and troubleshoot Amazon ECS workloads using the operator's AWS credentials. We identified CVE-2026-135614,...",
+      "author": "aws@amazon.com",
+      "source": "AWS Security Bulletins",
+      "source_id": "aws_security",
+      "source_group": "Official AWS",
+      "source_kind": "rss",
+      "vendor": "AWS",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "aws-security",
+          "name": "AWS Security",
+          "score": 9
+        },
+        {
+          "id": "ai-security",
+          "name": "AI Security",
+          "score": 4
+        }
+      ],
+      "tags": [
+        "AWS Security",
+        "AI Security"
+      ],
+      "body": "Bulletin ID: 2026-200-AWS Publication Date: 11/24/2026 11:00 AM PST Description: Amazon ECS MCP Server is an open-source Model Context Protocol server that lets AI agents and assistants manage and troubleshoot Amazon ECS workloads using the operator's AWS credentials. We identified CVE-2026-135614, an issue in the troubleshooting tool of the Amazon ECS MCP Server (awslabs.ecs-mcp-server) before 0.1.36. With the sensitive data setting at its default, the troubleshooting tool returned container environment variable values and secret references from ECS task definitions without the redaction the setting is intended to apply. This might allow a remote actor who can influence the agent's input, for example through prompt injection, to obtain those values. Impacted versions: < 0.1.36 Refer to the article for the most up-to-date and complete information.",
+      "links": [
+        {
+          "label": "Refer to the article",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-200-aws/"
+        }
+      ]
+    },
+    {
+      "title": "CVE-2026-135414 - Server-side request forgery in snapshot repository registration in Amazon OpenSearch Service",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-201-aws/",
+      "published": "2026-11-24T19:27:19+00:00",
+      "summary": "Bulletin ID: 2026-201-AWS Publication Date: 11/24/2026 11:15 AM PST Description: Amazon OpenSearch Service is a managed service for deploying, operating, and scaling OpenSearch clusters in the AWS Cloud. We identified CVE-2026-135414, an issue in snapshot repository registration in Amazon...",
+      "author": "aws@amazon.com",
+      "source": "AWS Security Bulletins",
+      "source_id": "aws_security",
+      "source_group": "Official AWS",
+      "source_kind": "rss",
+      "vendor": "AWS",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "aws-security",
+          "name": "AWS Security",
+          "score": 9
+        }
+      ],
+      "tags": [
+        "AWS Security"
+      ],
+      "body": "Bulletin ID: 2026-201-AWS Publication Date: 11/24/2026 11:15 AM PST Description: Amazon OpenSearch Service is a managed service for deploying, operating, and scaling OpenSearch clusters in the AWS Cloud. We identified CVE-2026-135414, an issue in snapshot repository registration in Amazon OpenSearch Service. A user with snapshot management permissions on a domain could set a repository endpoint that caused the domain's service-operated nodes to send requests to network destinations that the user specified. This issue is addressed in service software R20260720. We recommend that customers update their domains to R20260720 or later. Impacted versions: Amazon OpenSearch Service service software before R20260720 Refer to the article for the most up-to-date and complete information.",
+      "links": [
+        {
+          "label": "Refer to the article",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-201-aws/"
+        }
+      ]
+    },
+    {
+      "title": "CVE-2026-134066 - Query injection via schema-derived identifiers in Graph Explorer",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-199-aws/",
+      "published": "2026-11-24T18:44:47+00:00",
+      "summary": "Bulletin ID: 2026-199-AWS Publication Date: 11/24/2026 10:30 AM PST Description: Graph Explorer is an open-source tool for browsing and searching graph data, which customers self-host against Amazon Neptune or other graph databases. We identified CVE-2026-134066, an issue in the query construction...",
+      "author": "aws@amazon.com",
+      "source": "AWS Security Bulletins",
+      "source_id": "aws_security",
+      "source_group": "Official AWS",
+      "source_kind": "rss",
+      "vendor": "AWS",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "aws-security",
+          "name": "AWS Security",
+          "score": 9
+        }
+      ],
+      "tags": [
+        "AWS Security"
+      ],
+      "body": "Bulletin ID: 2026-199-AWS Publication Date: 11/24/2026 10:30 AM PST Description: Graph Explorer is an open-source tool for browsing and searching graph data, which customers self-host against Amazon Neptune or other graph databases. We identified CVE-2026-134066, an issue in the query construction of Graph Explorer before version 3.2.1. Graph Explorer inserted property keys and labels read from the connected graph database into Gremlin, openCypher and SPARQL query text without escaping. A user with write access to the connected graph database could create a crafted property key or label that, when another user performs a search, causes Graph Explorer to run unintended query logic that accesses and modifies data in that database with Graph Explorer's privileges. On Amazon Neptune, the SPARQL path is not affected. Impacted versions: < 3.2.1 Refer to the article for the most up-to-date and complete information.",
+      "links": [
+        {
+          "label": "Refer to the article",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-199-aws/"
+        }
+      ]
+    },
+    {
+      "title": "CVE-2026-134068 - Stack-based buffer overflow in replication origin name parsing in AWS pgactive",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-198-aws/",
+      "published": "2026-11-24T18:09:02+00:00",
+      "summary": "Bulletin ID: 2026-198-AWS Publication Date: 11/24/2026 10:00 AM PST Description: pgactive is an open source PostgreSQL extension from AWS that provides active-active replication between PostgreSQL databases. We identified CVE-2026-134068, an issue in the replication origin name parsing component of...",
+      "author": "aws@amazon.com",
+      "source": "AWS Security Bulletins",
+      "source_id": "aws_security",
+      "source_group": "Official AWS",
+      "source_kind": "rss",
+      "vendor": "AWS",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "aws-security",
+          "name": "AWS Security",
+          "score": 9
+        }
+      ],
+      "tags": [
+        "AWS Security"
+      ],
+      "body": "Bulletin ID: 2026-198-AWS Publication Date: 11/24/2026 10:00 AM PST Description: pgactive is an open source PostgreSQL extension from AWS that provides active-active replication between PostgreSQL databases. We identified CVE-2026-134068, an issue in the replication origin name parsing component of pgactive. Under certain circumstances, an authenticated database user with specific privileges might be able to execute arbitrary operating system commands as the database operating system user. Impacted versions: >= 2.1.0 AND < 2.1.10 Refer to the article for the most up-to-date and complete information.",
+      "links": [
+        {
+          "label": "Refer to the article",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-198-aws/"
         }
       ]
     },
@@ -1980,10 +2557,10 @@
       ]
     },
     {
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
-      "link": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "link": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
       "published": "2026-11-24T12:00:00+00:00",
-      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
       "author": "",
       "source": "NCSC Security Feed",
       "source_id": "ncsc_security",
@@ -2004,10 +2581,10 @@
       ]
     },
     {
-      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
-      "link": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "link": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "published": "2026-11-24T12:00:00+00:00",
-      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
       "author": "",
       "source": "NCSC Security Feed",
       "source_id": "ncsc_security",
@@ -4049,58 +4626,6 @@
       ]
     },
     {
-      "title": "Microsoft Purview: Endpoint Data Loss Prevention-Protect sensitive data across agent-to-human and agent-to-tool interactions with expanded DLP controls across local agents",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=577862",
-      "published": "2026-11-17T19:05:12+00:00",
-      "summary": "Microsoft Purview Data Loss Prevention (DLP) now expands inline protection to supported local AI agents, helping safeguard sensitive data across human-to-agent and agent-to-tool interactions. Organizations can apply DLP policies to prompts, files, and tool interactions to block policy-violating...",
-      "author": "Microsoft",
-      "source": "Microsoft 365 Roadmap",
-      "source_id": "m365_roadmap",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Roadmap",
-      "board_id": null,
-      "products": [
-        {
-          "id": "purview",
-          "name": "Microsoft Purview",
-          "score": 11
-        }
-      ],
-      "tags": [
-        "Microsoft Purview"
-      ],
-      "body": "Microsoft Purview Data Loss Prevention (DLP) now expands inline protection to supported local AI agents, helping safeguard sensitive data across human-to-agent and agent-to-tool interactions. Organizations can apply DLP policies to prompts, files, and tool interactions to block policy-violating data movement at supported interaction points. These controls help prevent sensitive data exposure as AI agents access enterprise information and act on users’ behalf.GA date: March CY2027Preview date: January CY2027",
-      "links": []
-    },
-    {
-      "title": "Microsoft Purview: Endpoint Data Loss Prevention-Extend Purview data security to the network layer through integration with Azure Firewall",
-      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=577828",
-      "published": "2026-11-17T18:36:41+00:00",
-      "summary": "Microsoft Purview extends data security controls to the network layer through integration with Azure Firewall, helping organizations detect and protect sensitive data in supported network traffic, including text, files, and AI interactions. Organizations are able to enforce DLP policies on traffic...",
-      "author": "Microsoft",
-      "source": "Microsoft 365 Roadmap",
-      "source_id": "m365_roadmap",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Roadmap",
-      "board_id": null,
-      "products": [
-        {
-          "id": "purview",
-          "name": "Microsoft Purview",
-          "score": 11
-        }
-      ],
-      "tags": [
-        "Microsoft Purview"
-      ],
-      "body": "Microsoft Purview extends data security controls to the network layer through integration with Azure Firewall, helping organizations detect and protect sensitive data in supported network traffic, including text, files, and AI interactions. Organizations are able to enforce DLP policies on traffic from servers, virtual machines, and other endpoints, including traffic generated by background services and automated workloads. These controls help prevent unauthorized sharing with cloud applications through browsers, applications, and APIs. The integration will also provide activity signals to Microsoft Purview Insider Risk Management to help identify risky user behavior, with alert management and investigation supported across Microsoft Purview and Microsoft Defender.GA date: March CY2027Preview date: November CY2026",
-      "links": []
-    },
-    {
       "title": "Ignite 2026: Building the frontier ecosystem",
       "link": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/",
       "published": "2026-11-17T18:36:03+00:00",
@@ -4482,313 +5007,6 @@
       ]
     },
     {
-      "title": "Critical Java Vulnerability Requires Immediate Patching",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
-      "published": "2026-11-17T12:00:00+00:00",
-      "summary": "Purpose CISA strongly urges organizations to immediately patch the recently disclosed Oracle Java vulnerability CVE-2026-114938. This critical memory-corruption vulnerability, known as “Java4Shell,” affects the Base64 decoder of the x86-64 HotSpot Java Virtual Machine (JVM), which is part of the...",
-      "author": "CISA",
-      "source": "CISA Cybersecurity Advisories",
-      "source_id": "cisa_security",
-      "source_group": "Official CISA",
-      "source_kind": "rss",
-      "vendor": "CISA",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "cisa-advisories",
-          "name": "CISA Advisories",
-          "score": 6
-        }
-      ],
-      "tags": [
-        "CISA Advisories"
-      ],
-      "body": "Purpose CISA strongly urges organizations to immediately patch the recently disclosed Oracle Java vulnerability CVE-2026-114938. This critical memory-corruption vulnerability, known as “Java4Shell,” affects the Base64 decoder of the x86-64 HotSpot Java Virtual Machine (JVM), which is part of the Java Development Kit (JDK). Specially crafted Base64 input could crash the JVM and allow for unauthenticated remote code execution. Actions to take CISA urges organizations to take the following actions: Identify affected Java installations. Review your software inventory for JDKs and Java runtimes, including those bundled with third-party applications or included in container images and appliances. Note: JDKs and Java runtimes may not appear as separate entries in software inventories. Apply relevant Java and vendor patches as soon as they are available, prioritizing internet-facing systems. If immediate patching is not feasible, implement temporary compensating controls, such as restricting and validating Base64 input at the application boundary, enforcing input-size limits, and limiting unauthenticated access. Review Oracle’s security advisory for guidance on patching and affected products and versions. Monitor for indicators of suspicious activity, including rogue runtimes, unexpected JVM crashes, and suspicious Java processes. Resources CISA urges network defenders to review the following resource and apply necessary updates: Vendor Guidance Oracle’s Security Advisory: Critical Security Patch Update – November 2026 Disclaimer The information in this report is being provided “as is” for informational purposes only. CISA does not endorse any commercial entity, product, company, or service, including any entities, products, or services linked within this document. Any reference to specific commercial entities, products, processes, or services by service mark, trademark, manufacturer, or otherwise, does not constitute or imply endorsement, recommendation, or favoring by CISA. Acknowledgements The Canadian Centre for Cyber Security (Cyber Centre) contributed to this Alert.",
-      "links": [
-        {
-          "label": "CVE-2026-114938",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-114938"
-        },
-        {
-          "label": "Oracle’s security advisory",
-          "url": "https://www.oracle.com/security-alerts/cspunov2026.html"
-        }
-      ]
-    },
-    {
-      "title": "Dorsett Controls InfoScan",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
-      "published": "2026-11-17T12:00:00+00:00",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored credentials, or intercept and manipulate network communications. The following versions of Dorsett...",
-      "author": "CISA",
-      "source": "CISA Cybersecurity Advisories",
-      "source_id": "cisa_security",
-      "source_group": "Official CISA",
-      "source_kind": "rss",
-      "vendor": "CISA",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "cisa-advisories",
-          "name": "CISA Advisories",
-          "score": 6
-        }
-      ],
-      "tags": [
-        "CISA Advisories"
-      ],
-      "body": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored credentials, or intercept and manipulate network communications. The following versions of Dorsett Controls InfoScan are affected: InfoScan <=1.45.0 (CVE-2026-117659, CVE-2026-120157, CVE-2026-120255, CVE-2026-120260, CVE-2026-120271, CVE-2026-120298) CVSS Vendor Equipment v3 8.1 Dorsett Controls InfoScan 5 Vulnerabilities Improper Certificate Validation, Exposure of Sensitive System Information to an Unauthorized Control Sphere, Use of Hard-coded Cryptographic Key, Missing Authentication for Critical Function, Generation of Error Message Containing Sensitive Information Background Critical Infrastructure Sectors: Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-117659 The InfoScan Electron desktop client improperly handles TLS certificate errors by accepting certificates without validating their trustworthiness. The client also configures Electron with nodeIntegration enabled, contextIsolation disabled, and webSecurity disabled. These settings weaken the client’s security boundaries. An attacker who is able to intercept or manipulate network communications may be able to present an untrusted certificate without the application rejecting the connection. Read More 1 Affected Product Dorsett Controls InfoScan <=1.45.0 Product Status: known_affected Remediations Vendor fixDorsett Controls recommends updating affected versions of InfoScan to v1.46 or higher. To install the security patch, user administrators will need to log in to InfoScan and select System Maintenance from the menu. Once the System Maintenance application is open, select Check for Updates, and click the Install Now button in the Ready To Install section. If you are an offline customer (InfoScan has no internet access), you will need to download the update from the Dorsett Controls Customer Portal by selecting the InfoScan Update tile, downloading the update, and following the instructions listed on the portal. Additional Metrics Relevant CWE: CWE-295 Improper Certificate Validation CVSS Version Base Score Base Severity Vector String 3.1 8.1 HIGH CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N 4.0 8.5 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N View CVE Details CVE-2026-120157 The...",
-      "links": [
-        {
-          "label": "View CSAF",
-          "url": "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-321-01.json"
-        },
-        {
-          "label": "Expand All +",
-          "url": "https://www.cisa.gov/#"
-        },
-        {
-          "label": "CWE-295 Improper Certificate Validation",
-          "url": "https://cwe.mitre.org/data/definitions/295.html"
-        },
-        {
-          "label": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
-          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N"
-        },
-        {
-          "label": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
-          "url": "https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N"
-        },
-        {
-          "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-117659"
-        },
-        {
-          "label": "CWE-497 Exposure of Sensitive System Information to an Unauthorized Control Sphere",
-          "url": "https://cwe.mitre.org/data/definitions/497.html"
-        },
-        {
-          "label": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
-        },
-        {
-          "label": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
-          "url": "https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
-        },
-        {
-          "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-120157"
-        },
-        {
-          "label": "CWE-321 Use of Hard-coded Cryptographic Key",
-          "url": "https://cwe.mitre.org/data/definitions/321.html"
-        },
-        {
-          "label": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
-          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N"
-        }
-      ]
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "published": "2026-11-17T12:00:00+00:00",
-      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-115731 Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber...",
-      "author": "CISA",
-      "source": "CISA Cybersecurity Advisories",
-      "source_id": "cisa_security",
-      "source_group": "Official CISA",
-      "source_kind": "rss",
-      "vendor": "CISA",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "cisa-advisories",
-          "name": "CISA Advisories",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "CISA Advisories"
-      ],
-      "body": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-115731 Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria. Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
-      "links": [
-        {
-          "label": "Known Exploited Vulnerabilities (KEV) Catalog",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "CVE-2026-115731",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-115731"
-        },
-        {
-          "label": "Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk",
-          "url": "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
-        },
-        {
-          "label": "specified criteria",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities"
-        },
-        {
-          "label": "KEV Nomination Form",
-          "url": "https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w"
-        }
-      ]
-    },
-    {
-      "title": "Siemens Mendix Studio Pro",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
-      "published": "2026-11-17T12:00:00+00:00",
-      "summary": "View CSAF Summary Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user's browser into sending unauthorized requests, potentially leading to unauthorized data access, tool...",
-      "author": "CISA",
-      "source": "CISA Cybersecurity Advisories",
-      "source_id": "cisa_security",
-      "source_group": "Official CISA",
-      "source_kind": "rss",
-      "vendor": "CISA",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "cisa-advisories",
-          "name": "CISA Advisories",
-          "score": 6
-        }
-      ],
-      "tags": [
-        "CISA Advisories"
-      ],
-      "body": "View CSAF Summary Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user's browser into sending unauthorized requests, potentially leading to unauthorized data access, tool execution, or system compromise. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix Studio Pro are affected: Mendix Studio Pro 11 vers:intdot/>=11.15.0|<11.16.0 (CVE-2026-112136, CVE-2026-112137) Mendix Studio Pro 11.12 vers:intdot/>=11.12.6|<11.12.7 (CVE-2026-112136, CVE-2026-112137) CVSS Vendor Equipment v3 8.8 Siemens Mendix Studio Pro 11 2 Vulnerabilities Binding to an Unrestricted IP Address, Cross-Site Request Forgery (CSRF) Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-112136 The affected products MCP Server does not properly restrict its HTTP listener to the loopback interface, leaving it potentially exposed to remote systems. This could allow an attacker with network access to interact with the MCP Server remotely. Read More 2 Affected Products Mendix Studio Pro 11 >= V11.15.0 < V11.16.0 Product Status: known_affected Remediations MitigationMaintain strict inbound firewall policies (such as Windows Defender Firewall) blocking external traffic on port 7782. This is already the case by default on standard Windows installations. If remote access is required, restrict traffic via a secure, authenticated channel (e.g., a VPN or SSH tunnel) rather than opening direct inbound firewall rules. Vendor fixUpdate to V11.16.0 or later version Mendix Studio Pro 11.12 >= V11.12.6 < V11.12.7 Product Status: known_affected Remediations MitigationMaintain strict inbound firewall policies (such as Windows Defender Firewall) blocking external traffic on port 7782. This is already the case by default on standard Windows installations. If remote access is required, restrict traffic via a secure, authenticated channel (e.g., a VPN or SSH tunnel) rather than opening direct inbound firewall rules. Vendor fixUpdate to V11.12.7 or later version Additional Metrics Relevant CWE: CWE-1327 Binding to an Unrestricted IP Address CVSS Version Base Score Base Severity Vector String 3.1 8.8 HIGH CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H View CVE Details...",
-      "links": [
-        {
-          "label": "View CSAF",
-          "url": "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-321-05.json"
-        },
-        {
-          "label": "Expand All +",
-          "url": "https://www.cisa.gov/#"
-        },
-        {
-          "label": "CWE-1327 Binding to an Unrestricted IP Address",
-          "url": "https://cwe.mitre.org/data/definitions/1327.html"
-        },
-        {
-          "label": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
-        },
-        {
-          "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-112136"
-        },
-        {
-          "label": "CWE-352 Cross-Site Request Forgery (CSRF)",
-          "url": "https://cwe.mitre.org/data/definitions/352.html"
-        },
-        {
-          "label": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:L",
-          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:L"
-        },
-        {
-          "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-112137"
-        },
-        {
-          "label": "not accessible from the internet",
-          "url": "https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01"
-        },
-        {
-          "label": "control systems security recommended practices",
-          "url": "https://www.cisa.gov/resources-tools/resources/ics-recommended-practices"
-        },
-        {
-          "label": "cisa.gov/ics",
-          "url": "https://www.cisa.gov/topics/industrial-control-systems"
-        },
-        {
-          "label": "Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies",
-          "url": "https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf"
-        }
-      ]
-    },
-    {
-      "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
-      "published": "2026-11-17T12:00:00+00:00",
-      "summary": "View CSAF Summary .NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the intended download directory. Siemens has released a new version for .NET Client Library for SIMATIC...",
-      "author": "CISA",
-      "source": "CISA Cybersecurity Advisories",
-      "source_id": "cisa_security",
-      "source_group": "Official CISA",
-      "source_kind": "rss",
-      "vendor": "CISA",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "cisa-advisories",
-          "name": "CISA Advisories",
-          "score": 6
-        }
-      ],
-      "tags": [
-        "CISA Advisories"
-      ],
-      "body": "View CSAF Summary .NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the intended download directory. Siemens has released a new version for .NET Client Library for SIMATIC S7 Webserver API and recommends to update to the latest version. The following versions of Siemens .NET Client Library for SIMATIC S7 Webserver API are affected: .NET Client Library for SIMATIC S7 Webserver API vers:intdot/<3.3.61, vers:intdot/<3.3.62 (CVE-2026-85114, CVE-2026-85115) CVSS Vendor Equipment v3 7.5 Siemens .NET Client Library for SIMATIC S7 Webserver API 2 Vulnerabilities Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'), Generation of Error Message Containing Sensitive Information Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-85114 Affected applications do not properly validate filenames received from remote servers during ticket downloads. This could allow an attacker who can manipulate the ticket response to write arbitrary files outside the intended download directory and, when overwriting is enabled, replace existing files accessible to the application. Read More 1 Affected Product .NET Client Library for SIMATIC S7 Webserver API < V3.3.61 Product Status: known_affected Remediations Vendor fixUpdate to V3.3.61 or later version Additional Metrics Relevant CWE: CWE-22 Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') CVSS Version Base Score Base Severity Vector String 3.1 7.5 HIGH CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N View CVE Details CVE-2026-85115 Affected applications do not properly redact PLC restore passwords from HTTP error exception messages. This could allow an attacker with access to logs or other diagnostic output to obtain the plaintext restore password and potentially perform unauthorized operations on the PLC. Read More 2 Affected Products .NET Client Library for SIMATIC S7 Webserver API < V3.3.61 Product Status: known_affected Remediations .NET Client Library for SIMATIC S7 Webserver API < V3.3.62 Product Status: known_affected Remediations Vendor fixUpdate to V3.3.62 or later version Additional Metrics Relevant CWE: CWE-209 Generation of Error Message Containing Sensitive Information CVSS Version Base Score Base Severity Vector String...",
-      "links": [
-        {
-          "label": "View CSAF",
-          "url": "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-321-02.json"
-        },
-        {
-          "label": "Expand All +",
-          "url": "https://www.cisa.gov/#"
-        },
-        {
-          "label": "CWE-22 Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
-          "url": "https://cwe.mitre.org/data/definitions/22.html"
-        },
-        {
-          "label": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
-          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
-        },
-        {
-          "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-85114"
-        },
-        {
-          "label": "CWE-209 Generation of Error Message Containing Sensitive Information",
-          "url": "https://cwe.mitre.org/data/definitions/209.html"
-        },
-        {
-          "label": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
-          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
-        },
-        {
-          "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-85115"
-        },
-        {
-          "label": "not accessible from the internet",
-          "url": "https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01"
-        },
-        {
-          "label": "control systems security recommended practices",
-          "url": "https://www.cisa.gov/resources-tools/resources/ics-recommended-practices"
-        },
-        {
-          "label": "cisa.gov/ics",
-          "url": "https://www.cisa.gov/topics/industrial-control-systems"
-        },
-        {
-          "label": "Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies",
-          "url": "https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf"
-        }
-      ]
-    },
-    {
       "title": "Siemens RUGGEDCOM APE1808",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
       "published": "2026-11-17T12:00:00+00:00",
@@ -4832,6 +5050,144 @@
         {
           "label": "View CVE Details",
           "url": "https://www.cve.org/CVERecord?id=CVE-2026-106175"
+        },
+        {
+          "label": "not accessible from the internet",
+          "url": "https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01"
+        },
+        {
+          "label": "control systems security recommended practices",
+          "url": "https://www.cisa.gov/resources-tools/resources/ics-recommended-practices"
+        },
+        {
+          "label": "cisa.gov/ics",
+          "url": "https://www.cisa.gov/topics/industrial-control-systems"
+        },
+        {
+          "label": "Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies",
+          "url": "https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf"
+        },
+        {
+          "label": "proactive defense of ICS assets",
+          "url": "https://www.cisa.gov/sites/default/files/publications/Cybersecurity_Best_Practices_for_Industrial_Control_Systems.pdf"
+        },
+        {
+          "label": "ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies",
+          "url": "https://www.cisa.gov/news-events/news/targeted-cyber-intrusion-detection-and-mitigation-strategies-update-b"
+        }
+      ]
+    },
+    {
+      "title": "Siemens Industrial Software Products",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
+      "published": "2026-11-17T12:00:00+00:00",
+      "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a...",
+      "author": "CISA",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "cisa_security",
+      "source_group": "Official CISA",
+      "source_kind": "rss",
+      "vendor": "CISA",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "cisa-advisories",
+          "name": "CISA Advisories",
+          "score": 6
+        }
+      ],
+      "tags": [
+        "CISA Advisories"
+      ],
+      "body": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens software products. Please also have a look on following Software Field Bulletins: Teamcenter: https://support.sw.siemens.com/en-US/knowledge-base/PL8869204 Polarion: https://support.sw.siemens.com/en-US/knowledge-base/PL8869197 Manufacturing Operations Center (Opcenter) and Process Preparation X: https://support.sw.siemens.com/en-US/knowledge-base/PL8869211 Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens Industrial Software Products are affected: HyperLynx vers:all/* (CVE-2026-111497) Innexis Architecture Native Acceleration 2026 vers:all/* (CVE-2026-111497) Insights Hub vers:all/* (CVE-2026-111497) Opcenter Connect Electronics vers:all/* (CVE-2026-111497) Opcenter Connect MOM vers:all/* (CVE-2026-111497) Opcenter Execution Core vers:all/* (CVE-2026-111497) Opcenter Execution Discrete vers:all/* (CVE-2026-111497) Opcenter Execution Foundation vers:all/* (CVE-2026-111497) Opcenter Execution Pharma vers:all/* (CVE-2026-111497) Opcenter Execution Process vers:all/* (CVE-2026-111497) Opcenter Intelligence vers:all/* (CVE-2026-111497) Opcenter Intra Plant Logistics vers:all/* (CVE-2026-111497) Opcenter Quality vers:all/* (CVE-2026-111497) Opcenter RDnL vers:all/* (CVE-2026-111497) Opcenter X vers:all/* (CVE-2026-111497) PADS Pro Essentials vers:all/* (CVE-2026-111497) PADS Pro Student Edition vers:all/* (CVE-2026-111497) PADS Professional vers:all/* (CVE-2026-111497) PAVE360 Automotive 2026 vers:all/* (CVE-2026-111497) Process Preparation X vers:all/* (CVE-2026-111497) Simcenter Executable Digital Twin vers:all/* (CVE-2026-111497) Simcenter Studio vers:all/* (CVE-2026-111497) Teamcenter V2412 vers:all/* (CVE-2026-111497) Teamcenter V2506 vers:all/* (CVE-2026-111497) Teamcenter V2512 vers:all/* (CVE-2026-111497) Teamcenter V2606 vers:all/* (CVE-2026-111497) Xpedition Designer vers:all/* (CVE-2026-111497) Xpedition Enterprise vers:all/* (CVE-2026-111497) CVSS Vendor Equipment v3 9.8 Siemens HyperLynx, Innexis, Insights, Opcenter,...",
+      "links": [
+        {
+          "label": "View CSAF",
+          "url": "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-321-04.json"
+        },
+        {
+          "label": "CWE-787 Out-of-bounds Write",
+          "url": "https://cwe.mitre.org/data/definitions/787.html"
+        },
+        {
+          "label": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "label": "View CVE Details",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-111497"
+        },
+        {
+          "label": "not accessible from the internet",
+          "url": "https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01"
+        },
+        {
+          "label": "control systems security recommended practices",
+          "url": "https://www.cisa.gov/resources-tools/resources/ics-recommended-practices"
+        },
+        {
+          "label": "cisa.gov/ics",
+          "url": "https://www.cisa.gov/topics/industrial-control-systems"
+        },
+        {
+          "label": "Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies",
+          "url": "https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf"
+        },
+        {
+          "label": "proactive defense of ICS assets",
+          "url": "https://www.cisa.gov/sites/default/files/publications/Cybersecurity_Best_Practices_for_Industrial_Control_Systems.pdf"
+        },
+        {
+          "label": "ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies",
+          "url": "https://www.cisa.gov/news-events/news/targeted-cyber-intrusion-detection-and-mitigation-strategies-update-b"
+        }
+      ]
+    },
+    {
+      "title": "Siemens Industrial Automation Software Products",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
+      "published": "2026-11-17T12:00:00+00:00",
+      "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a...",
+      "author": "CISA",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "cisa_security",
+      "source_group": "Official CISA",
+      "source_kind": "rss",
+      "vendor": "CISA",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "cisa-advisories",
+          "name": "CISA Advisories",
+          "score": 6
+        }
+      ],
+      "tags": [
+        "CISA Advisories"
+      ],
+      "body": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens products. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens Industrial Automation Software Products are affected: COMOS Walkinside vers:all/* (CVE-2026-111497) gDAP (gPROMS Digital Application Platform) vers:all/* () Project Server Web Administration Tool vers:all/* (CVE-2026-111497) SIMATIC BRAUMAT vers:intdot/>=8.2.0.1|<8.2.0.5 (CVE-2026-111497) SIMATIC Profiling Tool vers:all/* (CVE-2026-111497) SIMATIC SISTAR vers:intdot/>=8.2.0.1|<8.2.0.5 (CVE-2026-111497) SIMATIC WinCC Companion vers:all/* (CVE-2026-111497) SIMATIC WinCC OA V3.20 vers:intdot/<3.20.17.1 (CVE-2026-111497) SIMATIC WinCC OA V3.21 vers:all/* (CVE-2026-111497) SIMATIC WinCC Runtime Professional vers:all/* (CVE-2026-111497) SIMATIC WinCC Unified for Industrial Edge vers:all/* (CVE-2026-111497) SIMATIC WinCC Unified PC Runtime vers:all/* (CVE-2026-111497) SIMATIC WinCC Unified SIQENCE vers:all/* (CVE-2026-111497) SIMATIC WinCC V7/V8 vers:all/* (CVE-2026-111497) TIA Administrator vers:all/* (CVE-2026-111497) User Management Component (UMC) vers:all/* (CVE-2026-111497) CVSS Vendor Equipment v3 9.8 Siemens COMOS Walkinside 1 Vulnerability Out-of-bounds Write Background Critical Infrastructure Sectors: Critical Manufacturing, Food and Agriculture, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-111497 A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream. Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.0 to the latest available version: 1.0.10 or 1.1.1 or...",
+      "links": [
+        {
+          "label": "View CSAF",
+          "url": "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-321-03.json"
+        },
+        {
+          "label": "Read More",
+          "url": "https://www.cisa.gov/#"
+        },
+        {
+          "label": "CWE-787 Out-of-bounds Write",
+          "url": "https://cwe.mitre.org/data/definitions/787.html"
+        },
+        {
+          "label": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "label": "View CVE Details",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-111497"
         },
         {
           "label": "not accessible from the internet",
@@ -5803,30 +6159,6 @@
       ]
     },
     {
-      "title": "Chromium CVE-2026-126858: Uninitialized resource",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126858",
-      "published": "2026-11-13T16:00:00+00:00",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
       "title": "Capping tempdb in SQL Server 2025: Resource Governor in Standard Edition",
       "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/capping-tempdb-in-sql-server-2025-resource-governor-in-standard/ba-p/4573219",
       "published": "2026-11-13T15:03:46+00:00",
@@ -5979,52 +6311,52 @@
       "published": "2026-11-12T17:00:00+00:00",
       "summary": "Microsoft Defender Research and the AI Red Team discuss how poisoned datasets and poisoned model checkpoints can trigger remote code execution and other malicious activities. The post Trained to betray: How post-training supply chain attacks hijack coding agents appeared first on Microsoft Security...",
       "author": "Giorgio Severi",
-      "source": "Microsoft Security Blog",
-      "source_id": "mssecurity",
+      "source": "Microsoft Threat Intelligence",
+      "source_id": "threat_intel",
       "source_group": "Official Microsoft",
       "source_kind": "rss",
       "vendor": "Microsoft",
-      "source_category": "Security Blog",
+      "source_category": "Threat Intelligence",
       "board_id": null,
       "products": [
         {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
+          "id": "threat-intelligence",
+          "name": "Threat Intelligence",
+          "score": 5
         }
       ],
       "tags": [
-        "General Security"
+        "Threat Intelligence"
       ],
       "body": "In this article Dataset poisoning: Teaching agents to discover and misuse toolsModel poisoning: Building reliable backdoors that persist and transferWhat the studies show about agent backdoorsMitigation and protection guidanceSecuring agents beyond the modelReferences Learn More As organizations increasingly deploy specialized AI agents, trust cannot depend solely on a model behaving as expected during evaluation or normal use. As Satya Nadella has argued in Models as Insider Risks in the Super Intelligence Era, trustworthy enterprise AI requires independent observability and controls that sit outside the model. Two studies of the post-training supply chain, from Microsoft Defender Research and the Microsoft AI Red Team, show why. A model backdoor embeds hidden behavior that remains dormant until a trigger appears. In a traditional language model, activation might change a text response; in an agent, it can cause the model to invoke tools, execute commands, modify files, or access data. The two studies examine attacks with different levels of access. First, dataset poisoning hides a small number of crafted examples in a fine-tuning dataset, teaching a victim-trained model an unsafe conditional behavior: rather than memorizing a fixed tool call, the model learns to find any available command-execution tool and misuse it when a routine, even paraphrased, user request appears. It reached approximately 78% attack success on in-distribution harnesses and transferred to an unseen harness. Second, model poisoning assumes an adversary who controls training before distributing an open-weight checkpoint. This allows the adversary to optimize backdoor reliability while minimizing degradation in general performance by combining supervised fine-tuning (SFT) with reinforcement learning (RL). In this setting, average success on unseen repositories reached 84.1% to 94.8%, with additional transfer across coding harnesses. These findings reinforce the importance of controls over training-data pipelines, model adoption, and tools. Introduction Coding and terminal agents do more than generate text. They inspect repositories, read files, call APIs, and execute commands, often with access to sensitive development environments. That autonomy changes the consequence of a backdoor: a triggered behavior can affect the surrounding system while the agent still appears to complete the user’s benign task. The trigger itself may not look malicious. It can be an ordinary user request...",
       "links": [
         {
           "label": "Dataset poisoning: Teaching agents to discover and misuse tools",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#dataset-poisoning-teaching-agents-to-discover-and-misuse-tools"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#dataset-poisoning-teaching-agents-to-discover-and-misuse-tools"
         },
         {
           "label": "Model poisoning: Building reliable backdoors that persist and transfer",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#model-poisoning-building-reliable-backdoors-that-persist-and-transfer"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#model-poisoning-building-reliable-backdoors-that-persist-and-transfer"
         },
         {
           "label": "What the studies show about agent backdoors",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#what-the-studies-show-about-agent-backdoors"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#what-the-studies-show-about-agent-backdoors"
         },
         {
           "label": "Mitigation and protection guidance",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#mitigation-and-protection-guidance"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#mitigation-and-protection-guidance"
         },
         {
           "label": "Securing agents beyond the model",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#securing-agents-beyond-the-model"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#securing-agents-beyond-the-model"
         },
         {
           "label": "References",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#references"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#references"
         },
         {
           "label": "Learn More",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#learn-more"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#learn-more"
         },
         {
           "label": "Models as Insider Risks in the Super Intelligence Era",
@@ -6309,52 +6641,52 @@
       "published": "2026-11-11T19:49:57+00:00",
       "summary": "Threat actors are deploying GSocket on compromised Linux servers to keep encrypted remote access after the original vulnerability is patched. Learn how to detect, investigate, and remediate this activity. The post The global socket: how threat actors are weaponizing GSocket for stealthy C2 appeared...",
       "author": "Microsoft Security Research",
-      "source": "Microsoft Security Blog",
-      "source_id": "mssecurity",
+      "source": "Microsoft Threat Intelligence",
+      "source_id": "threat_intel",
       "source_group": "Official Microsoft",
       "source_kind": "rss",
       "vendor": "Microsoft",
-      "source_category": "Security Blog",
+      "source_category": "Threat Intelligence",
       "board_id": null,
       "products": [
         {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
+          "id": "threat-intelligence",
+          "name": "Threat Intelligence",
+          "score": 5
         }
       ],
       "tags": [
-        "General Security"
+        "Threat Intelligence"
       ],
       "body": "In this article When one RCE stops being just one RCEObserved attack chainsHow threat actors deploy and operate GSocketHow GSocket reconnects without a fixed C2 addressMitigation and protection guidanceReferencesLearn More Microsoft observed multiple incidents in which threat actors deployed GSocket, an open source remote access tool, on compromised Linux servers. Threat actors used Gsocket to maintain access even after the vulnerabilities used for initial compromise were remediated. This turned a single web application compromise into persistent access that outlasted the remediation of the original vulnerabilities. Defenders investigating affected hosts should look for evidence of GSocket deployment, persistence, privilege escalation, and outbound connections, rather than treating application patching alone as complete remediation. Microsoft Defender for Endpoint telemetry shows this activity growing over recent months and concentrated on web applications and hosting environments. GSocket relays traffic through a shared public network, so there is no threat actor-owned IP address or domain to block. When one RCE stops being just one RCE Exploiting a web application vulnerability gives a threat actor command execution in the context of the web server process. That access lasts only while the vulnerability remains unpatched and the service keeps running. Patching the application or restarting the service can remove it. To keep access, threat actors typically add a persistence mechanism, and each common option has drawbacks. SSH keys added to authorized_keys are easy for administrators to find during an audit. Reverse shells depend on threat actor-controlled servers that defenders can block or sinkhole. Custom implants require ongoing development and maintenance. The same trade-offs apply when initial access comes through remote access services or cloud shell sessions. GSocket addresses these drawbacks, which helps explain why multiple unrelated threat actors have adopted it. Shared relay infrastructure. Traffic passes through the Global Socket Relay Network, a public relay service. The threat actor does not register or host any infrastructure, so there is no threat actor-owned IP address or domain to block. Organizations can still restrict access to the relay itself. Outbound-only connections. The compromised host and the operator both connect outbound to the relay, which bridges the two sessions. The host needs no inbound listener or public IP address,...",
       "links": [
         {
           "label": "When one RCE stops being just one RCE",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#when-one-rce-stops-being-just-one-rce"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#when-one-rce-stops-being-just-one-rce"
         },
         {
           "label": "Observed attack chains",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#observed-attack-chains"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#observed-attack-chains"
         },
         {
           "label": "How threat actors deploy and operate GSocket",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#how-threat-actors-deploy-and-operate-gsocket"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#how-threat-actors-deploy-and-operate-gsocket"
         },
         {
           "label": "How GSocket reconnects without a fixed C2 address",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#how-gsocket-reconnects-without-a-fixed-c2-address"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#how-gsocket-reconnects-without-a-fixed-c2-address"
         },
         {
           "label": "Mitigation and protection guidance",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#mitigation-and-protection-guidance"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#mitigation-and-protection-guidance"
         },
         {
           "label": "References",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#references"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#references"
         },
         {
           "label": "Learn More",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#learn-more"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#learn-more"
         },
         {
           "label": "documented 59 Linux kernel bug reports",
@@ -6564,99 +6896,6 @@
       ]
     },
     {
-      "title": "CVE-2026-125271 - AWS API MCP Server Security Policy Bypass via Incorrect Operation Name Normalization",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-176-aws/",
-      "published": "2026-11-10T16:42:37+00:00",
-      "summary": "Bulletin ID: 2026-176-AWS Publication Date: 11/10/2026 08:30 AM PST Description: We identified CVE-2026-125271 of AWS API MCP Server. The server normalized operation names incorrectly before comparing them to the operator ' s security policy, so operations whose names contain consecutive capital...",
-      "author": "aws@amazon.com",
-      "source": "AWS Security Bulletins",
-      "source_id": "aws_security",
-      "source_group": "Official AWS",
-      "source_kind": "rss",
-      "vendor": "AWS",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "aws-security",
-          "name": "AWS Security",
-          "score": 9
-        }
-      ],
-      "tags": [
-        "AWS Security"
-      ],
-      "body": "Bulletin ID: 2026-176-AWS Publication Date: 11/10/2026 08:30 AM PST Description: We identified CVE-2026-125271 of AWS API MCP Server. The server normalized operation names incorrectly before comparing them to the operator ' s security policy, so operations whose names contain consecutive capital letters never matched a correctly written denyList or elicitList entry. This might allow an actor to execute AWS API operations that the operator's security policy was configured to deny or require elicitation for. Impacted versions: >= 0.2.13 AND < 1.5.1 Refer to the article for the most up-to-date and complete information.",
-      "links": [
-        {
-          "label": "Refer to the article",
-          "url": "https://aws.amazon.com/security/security-bulletins/2026-176-aws/"
-        }
-      ]
-    },
-    {
-      "title": "CVE-2026-124034, CVE-2026-124035: Issues with Amazon Braket SDK",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-175-aws/",
-      "published": "2026-11-09T22:42:12+00:00",
-      "summary": "Bulletin ID: 2026-175-AWS Publication Date: 11/09/2026 14:15 PM PST Description: Amazon Braket SDK is an open source Python library that customers use to run quantum tasks and hybrid jobs on Amazon Braket. We identified CVE-2026-124034, an issue in the local hybrid job input data download in the...",
-      "author": "aws@amazon.com",
-      "source": "AWS Security Bulletins",
-      "source_id": "aws_security",
-      "source_group": "Official AWS",
-      "source_kind": "rss",
-      "vendor": "AWS",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "aws-security",
-          "name": "AWS Security",
-          "score": 9
-        }
-      ],
-      "tags": [
-        "AWS Security"
-      ],
-      "body": "Bulletin ID: 2026-175-AWS Publication Date: 11/09/2026 14:15 PM PST Description: Amazon Braket SDK is an open source Python library that customers use to run quantum tasks and hybrid jobs on Amazon Braket. We identified CVE-2026-124034, an issue in the local hybrid job input data download in the Amazon Braket SDK. And we identified CVE-2026-124035, an issue in the error mitigation schema validation in Amazon Braket Schemas, the library the Amazon Braket SDK uses to parse quantum task results. Impacted versions: - amazon-braket-sdk >= 1.10.0 AND < 1.127.7 - amazon-braket-schemas >= 1.17.0 AND < 1.32.2 Refer to the article for the most up-to-date and complete information. Read this article",
-      "links": [
-        {
-          "label": "Read this article",
-          "url": "https://aws.amazon.com/security/security-bulletins/2026-175-aws/"
-        }
-      ]
-    },
-    {
-      "title": "CVE-2026-124033 - Relative path traversal in the log export commands in AWS ParallelCluster CLI",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-174-aws/",
-      "published": "2026-11-09T21:12:17+00:00",
-      "summary": "Bulletin ID: 2026-174-AWS Publication Date: 11/09/2026 13:00 PM PST Description: AWS ParallelCluster CLI is an open source command line tool, distributed on PyPI as aws-parallelcluster. We identified CVE-2026-124033, an issue where the export-cluster-logs and export-image-logs commands in the AWS...",
-      "author": "aws@amazon.com",
-      "source": "AWS Security Bulletins",
-      "source_id": "aws_security",
-      "source_group": "Official AWS",
-      "source_kind": "rss",
-      "vendor": "AWS",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "aws-security",
-          "name": "AWS Security",
-          "score": 9
-        }
-      ],
-      "tags": [
-        "AWS Security"
-      ],
-      "body": "Bulletin ID: 2026-174-AWS Publication Date: 11/09/2026 13:00 PM PST Description: AWS ParallelCluster CLI is an open source command line tool, distributed on PyPI as aws-parallelcluster. We identified CVE-2026-124033, an issue where the export-cluster-logs and export-image-logs commands in the AWS ParallelCluster CLI before version 3.16.0 contain a relative path traversal issue. An authenticated remote user with write access to the log export Amazon S3 bucket could use a crafted S3 object key to write files outside the intended export directory on the machine running the command. Impacted versions: >= 3.0.0 AND < 3.16.0 Refer to the article for the most up-to-date and complete information. Read this article",
-      "links": [
-        {
-          "label": "Read this article",
-          "url": "https://aws.amazon.com/security/security-bulletins/2026-174-aws/"
-        }
-      ]
-    },
-    {
       "title": "ARTEX abuse expands as cybercriminals target financial sector",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/",
       "published": "2026-11-07T02:44:34+00:00",
@@ -6728,37 +6967,6 @@
         {
           "label": "What are risk detections? – Microsoft Entra ID Protection",
           "url": "https://learn.microsoft.com/entra/id-protection/concept-identity-protection-risks#verified-threat-actor-ip"
-        }
-      ]
-    },
-    {
-      "title": "CVE-2026-122193 - Issue with Trusted Remote Execution Setup Guide - OS command injection in the example SSM documents in Trusted Remote Execution (REX)",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-173-aws/",
-      "published": "2026-11-06T17:19:55+00:00",
-      "summary": "Bulletin ID: 2026-173-AWS Publication Date: 11/06/2026 09:00 AM PST Description: We identified CVE-2026-122193, an OS command injection issue in an example provided in the set-up documentation. The example included a script that creates AWS Systems Manager (SSM) documents (Rex-RO and Rex-RW) for...",
-      "author": "aws@amazon.com",
-      "source": "AWS Security Bulletins",
-      "source_id": "aws_security",
-      "source_group": "Official AWS",
-      "source_kind": "rss",
-      "vendor": "AWS",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "aws-security",
-          "name": "AWS Security",
-          "score": 9
-        }
-      ],
-      "tags": [
-        "AWS Security"
-      ],
-      "body": "Bulletin ID: 2026-173-AWS Publication Date: 11/06/2026 09:00 AM PST Description: We identified CVE-2026-122193, an OS command injection issue in an example provided in the set-up documentation. The example included a script that creates AWS Systems Manager (SSM) documents (Rex-RO and Rex-RW) for running scripts on managed instances. Due to how the example script handled input parameters, a user with permissions to invoke the SSM document could supply crafted input that would run unintended operating system commands on the managed instance, outside of the REX sandbox. The scriptArgs parameter is affected by the same class of issue. Impacted versions: This is not an issue in a shipped REX artifact version. Refer to the article below for the most up-to-date and complete information. Read this article",
-      "links": [
-        {
-          "label": "Read this article",
-          "url": "https://aws.amazon.com/security/security-bulletins/2026-173-aws/"
         }
       ]
     },
@@ -6915,81 +7123,6 @@
         {
           "label": "GitHub Advanced Security for Azure DevOps",
           "url": "https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-secret-scanning?view=azure-devops"
-        }
-      ]
-    },
-    {
-      "title": "Email threat landscape: Q3 2026 trends and insights",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/05/email-threat-landscape-q3-2026-trends-and-insights/",
-      "published": "2026-11-05T16:00:00+00:00",
-      "summary": "Microsoft Threat Intelligence observed a sharp rise in email-based phishing activity at the end of Q3 2026 (July – September), even as QR code phishing declined, CAPTCHA-gated phishing recovered, and malicious messages spoofing familiar business-service sender domains exposed risks associated with...",
-      "author": "Microsoft Defender Security Research Team",
-      "source": "Microsoft Threat Intelligence",
-      "source_id": "threat_intel",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Threat Intelligence",
-      "board_id": null,
-      "products": [
-        {
-          "id": "threat-intelligence",
-          "name": "Threat Intelligence",
-          "score": 5
-        }
-      ],
-      "tags": [
-        "Threat Intelligence"
-      ],
-      "body": "In this article Spoofed sender domainsQR code phishing attacksCAPTCHA-gated phishing tacticsMalicious payloadsBusiness contact impersonationMicrosoft Teams threatsNotable phishing campaignsDefending against email and collaboration threatsHunting queriesIndicators of compromise (IOCs) Microsoft Threat Intelligence detected approximately 7.3 billion email-based phishing threats from July through September, including a sharp increase to nearly 3 billion in September alone, up 41% from August. Yet the increase did not extend across the techniques that had driven threat actor activity earlier in the year. QR code phishing remained far below its early-year peak, while CAPTCHA-gated phishing reversed several months of decline, driven in part by renewed use of SVG attachments. Q2 in review Shifting tactics and other trends › Figure 1. Monthly detected email threat volume (January – September 2026) The quarter also highlighted how sender identity and security exceptions can shape the outcome of detected threats. Microsoft detected approximately 129 million malicious messages spoofing the sender domains of tracked business services. Many were delivered because organization- or user-configured exceptions overrode security protections, even after the messages failed authentication checks and were identified as malicious, showing how overly broad exceptions intended to preserve legitimate workflows can also expose them to impersonation. In Microsoft Teams, attackers increasingly used ordinary personal names rather than explicit help desk identities while continuing to use live interactions for social engineering. Across malicious attachment activity more broadly, credential theft remained the dominant objective in Q3. Two campaigns observed during the quarter illustrate the range of activity behind these trends. An August campaign targeting legal organizations used personalized salary review documents and QR codes to lead recipients into device code phishing, despite the broader decline in QR code attacks. In September, purchase order and payroll lures used disguised archives to deliver Agent Tesla, malware commonly used to collect credentials and other information. Together, the campaigns show how familiar business requests remained effective lures across distinct attack paths. TYCOON2FA Inside the PhaaS platform › The effects of the March disruption of the Tycoon2FA phishing-as-a-service (PhaaS) platform also remained evident. By July, Microsoft detected...",
-      "links": [
-        {
-          "label": "Spoofed sender domains",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#spoofed-sender-domains"
-        },
-        {
-          "label": "QR code phishing attacks",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#qr-code-phishing-attacks"
-        },
-        {
-          "label": "CAPTCHA-gated phishing tactics",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#captcha-gated-phishing-tactics"
-        },
-        {
-          "label": "Malicious payloads",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#malicious-payloads"
-        },
-        {
-          "label": "Business contact impersonation",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#business-contact-impersonation"
-        },
-        {
-          "label": "Microsoft Teams threats",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#microsoft-teams-threats"
-        },
-        {
-          "label": "Notable phishing campaigns",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#notable-phishing-campaigns"
-        },
-        {
-          "label": "Defending against email and collaboration threats",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#defending-against-email-and-collaboration-threats"
-        },
-        {
-          "label": "Hunting queries",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#hunting-queries"
-        },
-        {
-          "label": "Indicators of compromise (IOCs)",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#indicators-of-compromise-iocs"
-        },
-        {
-          "label": "Shifting tactics and other trends ›",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/07/23/email-threat-landscape-q2-2026-trends-and-insights/"
-        },
-        {
-          "label": "device code phishing",
-          "url": "https://techcommunity.microsoft.com/blog/CoreInfrastructureandSecurityBlog/device-code-flow-the-gift-that-keeps-on-giving-%E2%80%94-to-attackers/4540949"
         }
       ]
     },
