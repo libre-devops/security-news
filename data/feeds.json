@@ -1,8 +1,34 @@
 {
   "site": "Security News",
-  "lastUpdated": "2026-12-04T20:30:41.584225+00:00",
+  "lastUpdated": "2026-12-05T06:50:03.020987+00:00",
   "totalArticles": 176,
   "articles": [
+    {
+      "title": "Microsoft Purview: DLP for Copilot Studio agents",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582697",
+      "published": "2026-12-04T23:10:09+00:00",
+      "summary": "Admins can now use Microsoft Purview Data Loss Prevention (DLP) to protect sensitive data in interactions with agents built in Microsoft Copilot Studio. Create a DLP policy for the Agents location, scope it to specific agents, and block sensitive information in user prompts, agent responses, and...",
+      "author": "Microsoft",
+      "source": "Microsoft 365 Roadmap",
+      "source_id": "m365_roadmap",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Roadmap",
+      "board_id": null,
+      "products": [
+        {
+          "id": "purview",
+          "name": "Microsoft Purview",
+          "score": 11
+        }
+      ],
+      "tags": [
+        "Microsoft Purview"
+      ],
+      "body": "Admins can now use Microsoft Purview Data Loss Prevention (DLP) to protect sensitive data in interactions with agents built in Microsoft Copilot Studio. Create a DLP policy for the Agents location, scope it to specific agents, and block sensitive information in user prompts, agent responses, and supported tool calls and tool results. Policy matches and actions appear in DLP alerts and Activity Explorer so admins can investigate activity.GA date: June CY2027Preview date: January CY2027",
+      "links": []
+    },
     {
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
@@ -62,7 +88,7 @@
       "title": "Microsoft Purview: Information Protection - Auth Consent Page for Recurring Classification in Purview",
       "link": "https://www.microsoft.com/microsoft-365/roadmap?id=582702",
       "published": "2026-12-04T00:17:04+00:00",
-      "summary": "Recurring classification refresh helps keep existing content classification current as data and context change. In order to carry out recurring classification, customer would need to grant consent.GA date: January CY2027Preview date: December CY2026",
+      "summary": "Recurring classification refresh helps keep existing content classification current as data and context change. In order to carry out recurring classification, customer would need to grant consent.GA date: January CY2027",
       "author": "Microsoft",
       "source": "Microsoft 365 Roadmap",
       "source_id": "m365_roadmap",
@@ -7239,105 +7265,6 @@
       ],
       "body": "Let tenants trim file-version bloat created by retention, without breaking compliance promises. SharePoint/compliance admins at large, regulated enterprises must cap and reclaim storage consumed by retained file versions, while keeping legal-hold and records promises intact. Admins with appropriate Purview RBAC can enable version cleanup for ODB/SPO content even when retention policies are in effect. This would be a policy scoped setting that essentially overrides the default behavior where all versions are retained. When turned on, SharePoint’s version management will be permitted to trim file versions per the defined limits except for specific protected cases.GA date: February CY2027Preview date: January CY2027",
       "links": []
-    },
-    {
-      "title": "Check This Out! (CTO!) Guide (November 2026)",
-      "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/check-this-out-cto-guide-november-2026/ba-p/4570392",
-      "published": "2026-11-05T01:56:08+00:00",
-      "summary": "Member: TysonPaul | Microsoft Community Hub Advancing sovereign AI with Foundry Local and Azure Local Team Blog: Azure Arc Author: insagiv Published: 10/20/2026 Summary: Microsoft is expanding sovereign AI with Foundry Local on Azure Local, enabling organizations to run AI models, agents, and...",
-      "author": "TysonPaul",
-      "source": "Core Infrastructure & Security",
-      "source_id": "core_infra_security",
-      "source_group": "TechCommunity",
-      "source_kind": "techcommunity",
-      "vendor": "Microsoft",
-      "source_category": "Security Operations",
-      "board_id": "coreinfrastructureandsecurityblog",
-      "products": [
-        {
-          "id": "defender-endpoint",
-          "name": "Microsoft Defender for Endpoint",
-          "score": 14
-        },
-        {
-          "id": "ai-security",
-          "name": "AI Security",
-          "score": 11
-        },
-        {
-          "id": "sentinel",
-          "name": "Microsoft Sentinel",
-          "score": 10
-        },
-        {
-          "id": "purview",
-          "name": "Microsoft Purview",
-          "score": 5
-        },
-        {
-          "id": "aws-security",
-          "name": "AWS Security",
-          "score": 4
-        }
-      ],
-      "tags": [
-        "Microsoft Defender for Endpoint",
-        "AI Security",
-        "Microsoft Sentinel",
-        "Microsoft Purview",
-        "AWS Security"
-      ],
-      "body": "Member: TysonPaul | Microsoft Community Hub Advancing sovereign AI with Foundry Local and Azure Local Team Blog: Azure Arc Author: insagiv Published: 10/20/2026 Summary: Microsoft is expanding sovereign AI with Foundry Local on Azure Local, enabling organizations to run AI models, agents, and applications in customer-controlled environments, including disconnected or regulated settings. Built on Azure Arc-enabled Kubernetes, it supports local inference, model management, GPU acceleration, enterprise data retrieval, connectors, and configurable guardrails. Together with Azure Local and GitHub Enterprise Local, it lets organizations keep sensitive data, development workflows, and AI operations under greater control. The approach gives governments, regulated industries, and critical infrastructure providers flexibility to choose cloud, local, or hybrid architectures based on workload, security, and sovereignty needs. Simplify Azure Arc agent updates with Automatic Agent Upgrade, now generally available Team Blog: Azure Arc Author: yunishussein Published: 10/28/2026 Summary: Microsoft’s Automatic Agent Upgrade for Azure Arc-enabled servers is now generally available. The feature keeps the Azure Connected Machine agent up to date by letting Microsoft manage upgrades automatically, reducing manual effort and helping servers receive security, reliability, quality, and platform improvements. Upgrades are rolled out in regional batches during off-peak hours to minimize disruption. Organizations can enable it at scale using Azure Policy, during onboarding with the `--enable-automatic-upgrade` command option, or through Azure portal onboarding scripts. Microsoft recommends reviewing the documentation for prerequisites and management options. Understanding device redirection changes in Hyper-V Virtual Machine Connection enhanced session mode Team Blog: Virtualization Author: Jeff-Woolsey Published: 10/12/2026 Summary: Starting with the October 2026 security update, Hyper-V VMConnect enhanced session mode changes device redirection defaults to improve security. The connection dialog now prominently shows Clipboard, Printers, Smart cards, and WebAuthn options. Printers, smart cards, and WebAuthn are off by default; clipboard remains on, and audio playback remains on. The change prevents sensitive credentials and devices from being shared with untrusted VMs without clear consent. Users must re-confirm saved settings once per VM and can edit them later. Microsoft...",
-      "links": [
-        {
-          "label": "Member: TysonPaul | Microsoft Community Hub",
-          "url": "https://techcommunity.microsoft.com/users/tysonpaul/322025"
-        },
-        {
-          "label": "Advancing sovereign AI with Foundry Local and Azure Local",
-          "url": "https://techcommunity.microsoft.com/blog/azurearcblog/advancing-sovereign-ai-with-foundry-local-and-azure-local/4566144"
-        },
-        {
-          "label": "Azure Arc",
-          "url": "https://techcommunity.microsoft.com/category/azure/blog/azurearcblog"
-        },
-        {
-          "label": "insagiv",
-          "url": "https://techcommunity.microsoft.com/users/insagiv/805388"
-        },
-        {
-          "label": "Simplify Azure Arc agent updates with Automatic Agent Upgrade, now generally available",
-          "url": "https://techcommunity.microsoft.com/blog/azurearcblog/simplify-azure-arc-agent-updates-with-automatic-agent-upgrade-now-generally-avai/4568413"
-        },
-        {
-          "label": "yunishussein",
-          "url": "https://techcommunity.microsoft.com/users/yunishussein/3129141"
-        },
-        {
-          "label": "Understanding device redirection changes in Hyper-V Virtual Machine Connection enhanced session mode",
-          "url": "https://techcommunity.microsoft.com/blog/virtualization/understanding-device-redirection-changes-in-hyper-v-virtual-machine-connection-e/4563944"
-        },
-        {
-          "label": "Virtualization",
-          "url": "https://techcommunity.microsoft.com/category/windows-server/blog/virtualization"
-        },
-        {
-          "label": "Jeff-Woolsey",
-          "url": "https://techcommunity.microsoft.com/users/jeff-woolsey/60612"
-        },
-        {
-          "label": "Evaluate Before Production: Evidence-Based Gates for On-Premises RAG",
-          "url": "https://techcommunity.microsoft.com/blog/educatordeveloperblog/evaluate-before-production-evidence-based-gates-for-on-premises-rag/4558430"
-        },
-        {
-          "label": "Educator Developer",
-          "url": "https://techcommunity.microsoft.com/category/educatordeveloperblog/blog/educatordeveloperblog"
-        },
-        {
-          "label": "kevin_gatimu",
-          "url": "https://techcommunity.microsoft.com/users/kevin_gatimu/2698412"
-        }
-      ]
     }
   ]
 }
