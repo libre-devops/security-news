@@ -1,7 +1,7 @@
 {
   "site": "Security News",
-  "lastUpdated": "2026-12-06T20:07:08.698789+00:00",
-  "totalArticles": 170,
+  "lastUpdated": "2026-12-07T07:07:21.020615+00:00",
+  "totalArticles": 169,
   "articles": [
     {
       "title": "Chromium CVE-2026-91745: Use after free",
@@ -7011,81 +7011,6 @@
         {
           "label": "network protection",
           "url": "https://learn.microsoft.com/defender-endpoint/network-protection"
-        }
-      ]
-    },
-    {
-      "title": "ARTEX abuse expands as cybercriminals target financial sector",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/",
-      "published": "2026-11-07T02:44:34+00:00",
-      "summary": "In October 2026, the financially motivated threat actor Storm-3358 began targeting organizations in the financial sector using the agentic AI offensive framework ARTEX. The post ARTEX abuse expands as cybercriminals target financial sector appeared first on Microsoft Security Blog.",
-      "author": "Microsoft Threat Intelligence",
-      "source": "Microsoft Threat Intelligence",
-      "source_id": "threat_intel",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Threat Intelligence",
-      "board_id": null,
-      "products": [
-        {
-          "id": "threat-intelligence",
-          "name": "Threat Intelligence",
-          "score": 8
-        }
-      ],
-      "tags": [
-        "Threat Intelligence"
-      ],
-      "body": "In this article Mitigation and protection guidanceMicrosoft Defender detectionsHunting queriesIndicators of compromise In October 2026, the financially motivated threat actor Storm-3358 began targeting organizations in the financial sector using the agentic AI offensive framework ARTEX. The threat actor that Microsoft Threat Intelligence tracks as Storm-3358 is a Cambodia-based intrusion cluster that primarily targets financial organizations in Southeast Asia, in addition to a smaller number of large financial organizations globally. ARTEX What defenders need to know › Microsoft has observed Storm-3358 use ARTEX in combination with conventional automated tools to scan systems connected to the public internet, exploit security flaws including anonymous file upload and server-side request forgery (SSRF), and install open-source remote access trojans (RATs). Storm-3358 has used the WISP, vshell, and AdaptixC2 RATs for persistence and lateral movement. Microsoft has observed ARTEX agents using utilities like netcat and curl to download these RATs to compromised systems, as shown in Figure 1. THREAT ACTORS ABUSE ARTEX To search public repositories for exposed secrets › Figure 1. Example commands that ARTEX agents used to download RATs to compromised systems. Storm-0940 ARTEX-driven attacks Automated attacks, including supply chain compromise › In recent ARTEX-related attacks, threat actors have used ARTEX agents to scan and exploit vulnerabilities in web applications, use web shells for persistence on compromised web servers, compromise credentials from public sources and compromised systems, and use compromised cloud identities for persistence and data exfiltration. ARTEX agents can also perform brute-force password attacks, password spraying, API enumeration and abuse, and database dumping. Agentic tools like ARTEX can leverage compromised credentials and systems at machine speed to move laterally, escalate privileges, and exfiltrate data. This activity illustrates an ongoing trend of threat actors accelerating all stages of the attack chain with agentic AI penetration testing frameworks, including ARTEX. As these capabilities evolve, defenders must similarly use AI to investigate and respond across large environments. While threat actors regularly use proxies and virtual private networks (VPNs) to change the source IP address of malicious traffic and bypass static detections, Microsoft is providing indicators of compromise (IOCs) to help defenders detect...",
-      "links": [
-        {
-          "label": "Mitigation and protection guidance",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#mitigation-and-protection-guidance"
-        },
-        {
-          "label": "Microsoft Defender detections",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#microsoft-defender-detections"
-        },
-        {
-          "label": "Hunting queries",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#hunting-queries"
-        },
-        {
-          "label": "Indicators of compromise",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#indicators-of-compromise"
-        },
-        {
-          "label": "ARTEX",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
-        },
-        {
-          "label": "To search public repositories for exposed secrets ›",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/"
-        },
-        {
-          "label": "Automated attacks, including supply chain compromise ›",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
-        },
-        {
-          "label": "Defensive honeypots",
-          "url": "https://learn.microsoft.com/security/zero-trust/adopt/prevent-reduce-business-damage-breach-infrastructure#create-honeypot-resources"
-        },
-        {
-          "label": "Microsoft Sentinel Deception",
-          "url": "https://github.com/Azure/Azure-Sentinel/tree/master/Solutions/HoneyTokens"
-        },
-        {
-          "label": "Investigate risk with Microsoft Entra ID Protection",
-          "url": "https://learn.microsoft.com/entra/id-protection/howto-identity-protection-investigate-risk"
-        },
-        {
-          "label": "Risk-based user sign-in protection in Microsoft Entra ID",
-          "url": "https://learn.microsoft.com/entra/identity/authentication/tutorial-risk-based-sspr-mfa"
-        },
-        {
-          "label": "What are risk detections? – Microsoft Entra ID Protection",
-          "url": "https://learn.microsoft.com/entra/id-protection/concept-identity-protection-risks#verified-threat-actor-ip"
         }
       ]
     }
