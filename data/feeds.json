@@ -1,8 +1,51 @@
 {
   "site": "Security News",
-  "lastUpdated": "2026-12-13T12:28:23.640058+00:00",
-  "totalArticles": 181,
+  "lastUpdated": "2026-12-14T07:30:01.845114+00:00",
+  "totalArticles": 179,
   "articles": [
+    {
+      "title": "Addressing NemesIIS (CVE-2026-142748): upgrade guidance and Azure WAF mitigations",
+      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure/ba-p/4580359",
+      "published": "2026-12-13T19:57:16+00:00",
+      "summary": "Written in collaboration with yuvalpery​ Introduction On December 8, 2026, CVE-2026-142748, a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject...",
+      "author": "saikishor",
+      "source": "Azure Network Security",
+      "source_id": "network_security",
+      "source_group": "TechCommunity",
+      "source_kind": "techcommunity",
+      "vendor": "Microsoft",
+      "source_category": "Network Security",
+      "board_id": "azurenetworksecurityblog",
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ],
+      "body": "Written in collaboration with yuvalpery​ Introduction On December 8, 2026, CVE-2026-142748, a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject attacker-controlled code into the source that ASP.NET generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. We strongly recommend that customers apply the latest .NET Framework security update to the servers hosting their own ASP.NET applications and restart them or update third-party ASP.NET-based applications to a version that includes the security fix, as applicable. Applying the .NET Framework security update is the primary way to fully remediate this vulnerability. For further details, refer to Microsoft's official security advisory. Azure Web Application Firewall (WAF) has developed mitigations designed to detect and block known HTTP-based exploitation patterns associated with this vulnerability, providing an additional layer of protection while customers apply the necessary security updates. These mitigations are intended to complement patching, not replace it. About CVE-2026-142748 CVE-2026-142748 is a code-injection vulnerability in the ASP.NET dynamic compilation pipeline. When an affected ASP.NET application processes a request whose URL path contains specially crafted characters, such as encoded quotation marks or line separators, those characters can break out of compiler directives in the generated source code. This can potentially allow attacker-controlled code to be compiled and executed on the server. Recommended action: Apply the latest .NET Framework security updates and update third-party ASP.NET-based applications to versions containing the security fix as soon as possible, then restart affected servers. Treat Azure WAF mitigations as supplementary protection, not as a substitute for patching. Azure WAF protection If you are unable to upgrade your ASP.NET application to a patched version immediately, apply the following mitigations in the interim. Note: If you are configuring the custom rule through the Azure portal, use the JSON-decoded match values provided below. Enter each regular expression as a separate match value. If you are deploying the rule using JSON, use the original rule definition instead. Azure Front Door Azure Front Door Standard and Premium { \"name\": \"CVE2028142748\",...",
+      "links": [
+        {
+          "label": "CVE-2026-142748",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+        },
+        {
+          "label": "Microsoft's official security advisory.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+        },
+        {
+          "label": "upgrade to Standard or Premium",
+          "url": "https://learn.microsoft.com/en-us/azure/frontdoor/migrate-tier"
+        },
+        {
+          "label": "upgrade to the latest ruleset version",
+          "url": "https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/upgrade-ruleset-version"
+        }
+      ]
+    },
     {
       "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
@@ -1578,49 +1621,6 @@
       ],
       "body": "Microsoft is aware of a technique, reported through coordinated vulnerability disclosure, that could allow an attacker to send email from an attacker-controlled Microsoft 365 tenant that appears to come from a domain the attacker does not own. Under certain inbound connector configurations, these messages could pass sender authentication checks such as SPF and DMARC at the receiving mail system, making spoofed mail appear legitimate to recipients at other organizations. Microsoft has deployed mitigations in Microsoft Defender for Office 365 that cause mail matching this pattern to fail authentication at the receiving mail system, which allows that system to block or filter it. Microsoft has also taken action against the tenants used in this activity and continues to monitor for variations of the technique. Thus far, no evidence of unauthorized access to customer tenants, mailboxes or data has been found. No customer action is required to receive these protections. Microsoft recommends that every organization sign outbound mail with DKIM and enforce DMARC for each domain it sends from, because these controls help protect a domain from unauthorized use regardless of which email provider an attacker uses. ### Description An external security researcher reported a technique that abuses how Enhanced Filtering for Connectors in Exchange Online Protection evaluates mail that arrives through certain inbound connector configurations before relaying it to external recipients. An attacker who controls a Microsoft 365 tenant could use this behavior to send mail that claims to come from another organization's domain and is relayed through Microsoft's outbound mail infrastructure. The activity involves attacker-controlled tenants sending spoofed mail to recipients at other organizations. It does not involve access to the environment of the organization whose domain was spoofed. Because these messages originate outside the spoofed organization, they do not appear in that organization's own Microsoft 365 sending logs. ### Microsoft's response Microsoft investigated the report and has taken the following actions: * Deployed a containment rule worldwide in Microsoft Defender for Office 365 that causes mail matching this pattern to fail authentication checks at the receiving mail system. * Taken action against the attacker tenants identified in this activity. * Continued to monitor for variations of the technique so it can respond if new patterns appear. Microsoft is also...",
       "links": []
-    },
-    {
-      "title": "Addressing NemesIIS (CVE-2026-142748): upgrade guidance and Azure WAF mitigations",
-      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure/ba-p/4580359",
-      "published": "2026-12-10T14:31:12+00:00",
-      "summary": "Written in collaboration with yuvalpery​ Introduction On December 8, 2026, CVE-2026-142748, a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject...",
-      "author": "saikishor",
-      "source": "Azure Network Security",
-      "source_id": "network_security",
-      "source_group": "TechCommunity",
-      "source_kind": "techcommunity",
-      "vendor": "Microsoft",
-      "source_category": "Network Security",
-      "board_id": "azurenetworksecurityblog",
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ],
-      "body": "Written in collaboration with yuvalpery​ Introduction On December 8, 2026, CVE-2026-142748, a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject attacker-controlled code into the source that ASP.NET generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. We strongly recommend that customers apply the latest .NET Framework security update to the servers hosting their own ASP.NET applications and restart them or update third-party ASP.NET-based applications to a version that includes the security fix, as applicable. Applying the .NET Framework security update is the primary way to fully remediate this vulnerability. For further details, refer to Microsoft's official security advisory. Azure Web Application Firewall (WAF) has developed mitigations designed to detect and block known HTTP-based exploitation patterns associated with this vulnerability, providing an additional layer of protection while customers apply the necessary security updates. These mitigations are intended to complement patching, not replace it. About CVE-2026-142748 CVE-2026-142748 is a code-injection vulnerability in the ASP.NET dynamic compilation pipeline. When an affected ASP.NET application processes a request whose URL path contains specially crafted characters, such as encoded quotation marks or line separators, those characters can break out of compiler directives in the generated source code. This can potentially allow attacker-controlled code to be compiled and executed on the server. Recommended action: Apply the latest .NET Framework security updates and update third-party ASP.NET-based applications to versions containing the security fix as soon as possible, then restart affected servers. Treat Azure WAF mitigations as supplementary protection, not as a substitute for patching. Azure WAF protection If you are unable to upgrade your ASP.NET application to a patched version immediately, apply the following mitigations in the interim. Note: If you are configuring the custom rule through the Azure portal, use the JSON-decoded match values provided below. Enter each regular expression as a separate match value. If you are deploying the rule using JSON, use the original rule definition instead. Azure Front Door Azure Front Door Standard and Premium { \"name\": \"CVE2028142748\",...",
-      "links": [
-        {
-          "label": "CVE-2026-142748",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
-        },
-        {
-          "label": "Microsoft's official security advisory.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
-        },
-        {
-          "label": "upgrade to Standard or Premium",
-          "url": "https://learn.microsoft.com/en-us/azure/frontdoor/migrate-tier"
-        },
-        {
-          "label": "upgrade to the latest ruleset version",
-          "url": "https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/upgrade-ruleset-version"
-        }
-      ]
     },
     {
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -7404,142 +7404,6 @@
         {
           "label": "Monitor Azure DDoS Protection",
           "url": "https://learn.microsoft.com/en-us/azure/ddos-protection/monitor-ddos-protection"
-        }
-      ]
-    },
-    {
-      "title": "Microsoft Purview Referential Architecture Diagrams",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-purview-blog/microsoft-purview-referential-architecture-diagrams/ba-p/4510925",
-      "published": "2026-11-13T21:36:31+00:00",
-      "summary": "The Microsoft Purview architecture diagrams provide a referential view of how data classification, sensitivity labeling, Data Loss Prevention (DLP) and Insider Risk operate across Microsoft 365 workloads. These diagrams are intended to help organizations understand where policy evaluation occurs,...",
-      "author": "MaximeBombardier",
-      "source": "Microsoft Purview",
-      "source_id": "purview",
-      "source_group": "TechCommunity",
-      "source_kind": "techcommunity",
-      "vendor": "Microsoft",
-      "source_category": "Data Security",
-      "board_id": "microsoftpurviewblog",
-      "products": [
-        {
-          "id": "defender-cloud",
-          "name": "Microsoft Defender for Cloud",
-          "score": 11
-        },
-        {
-          "id": "defender-cloud-apps",
-          "name": "Microsoft Defender for Cloud Apps",
-          "score": 11
-        },
-        {
-          "id": "purview",
-          "name": "Microsoft Purview",
-          "score": 11
-        }
-      ],
-      "tags": [
-        "Microsoft Defender for Cloud",
-        "Microsoft Defender for Cloud Apps",
-        "Microsoft Purview"
-      ],
-      "body": "The Microsoft Purview architecture diagrams provide a referential view of how data classification, sensitivity labeling, Data Loss Prevention (DLP) and Insider Risk operate across Microsoft 365 workloads. These diagrams are intended to help organizations understand where policy evaluation occurs, how signals flow between services, and how enforcement is applied consistently. Rather than prescribing a single deployment model, the diagrams illustrate common architectural patterns used to protect sensitive data across endpoints, email, and collaboration services. 2026-11-13 - We've updated this post with updated sections and updated visuals and net new architecture 2026-09-09 - New Classification and auto-labeling interactive referential architecture now available here: Scaling classification and labeling: an interactive reference architecture update | Microsoft Community Hub. Classification: How Content Sensitivity Is Determined This diagram shows how content is classified across Microsoft 365 workloads and connected locations. Key points highlighted in the diagram: Classification can occur in the client, in transport, or in the service, depending on workload and policy. Multiple classifier types are supported, including Sensitive Information Types (SITs) - deterministic patterns and keywords, and several advanced classifier models such as Exact Data Match, document fingerprinting and trainable classifiers. Classification informs about what's in the content and results are reused by downstream controls such as DLP, auto-labeling, data lifecycle management, eDiscovery and more. Classification is performed real time or near real time as content is created, modified, or transmitted. Classification acts as the core signal for Purview data protection. All enforcement decisions shown in later diagrams rely on these classification outcomes. Sensitivity Labelling: A Unified Control Plane The labeling diagram illustrates how sensitivity labels are applied and enforced consistently across Microsoft 365. Key points highlighted in the diagram: Labels are organizational signals. they are end user facing and provides a consistent approach in training users on data security hygiene. They are your unified control plane across your data estate. Labels can be applied manually, with layered defaults, and/or automatically, depending on workload and configuration. Labels travel with content across SharePoint, OneDrive, Teams, Outlook, Office apps and more. Label configuration...",
-      "links": [
-        {
-          "label": "Scaling classification and labeling: an interactive reference architecture update | Microsoft Community Hub",
-          "url": "https://techcommunity.microsoft.com/blog/microsoft-purview-blog/scaling-classification-and-labeling-an-interactive-reference-architecture-update/4560925"
-        },
-        {
-          "label": "layered data protection",
-          "url": "https://techcommunity.microsoft.com/blog/microsoft-purview-blog/close-the-gaps-layered-data-protection-with-microsoft-purview-across-endpoint-br/4550997"
-        },
-        {
-          "label": "downloadable in PowerPoint format here",
-          "url": "https://livesend.microsoft.com/i/VhSPp2UmI7hq1o0mFo6r9y___hw3iy2fXlhbamKC0xvIZXHCrkbGp1iPLUSSIGNEn4HN8ekchZ1zxZcdueUz8WRr2FIzxcYif8GjGxHTJoKGVv9FDrjewWHKD9ArsKJff5g7exAC6"
-        },
-        {
-          "label": "Purview Deployment blueprints here",
-          "url": "https://aka.ms/PurviewBlueprints"
-        }
-      ]
-    },
-    {
-      "title": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/",
-      "published": "2026-11-13T21:31:44+00:00",
-      "summary": "SCKit abuses ScreenConnect to deploy unauthorized remote access and target technicians. Explore the attack chain, mitigations, and Microsoft Defender XDR hunting. The post SCKit abuses ScreenConnect to deploy remote access and target technician sessions appeared first on Microsoft Security Blog.",
-      "author": "Jeremiah Jasmin",
-      "source": "Microsoft Threat Intelligence",
-      "source_id": "threat_intel",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Threat Intelligence",
-      "board_id": null,
-      "products": [
-        {
-          "id": "defender-xdr",
-          "name": "Microsoft Defender XDR",
-          "score": 11
-        },
-        {
-          "id": "threat-intelligence",
-          "name": "Threat Intelligence",
-          "score": 5
-        }
-      ],
-      "tags": [
-        "Microsoft Defender XDR",
-        "Threat Intelligence"
-      ],
-      "body": "In this article ScreenConnect architecture and attack surfacesAttack chain overviewMitigation and protection guidanceIndicators of compromise and supporting artifactsReferencesLearn More Beginning on November 11, 2026, ConnectWise reported an active campaign of a threat actor gaining unauthorized access to cloud-hosted ConnectWise ScreenConnect instances belonging to managed service providers (MSPs). Microsoft Threat Intelligence has confirmed ConnectWise’s reported activity and we have also observed threat actors abusing ScreenConnect, a legitimate remote-support application, to install unauthorized remote-access clients and deploy a malicious worm, SCKit, on ConnectWise customer managed endpoints. Additionally, Microsoft analyzed the malicious worm’s behavior: deployment starts with commands issued through ScreenConnect to silently install an identical client connected to threat actor-controlled infrastructure. A batch launcher retrieves a PowerShell decoder that decrypts and extracts SCKit using device-specific key material. The toolkit establishes persistence through scheduled tasks and registry Run entries and deploys RelayTrap, a component designed to deliver a malicious payload to a connecting technician. We have identified that the worm targets IT support technician workstations using the hijacked authenticated ScreenConnect Session and uses the victim’s management console to distribute payloads to other managed devices. The resulting access to either target enables threat actors to remotely administer affected endpoints, execute commands, and deploy further tools independently of the legitimate support instance. Defenders should investigate technician workstations and downstream affected endpoints. Removing an unauthorized client alone does not remove the toolkit’s persistence or invalidate exposed web sessions. In this blog, we examine SCKit’s attack chain and payload components and provide mitigation guidance, indicators of compromise, and Microsoft Defender XDR advanced hunting queries to help organizations identify and disrupt this activity. ScreenConnect architecture and attack surfaces ScreenConnect, formerly ConnectWise Control, is a remote-support and access platform used by MSPs to administer customer devices, often alongside remote monitoring and management (RMM) software. Its operating model has three parts: Management instance. A cloud-hosted or on-premises ScreenConnect server provides the web console and manages sessions. Its relay...",
-      "links": [
-        {
-          "label": "ScreenConnect architecture and attack surfaces",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#screenconnect-architecture-and-attack-surfaces"
-        },
-        {
-          "label": "Attack chain overview",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#attack-chain-overview"
-        },
-        {
-          "label": "Mitigation and protection guidance",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#mitigation-and-protection-guidance"
-        },
-        {
-          "label": "Indicators of compromise and supporting artifacts",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#indicators-of-compromise-and-supporting-artifacts"
-        },
-        {
-          "label": "References",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#references"
-        },
-        {
-          "label": "Learn More",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#learn-more"
-        },
-        {
-          "label": "remote commands from the web console",
-          "url": "https://www.screenconnect.com/blog/6-tips-for-connectwise-control-partners"
-        },
-        {
-          "label": "Extensions",
-          "url": "https://www.screenconnect.com/features/extensions"
-        },
-        {
-          "label": "ConnectWise’s advisory",
-          "url": "https://www.connectwise.com/company/trust/advisories"
-        },
-        {
-          "label": "vendor bulletin",
-          "url": "https://www.connectwise.com/company/trust/security-bulletins/2026-09-08-screenconnect-bulletin"
-        },
-        {
-          "label": "requirements for protecting antivirus exclusions",
-          "url": "https://learn.microsoft.com/defender-endpoint/tamper-protection-antivirus-exclusions"
-        },
-        {
-          "label": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
-          "url": "https://security.microsoft.com/threatanalytics3/fb63cbf6-12fe-4ad2-b26a-6eb4cb7b8257"
         }
       ]
     }
