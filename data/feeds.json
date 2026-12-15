@@ -1,8 +1,157 @@
 {
   "site": "Security News",
-  "lastUpdated": "2026-12-14T07:30:01.845114+00:00",
-  "totalArticles": 179,
+  "lastUpdated": "2026-12-15T09:46:40.809874+00:00",
+  "totalArticles": 180,
   "articles": [
+    {
+      "title": "Introducing ingest-time normalization in Microsoft Sentinel with managed parsers",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163",
+      "published": "2026-12-14T22:16:01+00:00",
+      "summary": "Security teams collect data from a growing mix of cloud platforms, identity providers, network devices, and security tools. Each source brings its own formats and field names. Making that telemetry consistent takes work, often repeated every time a query runs. Ingest-time normalization moves that...",
+      "author": "chenjame",
+      "source": "Microsoft Sentinel",
+      "source_id": "sentinel",
+      "source_group": "TechCommunity",
+      "source_kind": "techcommunity",
+      "vendor": "Microsoft",
+      "source_category": "SIEM / SOAR",
+      "board_id": "microsoftsentinelblog",
+      "products": [
+        {
+          "id": "sentinel",
+          "name": "Microsoft Sentinel",
+          "score": 10
+        }
+      ],
+      "tags": [
+        "Microsoft Sentinel"
+      ],
+      "body": "Security teams collect data from a growing mix of cloud platforms, identity providers, network devices, and security tools. Each source brings its own formats and field names. Making that telemetry consistent takes work, often repeated every time a query runs. Ingest-time normalization moves that work earlier in the data pipeline. Through the new Parser Management experience in Data Management, teams can apply Microsoft-managed parsers to supported security data streams and store normalized records in Advanced Security Information Model (ASIM) tables. The result: reusable, query-ready security data, with integrated controls for managing normalization. A simpler path to normalized data ASIM is Microsoft Sentinel’s normalization foundation. With ingest-time normalization and Parser Management, teams can: Normalize incoming data: Apply supported Microsoft-managed parsers during ingestion rather than repeating normalization at query time. Reuse persisted records: Query normalized data in ASIM tables across detections, hunting, investigations, workbooks, and agentic scenarios. Manage parsers centrally: Discover and configure parsers through an integrated experience, with versioning and output controls, instead of manually maintaining custom DCR transformations. This new addition makes normalization easier to adopt while preserving options for teams that need more flexibility. Less data preparation, more security analysis Analysts and agents can now focus on investigating activity rather than reconciling source-specific fields. Detection engineers can build source-independent logic, and teams can reuse common ASIM fields across queries and workflows. As Deloitte describes it: “Ingest-time normalization allows us to standardize security data as it is ingested into Microsoft Sentinel, reducing the dependency on query-time transformations and custom parsers. This simplifies KQL queries, improve consistency across different data sources, and make normalized data easier to reuse across analytics, hunting, workbooks, and other security use cases.” Ingest-time and query-time normalization work together Ingest-time normalization complements instead of replacing existing normalization approaches. Query-time ASIM normalization remains valuable for historical records, custom mappings, evolving requirements, and sources without supported ingest-time parsers. It provides flexibility without requiring previously ingested data to be rewritten. Custom ingestion-time...",
+      "links": [
+        {
+          "label": "Normalization Overview",
+          "url": "https://learn.microsoft.com/en-us/azure/sentinel/normalization"
+        },
+        {
+          "label": "Ingest Time Normalization with Parser Management",
+          "url": "https://learn.microsoft.com/en-us/azure/sentinel/normalization-manage-ingest-time-parsers"
+        }
+      ]
+    },
+    {
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "published": "2026-12-14T18:45:07+00:00",
+      "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used...",
+      "author": "Caroline Royster",
+      "source": "Microsoft Security Blog",
+      "source_id": "mssecurity",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Security Blog",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ],
+      "body": "In this article Attack chain overviewUse of an agentic offensive frameworkTechnical analysisMitigation, protection, and response recommendationsIndicators of Compromise (IOCs) In early December 2026, Microsoft Threat Intelligence investigated a software supply chain attack that delivered credential-stealing malware to endpoints across hundreds of organizations. The campaign, initially reported by Field Effect, involved the updater for SerDia, the official engine-diagnostic software of German industrial engine manufacturer DEUTZ AG. Microsoft’s investigation into the campaign found that threat actors leveraged an agentic offensive framework (AOF), potentially an ARTEX derivative. Using the framework, threat actors breached the hosting service for the company’s update channel and pushed out a rapidly adaptive series of malicious updates to harvest and exfiltrate credentials from affected devices. We observed the revision and re-delivery of the collection script seven times in under two hours, a pace consistent with agentic tooling. Each re-delivery occurred through the compromised updater, allowing the operator to change and re-run collection logic at scale without a new intrusion step. This campaign marks a notable progression in agentic attacks, with threat actors using an AOF to turn the breach of a single software update channel into large-scale credential theft using iteratively authored and executed scripts. Microsoft has documented threat actors using agentic frameworks to discover exposed credentials, exploit internet-facing applications, and pursue follow-on access at machine speed. These capabilities compress the time available for defenders to investigate and contain an intrusion, while allowing attackers to pursue multiple targets and rapidly adjust their methods after failures. Organizations should identify affected endpoints, contain malicious execution, and assess which credentials and sessions may have been exposed. Removing the payload alone does not invalidate stolen authentication material. Subsequent investigations must also separately establish the extent of AI involvement; iterative scripts and naming patterns alone do not prove that an agentic framework directed the operation. In this blog, we examine the delivery path, reconstruct the attack chain, explain the toolkit’s credential collection and upload logic, and share mitigation guidance, Microsoft Defender detections, advanced hunting queries, and indicators of compromise (IOCs)....",
+      "links": [
+        {
+          "label": "Attack chain overview",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#attack-chain-overview"
+        },
+        {
+          "label": "Use of an agentic offensive framework",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#use-of-an-agentic-offensive-framework"
+        },
+        {
+          "label": "Technical analysis",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#technical-analysis"
+        },
+        {
+          "label": "Mitigation, protection, and response recommendations",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#mitigation-protection-and-response-recommendations"
+        },
+        {
+          "label": "Indicators of Compromise (IOCs)",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#indicators-of-compromise-iocs"
+        },
+        {
+          "label": "initially reported by Field Effect",
+          "url": "https://fieldeffect.com/blog/credential-stealing-vbs-malware-deutz"
+        },
+        {
+          "label": "potentially an ARTEX derivative",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+        },
+        {
+          "label": "documented",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/"
+        },
+        {
+          "label": "Microsoft Defender for Endpoint",
+          "url": "https://learn.microsoft.com/defender-endpoint/respond-machine-alerts#isolate-devices-from-the-network"
+        },
+        {
+          "label": "cloud-delivered protection",
+          "url": "https://learn.microsoft.com/defender-endpoint/cloud-protection-configure"
+        },
+        {
+          "label": "tamper protection",
+          "url": "https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-overview"
+        },
+        {
+          "label": "endpoint detection and response (EDR)",
+          "url": "https://learn.microsoft.com/en-us/defender-endpoint/edr-in-block-mode"
+        }
+      ]
+    },
+    {
+      "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+      "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+      "published": "2026-12-14T12:00:00+00:00",
+      "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents...",
+      "author": "CISA",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "cisa_security",
+      "source_group": "Official CISA",
+      "source_kind": "rss",
+      "vendor": "CISA",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "cisa-advisories",
+          "name": "CISA Advisories",
+          "score": 6
+        }
+      ],
+      "tags": [
+        "CISA Advisories"
+      ],
+      "body": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affecting SMEs can disrupt business operations, harm economic stability, and reduce organizational resilience. SMEs face increasing cyber threats while navigating resource constraints, limited cybersecurity expertise, and digital dependencies that increase exposure and potential compromise. The statement highlights cybersecurity initiatives, resources, and tools used across G7 partner countries that can help strengthen SME cybersecurity. These include cyber hygiene guidance, cybersecurity maturity assessment tools, certifications, trusted service providers, secure products, insurance and banking incentives, and financial support programs. The statement calls for a collaborative, whole-of-ecosystem approach that provides SMEs with practical cybersecurity resources, recognizes and rewards stronger cybersecurity practices, and promotes Secure by Design technologies. SMEs implementing cybersecurity measures may experience reputational and commercial benefits—including increased customer trust, business continuity, financial resilience, and reduced legal and regulatory exposure. Visit CISA’s resources for small and medium businesses.",
+      "links": [
+        {
+          "label": "joint statement",
+          "url": "https://cyber.gouv.fr/en/publications/jointly-led-international-publications/statement-on-strengthening-small-and-medium-sized-enterprises-cybersecurity-capabilities/"
+        },
+        {
+          "label": "Secure by Design",
+          "url": "https://www.cisa.gov/securebydesign"
+        },
+        {
+          "label": "resources for small and medium businesses",
+          "url": "https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/smb-resources"
+        }
+      ]
+    },
     {
       "title": "Addressing NemesIIS (CVE-2026-142748): upgrade guidance and Azure WAF mitigations",
       "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure/ba-p/4580359",
@@ -293,41 +442,6 @@
         {
           "label": "Microsoft Defender Vulnerability Management",
           "url": "https://learn.microsoft.com/defender-vulnerability-management/tvm-remediation"
-        }
-      ]
-    },
-    {
-      "title": "Introducing ingest-time normalization in Microsoft Sentinel with managed parsers",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163",
-      "published": "2026-12-11T18:45:25+00:00",
-      "summary": "Security teams collect data from a growing mix of cloud platforms, identity providers, network devices, and security tools. Each source brings its own formats and field names. Making that telemetry consistent takes work, often repeated every time a query runs. Ingest-time normalization moves that...",
-      "author": "chenjame",
-      "source": "Microsoft Sentinel",
-      "source_id": "sentinel",
-      "source_group": "TechCommunity",
-      "source_kind": "techcommunity",
-      "vendor": "Microsoft",
-      "source_category": "SIEM / SOAR",
-      "board_id": "microsoftsentinelblog",
-      "products": [
-        {
-          "id": "sentinel",
-          "name": "Microsoft Sentinel",
-          "score": 10
-        }
-      ],
-      "tags": [
-        "Microsoft Sentinel"
-      ],
-      "body": "Security teams collect data from a growing mix of cloud platforms, identity providers, network devices, and security tools. Each source brings its own formats and field names. Making that telemetry consistent takes work, often repeated every time a query runs. Ingest-time normalization moves that work earlier in the data pipeline. Through the new Parser Management experience in Data Management, teams can apply Microsoft-managed parsers to supported security data streams and store normalized records in Advanced Security Information Model (ASIM) tables. The result: reusable, query-ready security data, with integrated controls for managing normalization. A simpler path to normalized data ASIM is Microsoft Sentinel’s normalization foundation. With ingest-time normalization and Parser Management, teams can: Normalize incoming data: Apply supported Microsoft-managed parsers during ingestion rather than repeating normalization at query time. Reuse persisted records: Query normalized data in ASIM tables across detections, hunting, investigations, workbooks, and agentic scenarios. Manage parsers centrally: Discover and configure parsers through an integrated experience, with versioning and output controls, instead of manually maintaining custom DCR transformations. This new addition makes normalization easier to adopt while preserving options for teams that need more flexibility. Less data preparation, more security analysis Analysts and agents can now focus on investigating activity rather than reconciling source-specific fields. Detection engineers can build source-independent logic, and teams can reuse common ASIM fields across queries and workflows. As Deloitte describes it: “Ingest-time normalization allows us to standardize security data as it is ingested into Microsoft Sentinel, reducing the dependency on query-time transformations and custom parsers. This simplifies KQL queries, improve consistency across different data sources, and make normalized data easier to reuse across analytics, hunting, workbooks, and other security use cases.” Ingest-time and query-time normalization work together Ingest-time normalization complements instead of replacing existing normalization approaches. Query-time ASIM normalization remains valuable for historical records, custom mappings, evolving requirements, and sources without supported ingest-time parsers. It provides flexibility without requiring previously ingested data to be rewritten. Custom ingestion-time...",
-      "links": [
-        {
-          "label": "Normalization Overview",
-          "url": "https://learn.microsoft.com/en-us/azure/sentinel/normalization"
-        },
-        {
-          "label": "Ingest Time Normalization with Parser Management",
-          "url": "https://learn.microsoft.com/en-us/azure/sentinel/normalization-manage-ingest-time-parsers"
         }
       ]
     },
@@ -2222,7 +2336,7 @@
       "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
       "published": "2026-12-10T12:00:00+00:00",
-      "summary": "Update December 11, 2026: CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework...",
+      "summary": "Update December 14, 2026: CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised. Update December 11, 2026: CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known...",
       "author": "CISA",
       "source": "CISA Cybersecurity Advisories",
       "source_id": "cisa_security",
@@ -2247,7 +2361,7 @@
         "CISA Advisories",
         "NCSC Guidance"
       ],
-      "body": "Update December 11, 2026: CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748, known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. CVE-2026-105519 is an improper resolution of path equivalence in IIS that can allow for unauthenticated threat actors to bypass certain application restrictions, allowing for remote code execution. Successful exploitation of either vulnerability could result in cyber threat actors stealing sensitive data and causing disruptions to online services. The vulnerability, CVE-2026-142748, is present in the following .NET Framework versions, depending on the underlying Windows release: .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8, and 4.8.1. The vulnerability, CVE-2026-105519, is present in multiple versions of Windows Server, Windows 11, and Windows 10. Consult Microsoft’s guidance, .NET Framework Remote Code Execution Vulnerability and Microsoft Internet Information Services Remote Code Execution Vulnerability, for additional information on identifying affected versions and security updates. CISA added CVE-2026-142748 to its KEV Catalog on Dec. 9, 2026, and CVE-2026-105519 on Dec. 10, 2026. Actions to Take CISA urges organizations to immediately take the following actions to help defend their networks: Apply Dec. 8, 2026 .NET Framework and Dec. 10, 2026 Windows and Windows Server security updates and restart affected systems, prioritizing internet-facing IIS servers (including hosts with default IIS/ASP.NET configurations). After restarting, verify the security updates are properly installed and the .NET Framework version is correct. If unable to patch immediately, consider restricting access to internet-facing IIS servers where possible by configuring web application firewall (WAF) rules to block known exploitation attempts. Consult Microsoft’s Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations and Customer guidance for the out-of-band IIS security update CVE-2026-105519 for additional guidance. Note: WAF rules are a temporary compensating control and do not...",
+      "body": "Update December 14, 2026: CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised. Update December 11, 2026: CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748, known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. CVE-2026-105519 is an improper resolution of path equivalence in IIS that can allow for unauthenticated threat actors to bypass certain application restrictions, allowing for remote code execution. Successful exploitation of either vulnerability could result in cyber threat actors stealing sensitive data and causing disruptions to online services. The vulnerability, CVE-2026-142748, is present in the following .NET Framework versions, depending on the underlying Windows release: .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8, and 4.8.1. The vulnerability, CVE-2026-105519, is present in multiple versions of Windows Server, Windows 11, and Windows 10. Consult Microsoft’s guidance, .NET Framework Remote Code Execution Vulnerability and Microsoft Internet Information Services Remote Code Execution Vulnerability, for additional information on identifying affected versions and security updates. CISA added CVE-2026-142748 to its KEV Catalog on Dec. 9, 2026, and CVE-2026-105519 on Dec. 10, 2026. Actions to Take CISA urges organizations to immediately take the following actions to help defend their networks: Apply Dec. 8, 2026 .NET Framework and Dec. 10, 2026 Windows and Windows Server security updates and restart affected systems, prioritizing internet-facing IIS servers (including hosts with default IIS/ASP.NET configurations). After restarting, verify the security updates are properly installed and the .NET Framework version is correct. If unable to patch immediately, consider restricting access to internet-facing IIS servers where possible by configuring web application firewall (WAF) rules to block known exploitation attempts. Consult Microsoft’s Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations...",
       "links": [
         {
           "label": "CVE-2026-142748",
@@ -2278,6 +2392,10 @@
           "url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519"
         },
         {
+          "label": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+        },
+        {
           "label": "Critical vulnerability impacting Microsoft .NET Framework and ASP.NET",
           "url": "https://www.cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748"
         },
@@ -2292,10 +2410,6 @@
         {
           "label": "NemesIIS: The Path to RCE in Microsoft IIS",
           "url": "https://www.slcyber.io/research/nemesiis-writeup"
-        },
-        {
-          "label": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
-          "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
         }
       ]
     },
@@ -2339,6 +2453,37 @@
         {
           "label": "bring-your-own-key (BYOK) mode",
           "url": "https://docs.github.com/en/copilot/how-tos/copilot-sdk/auth/byok"
+        }
+      ]
+    },
+    {
+      "title": "CVE-2026-146624 - Local Privilege Escalation in RES ssh_keygen PAM Module",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-211-aws/",
+      "published": "2026-12-09T19:50:02+00:00",
+      "summary": "Bulletin ID: 2026-211-AWS Publication Date: 12/09/2026 11:30 AM PST Description: We identified CVE-2026-146624, an issue in the ssh_keygen PAM module in Research and Engineering Studio (RES) before 2026.09. The module followed symbolic links when changing ownership of a user's SSH directory, which...",
+      "author": "aws@amazon.com",
+      "source": "AWS Security Bulletins",
+      "source_id": "aws_security",
+      "source_group": "Official AWS",
+      "source_kind": "rss",
+      "vendor": "AWS",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "aws-security",
+          "name": "AWS Security",
+          "score": 9
+        }
+      ],
+      "tags": [
+        "AWS Security"
+      ],
+      "body": "Bulletin ID: 2026-211-AWS Publication Date: 12/09/2026 11:30 AM PST Description: We identified CVE-2026-146624, an issue in the ssh_keygen PAM module in Research and Engineering Studio (RES) before 2026.09. The module followed symbolic links when changing ownership of a user's SSH directory, which might allow an authenticated non-admin user to gain root access on a Linux virtual desktop host via a crafted symbolic link. Impacted versions: < 2026.09 Refer to the article for the most up-to-date and complete information.",
+      "links": [
+        {
+          "label": "Refer to the article",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-211-aws/"
         }
       ]
     },
@@ -2431,6 +2576,37 @@
       ],
       "tags": [
         "NCSC Guidance"
+      ]
+    },
+    {
+      "title": "CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/",
+      "published": "2026-12-08T20:27:26+00:00",
+      "summary": "Bulletin ID: 2026-210-AWS Publication Date: 12/08/2026 11:30 AM PST Description: We identified CVE-2026-146623, an issue in the AWS CDK stack provisioning of Aspire.Hosting.AWS. Unverified ownership of the AWS CDK bootstrap asset Amazon S3 bucket in the provisioning component in the AWS...",
+      "author": "aws@amazon.com",
+      "source": "AWS Security Bulletins",
+      "source_id": "aws_security",
+      "source_group": "Official AWS",
+      "source_kind": "rss",
+      "vendor": "AWS",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "aws-security",
+          "name": "AWS Security",
+          "score": 9
+        }
+      ],
+      "tags": [
+        "AWS Security"
+      ],
+      "body": "Bulletin ID: 2026-210-AWS Publication Date: 12/08/2026 11:30 AM PST Description: We identified CVE-2026-146623, an issue in the AWS CDK stack provisioning of Aspire.Hosting.AWS. Unverified ownership of the AWS CDK bootstrap asset Amazon S3 bucket in the provisioning component in the AWS Aspire.Hosting.AWS .NET package from 13.3.0 before 13.7.4 might allow a remote unauthenticated actor to read CDK file assets, including AWS Lambda deployment packages and nested AWS CloudFormation templates, and to replace the Lambda code and nested templates that AWS CloudFormation deploys in the customer's account. Impacted versions: >= 13.3.0 AND < 13.7.4 Refer to the article for the most up-to-date and complete information.",
+      "links": [
+        {
+          "label": "Refer to the article",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-210-aws/"
+        }
       ]
     },
     {
@@ -3685,81 +3861,6 @@
       ]
     },
     {
-      "title": "Siemens Industrial Edge",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-      "published": "2026-12-08T12:00:00+00:00",
-      "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available....",
-      "author": "CISA",
-      "source": "CISA Cybersecurity Advisories",
-      "source_id": "cisa_security",
-      "source_group": "Official CISA",
-      "source_kind": "rss",
-      "vendor": "CISA",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "cisa-advisories",
-          "name": "CISA Advisories",
-          "score": 6
-        }
-      ],
-      "tags": [
-        "CISA Advisories"
-      ],
-      "body": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens Industrial Edge are affected: Industrial Edge Cloud Device (IECD) vers:all/* (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634) Industrial Edge Device Kit - arm64 vers:all/* (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634) Industrial Edge Device Kit - x86-64 vers:all/* (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634) Industrial Edge Hub vers:all/* () Industrial Edge Management Cloud vers:all/* () Industrial Edge Management Pro V1 vers:all/* () Industrial Edge Management Pro V2 vers:all/* () Industrial Edge Management Virtual vers:all/* () Industrial Edge Own Device (IEOD) vers:all/* (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634) Industrial Edge Virtual Device (IEVD) vers:all/* (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634) CVSS Vendor Equipment v3 8.1 Siemens Industrial Edge Cloud Device (IECD) 2 Vulnerabilities Use After Free, Integer Underflow (Wrap or Wraparound) Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-113425 When NGINX Plus or NGINX Open Source is configured as a mail proxy, undisclosed traffic can cause a use-after-free in an nginx worker process. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR. Impact: A remote unauthenticated attacker may crash an nginx worker process or corrupt its memory, disrupting service. Remote code execution is a potential impact. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated. Read More 5 Affected Products Industrial Edge Cloud Device (IECD) Product Status: known_affected, known_not_affected Remediations None availableCurrently no fix is available Industrial Edge Virtual Device (IEVD) Product Status: known_affected, known_not_affected Remediations None...",
-      "links": [
-        {
-          "label": "View CSAF",
-          "url": "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-06.json"
-        },
-        {
-          "label": "Expand All +",
-          "url": "https://www.cisa.gov/#"
-        },
-        {
-          "label": "CWE-416 Use After Free",
-          "url": "https://cwe.mitre.org/data/definitions/416.html"
-        },
-        {
-          "label": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
-        },
-        {
-          "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-113425"
-        },
-        {
-          "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-121810"
-        },
-        {
-          "label": "CWE-191 Integer Underflow (Wrap or Wraparound)",
-          "url": "https://cwe.mitre.org/data/definitions/191.html"
-        },
-        {
-          "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-123007"
-        },
-        {
-          "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-123633"
-        },
-        {
-          "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-123634"
-        },
-        {
-          "label": "not accessible from the internet",
-          "url": "https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01"
-        },
-        {
-          "label": "control systems security recommended practices",
-          "url": "https://www.cisa.gov/resources-tools/resources/ics-recommended-practices"
-        }
-      ]
-    },
-    {
       "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
       "link": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
       "published": "2026-12-08T12:00:00+00:00",
@@ -4597,10 +4698,10 @@
       ]
     },
     {
-      "title": "Outsourced IT? Make Cyber Essentials easier",
-      "link": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+      "link": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
       "published": "2026-12-02T12:00:00+00:00",
-      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
+      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
       "author": "",
       "source": "NCSC Security Feed",
       "source_id": "ncsc_security",
@@ -4621,10 +4722,10 @@
       ]
     },
     {
-      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
-      "link": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "link": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
       "published": "2026-12-02T12:00:00+00:00",
-      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
       "author": "",
       "source": "NCSC Security Feed",
       "source_id": "ncsc_security",
@@ -4881,10 +4982,10 @@
       ]
     },
     {
-      "title": "A major step change in AI's offensive cyber capability demands a response",
-      "link": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "title": "NCSC statement on recent post-quantum cryptography research",
+      "link": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
       "published": "2026-12-01T12:00:00+00:00",
-      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
       "author": "",
       "source": "NCSC Security Feed",
       "source_id": "ncsc_security",
@@ -4905,10 +5006,10 @@
       ]
     },
     {
-      "title": "NCSC statement on recent post-quantum cryptography research",
-      "link": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "link": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
       "published": "2026-12-01T12:00:00+00:00",
-      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
       "author": "",
       "source": "NCSC Security Feed",
       "source_id": "ncsc_security",
@@ -4991,73 +5092,6 @@
         {
           "label": "Refer to the article",
           "url": "https://aws.amazon.com/security/security-bulletins/2026-204-aws/"
-        }
-      ]
-    },
-    {
-      "title": "Defending against ARTEX with Microsoft Perception",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
-      "published": "2026-11-29T18:15:41+00:00",
-      "summary": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog.",
-      "author": "Hari Pulapaka",
-      "source": "Microsoft Security Blog",
-      "source_id": "mssecurity",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Security Blog",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ],
-      "body": "In this article Protect against a threat playbookTwo articles, one playbookTry it In a matter of weeks, ARTEX went from an open-source GitHub project to a working attack tool. Built for autonomous AI penetration testing, the framework can plan and execute an attack loop with little human intervention: a planner agent chooses the next move, worker agents run tools like nmap, curl and Impacket, and the operation continues at machine speed. That rapid evolution has caught the attention of Microsoft Threat Intelligence. Our October report on Storm-0940 examined the actor’s use of ARTEX, and our in-product Microsoft Defender Threat Intelligence report is tracking its abuse by cybercriminals targeting the financial sector. Microsoft Perception is a multi-agent system that drives security outcomes, and it puts that intelligence to work. Through playbooks, Perception brings agents together to carry out security workflows. With the Protect against a threat playbook, you can pick the Defender article from the drop-down, and four Perception agents work the threat end to end. Threat Intelligence breaks down the article, then Recon checks whether you’re exposed, Detection Authoring builds the detections, and Posture Prioritization ranks what to fix first. With ARTEX the attacker moves at machine speed, and having a single action that goes from threat intelligence to detections and fixes, and can rerun on every new report, is hugely valuable. Microsoft threat intelligence is built in with Perception, but it isn’t the only intelligence you can use. As threats like ARTEX evolve, Perception can also act on third-party sources. For this post, we ran the same playbook against two sources: our in-product Microsoft Defender Activity Profile covering ARTEX abuse targeting the financial sector and a Wiz Research article covering ARTEX activity targeting IT and software vendors. A good threat article tells you what the attacker does. It can’t tell you whether you’re exposed or what to fix first and closing that gap is usually days of analyst work. With only the article as input, we evaluated how far Perception could take the analysis, from understanding the threat to identifying exposure and recommended actions. Everything ran in Microsoft’s internal simulation environment, built to reflect a typical enterprise setup. Because it is simulated, the findings below do not represent a real production deployment. Protect against a threat playbook From Microsoft Perception, we launched...",
-      "links": [
-        {
-          "label": "Protect against a threat playbook",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#protect-against-a-threat-playbook"
-        },
-        {
-          "label": "Two articles, one playbook",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#two-articles-one-playbook"
-        },
-        {
-          "label": "Try it",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#try-it"
-        },
-        {
-          "label": "October report on Storm-0940",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
-        },
-        {
-          "label": "tracking its abuse by cybercriminals",
-          "url": "https://security.microsoft.com/threatanalytics3/26427224-e8dc-4a7c-808e-6456c300e164/overview"
-        },
-        {
-          "label": "Wiz Research article",
-          "url": "https://www.wiz.io/blog/artex-in-the-wild-storm-0940-expands-targeting-of-it-and-software-vendors"
-        },
-        {
-          "label": "here",
-          "url": "https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-overview"
-        },
-        {
-          "label": "get started",
-          "url": "https://www.microsoft.com/en-us/security/business/microsoft-perception-agentic-system"
-        },
-        {
-          "label": "Defending against ARTEX with Microsoft Perception",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/"
-        },
-        {
-          "label": "Microsoft Security Blog",
-          "url": "https://www.microsoft.com/en-us/security/blog"
         }
       ]
     },
@@ -5213,7 +5247,7 @@
       "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
       "published": "2026-11-25T18:09:06+00:00",
-      "summary": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation....",
+      "summary": "The agentic offensive framework (AOF) ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation. The...",
       "author": "Microsoft Threat Intelligence",
       "source": "Microsoft Threat Intelligence",
       "source_id": "threat_intel",
@@ -5232,11 +5266,11 @@
       "tags": [
         "Threat Intelligence"
       ],
-      "body": "In this article ARTEX: Publicly available AI-powered offensive security frameworkAI agent architectureCapabilitiesIdentifying ARTEX network activityIdentifying ARTEX system activityMitigation and protection guidanceMicrosoft Defender detectionsHuntingMITRE ATT&CK techniques Since its release in July 2026, the AI-powered penetration testing framework ARTEX has been abused by many threat actors to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation. As of November 2026, Microsoft Threat Intelligence has observed both state-sponsored and financially motivated threat actors such as Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon integrating ARTEX into their tooling. In the past few weeks, we’ve reported several distinct campaigns that abused ARTEX to search public repositories for exposed secrets, enable supply chain compromise, and scan internet-facing systems for exploitation. These campaigns illustrate how threat actors use ARTEX to automate various stages of the attack chain. Threat actors define scope and targets for ARTEX, which then uses AI agents to set verifiable goals, define tactical steps for each stage of the operation, use tools to attack targets, create graphs to track discovered systems and results of actions, and report back to the threat actor. Depending on the threat actor’s configuration and the target’s defenses, ARTEX can advance from reconnaissance to persistent, privileged access to a target organization in a matter of minutes. ARTEX does not introduce new attack techniques; it uses common, pre-existing penetration testing tools and techniques. ARTEX does sometimes transmit distinctive characteristics associated with its integrated penetration testing tools. However, threat actors using ARTEX can and do vary network indicators like source IP address or user agent string, especially to bypass static or simple signature-based detection and blocking. The most reliable and durable signal of ARTEX activity is behavioral: ARTEX sends a wide variety of requests in a brief time and retries variations on the same technique or moves on to next-stage actions at machine speed. In this blog, we’re sharing a detailed breakdown of ARTEX, including its architecture and capabilities, as well as guidance for identifying related network and system activity. Microsoft disrupts and contains threats posed by ARTEX-enabled attacks across the Microsoft...",
+      "body": "In this article ARTEX: Publicly available AOFAI agent architectureCapabilitiesIdentifying ARTEX network activityIdentifying ARTEX system activityMitigation and protection guidanceMicrosoft Defender detectionsHuntingMITRE ATT&CK techniques Since its release in July 2026, the agentic offensive framework (AOF) ARTEX has been abused by many threat actors to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation. As of November 2026, Microsoft Threat Intelligence has observed both state-sponsored and financially motivated threat actors such as Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon integrating ARTEX into their tooling. In the past few weeks, we’ve reported several distinct campaigns that abused ARTEX to search public repositories for exposed secrets, enable supply chain compromise, and scan internet-facing systems for exploitation. These campaigns illustrate how threat actors use ARTEX to automate various stages of the attack chain. Threat actors define scope and targets for ARTEX, which then uses AI agents to set verifiable goals, define tactical steps for each stage of the operation, use tools to attack targets, create graphs to track discovered systems and results of actions, and report back to the threat actor. Depending on the threat actor’s configuration and the target’s defenses, ARTEX can advance from reconnaissance to persistent, privileged access to a target organization in a matter of minutes. ARTEX does not introduce new attack techniques; it uses common, pre-existing penetration testing tools and techniques. ARTEX does sometimes transmit distinctive characteristics associated with its integrated penetration testing tools. However, threat actors using ARTEX can and do vary network indicators like source IP address or user agent string, especially to bypass static or simple signature-based detection and blocking. The most reliable and durable signal of ARTEX activity is behavioral: ARTEX sends a wide variety of requests in a brief time and retries variations on the same technique or moves on to next-stage actions at machine speed. In this blog, we’re sharing a detailed breakdown of ARTEX, including its architecture and capabilities, as well as guidance for identifying related network and system activity. Microsoft disrupts and contains threats posed by ARTEX-enabled attacks across the Microsoft Defender suite of products. Defenders can...",
       "links": [
         {
-          "label": "ARTEX: Publicly available AI-powered offensive security framework",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#artex-publicly-available-ai-powered-offensive-security-framework"
+          "label": "ARTEX: Publicly available AOF",
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#artex-publicly-available-aof"
         },
         {
           "label": "AI agent architecture",
@@ -5446,10 +5480,10 @@
       ]
     },
     {
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
-      "link": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "link": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
       "published": "2026-11-24T12:00:00+00:00",
-      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
       "author": "",
       "source": "NCSC Security Feed",
       "source_id": "ncsc_security",
@@ -5470,10 +5504,10 @@
       ]
     },
     {
-      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
-      "link": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "link": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "published": "2026-11-24T12:00:00+00:00",
-      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
       "author": "",
       "source": "NCSC Security Feed",
       "source_id": "ncsc_security",
@@ -6624,37 +6658,6 @@
       ]
     },
     {
-      "title": "CVE-2026-130622 and CVE-2026-130623 - Incorrect authorization in credential loading and handling for namespace-scoped issuers in AWS Private CA Connector for Kubernetes (aws-privateca-issuer)",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-187-aws/",
-      "published": "2026-11-17T20:11:26+00:00",
-      "summary": "Bulletin ID: 2026-187-AWS Publication Date: 11/17/2026 12:00 PM PST Description: Incorrect authorization in the credential loading logic in AWS Private CA Connector for Kubernetes(aws-privateca-issuer) before 1.12.0 might allow an authenticated remote user with permission to create namespace-scoped...",
-      "author": "aws@amazon.com",
-      "source": "AWS Security Bulletins",
-      "source_id": "aws_security",
-      "source_group": "Official AWS",
-      "source_kind": "rss",
-      "vendor": "AWS",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "aws-security",
-          "name": "AWS Security",
-          "score": 9
-        }
-      ],
-      "tags": [
-        "AWS Security"
-      ],
-      "body": "Bulletin ID: 2026-187-AWS Publication Date: 11/17/2026 12:00 PM PST Description: Incorrect authorization in the credential loading logic in AWS Private CA Connector for Kubernetes(aws-privateca-issuer) before 1.12.0 might allow an authenticated remote user with permission to create namespace-scoped issuers to obtain certificates, including subordinate CA certificates, signed by another namespace's AWS Private CA with that namespace's stored AWS credentials, via a namespace-scoped issuer that references a credentials Secret in that namespace. Impacted versions: - aws-privateca-issuer before v1.12.0 - AWS Private CA Connector for Kubernetes EKS add-on before v1.12.0-eksbuild.1 Refer to the article for the most up-to-date and complete information.",
-      "links": [
-        {
-          "label": "Refer to the article",
-          "url": "https://aws.amazon.com/security/security-bulletins/2026-187-aws/"
-        }
-      ]
-    },
-    {
       "title": "[In preview] Public Preview: Azure DDoS Protection peacetime telemetry",
       "link": "https://azure.microsoft.com/updates?id=581175",
       "published": "2026-11-17T20:00:32+00:00",
@@ -6895,34 +6898,27 @@
       ]
     },
     {
-      "title": "CVE-2026-130621- Time-of-check time-of-use race condition in the port selection in AWS efs-utils",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-186-aws/",
-      "published": "2026-11-17T19:18:32+00:00",
-      "summary": "Bulletin ID: 2026-186-AWS Publication Date: 11/17/2026 11:00 AM PST Description: A time-of-check time-of-use (TOCTOU) race condition in the local port selection in AWS efs-utils (amazon-efs-utils) before 3.3.5 might allow a user that can start EFS mounts on a shared host to read and write a...",
-      "author": "aws@amazon.com",
-      "source": "AWS Security Bulletins",
-      "source_id": "aws_security",
-      "source_group": "Official AWS",
+      "title": "Microsoft Purview: Improved Microsoft Purview built-in classifiers",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=579195",
+      "published": "2026-11-17T19:05:12+00:00",
+      "summary": "Improved Microsoft built-in classifiers to identify sensitive data more precisely and reliably. These improvements will be on an ongoing basis.GA date: January CY2027",
+      "author": "Microsoft",
+      "source": "Microsoft 365 Roadmap",
+      "source_id": "m365_roadmap",
+      "source_group": "Official Microsoft",
       "source_kind": "rss",
-      "vendor": "AWS",
-      "source_category": "Security Advisories",
+      "vendor": "Microsoft",
+      "source_category": "Roadmap",
       "board_id": null,
       "products": [
         {
-          "id": "aws-security",
-          "name": "AWS Security",
-          "score": 9
+          "id": "purview",
+          "name": "Microsoft Purview",
+          "score": 11
         }
       ],
       "tags": [
-        "AWS Security"
-      ],
-      "body": "Bulletin ID: 2026-186-AWS Publication Date: 11/17/2026 11:00 AM PST Description: A time-of-check time-of-use (TOCTOU) race condition in the local port selection in AWS efs-utils (amazon-efs-utils) before 3.3.5 might allow a user that can start EFS mounts on a shared host to read and write a different Amazon EFS or S3 Files file system that is mounted on that same host, under that mount's IAM identity and access point, via concurrent mount operations. Only file systems mounted on the same host at the same time can be affected. Impacted versions: - amazon-efs-utils < v3.3.5 - aws-efs-csi-driver < v3.5.4 Refer to the article for the most up-to-date and complete information.",
-      "links": [
-        {
-          "label": "Refer to the article",
-          "url": "https://aws.amazon.com/security/security-bulletins/2026-186-aws/"
-        }
+        "Microsoft Purview"
       ]
     },
     {
