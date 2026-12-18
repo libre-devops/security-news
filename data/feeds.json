@@ -1,8 +1,233 @@
 {
   "site": "Security News",
-  "lastUpdated": "2026-12-18T12:15:49.363283+00:00",
-  "totalArticles": 150,
+  "lastUpdated": "2026-12-18T21:42:53.670584+00:00",
+  "totalArticles": 149,
   "articles": [
+    {
+      "title": "Accelerating the transition to stronger cryptography",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "published": "2026-12-18T17:00:00+00:00",
+      "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog.",
+      "author": "Mark Russinovich",
+      "source": "Microsoft Security Blog",
+      "source_id": "mssecurity",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Security Blog",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ],
+      "body": "We are facing an AI-accelerated threat landscape—increased vulnerabilities, rapid exploitation, autonomous attacks, and now cryptographic risk. Cryptography underpins everything we do in the digital world. It is the foundation for security for data, identities, and digital infrastructure. Recent discoveries by frontier AI labs show AI can find new attacks on the mathematics behind cryptography, raising the risk1 that it may find a critical weakness in today’s algorithms, also known as classical cryptography. Across the industry, we have been on the journey to adopt new standards of cryptography for several years, specifically the adoption of new post-quantum cryptography (PQC) algorithms designed to withstand attacks possible with future quantum computer capability. While quantum computing advancements was the initial driver, and PQC the solution, this new AI risk solidifies the need to move to PQC more quickly and implement hybrid cryptography. Hybrid cryptography is the use of multiple algorithms together, such as classical and PQC, to strengthen cryptographic security. This also creates resilience against future risk by providing the agility to update algorithms when the standards change.2 In June, I wrote that the quantum-safe timeline had changed and our target to transition critical products and services was 2029. To mitigate this new risk we are taking several actions, starting with the acceleration of our target to end of 2027. Taking action to mitigate future cryptographic risk Adopting post-quantum and hybrid cryptography at scale is a significant effort, one we have been working on for years through the Microsoft Quantum Safe Program (QSP). Here is what we are doing next. 1. Accelerating our timeline Our work on post-quantum cryptography began with research in 2014. In 2023, we created the QSP to unify our efforts across products, services, and infrastructure. Since then, we have contributed to standards work at the National Institute of Standards and Technology (NIST) and the International Organization for Standardization (ISO), contributed to the Open Quantum Safe project, and delivered PQC capabilities in SymCrypt, our core cryptographic library used in Windows, Azure Linux, .NET, and other products. This is the foundation for modernizing cryptography across our products and services. Beyond accelerating the adoption of post-quantum cryptography, we continue to invest in studying, developing, and standardizing new and emerging cryptographic...",
+      "links": [
+        {
+          "label": "adoption of new post-quantum cryptography (PQC) algorithms",
+          "url": "https://www.microsoft.com/en-us/trust-center/security/ai-accelerated-cryptographic-risk"
+        },
+        {
+          "label": "Post-Quantum Cryptography Alliance (PQCA)",
+          "url": "https://pqca.org/"
+        },
+        {
+          "label": "Microsoft Security Exposure Management",
+          "url": "https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-security-exposure-management"
+        },
+        {
+          "label": "Microsoft Perception",
+          "url": "https://www.microsoft.com/en-us/security/business/microsoft-perception-agentic-system"
+        },
+        {
+          "label": "MDASH",
+          "url": "https://aka.ms/MDASH_PQC_Securityblog"
+        },
+        {
+          "label": "Secure Now",
+          "url": "https://aka.ms/securenow"
+        },
+        {
+          "label": "What is hybrid cryptography",
+          "url": "https://aka.ms/QSP/Hybrid"
+        },
+        {
+          "label": "What is TLS 1.3 with PQC",
+          "url": "https://aka.ms/QSP/TLS"
+        },
+        {
+          "label": "Linux Foundation PQC Alliance",
+          "url": "https://aka.ms/QSP/PQCA"
+        },
+        {
+          "label": "Follow our plan for cryptography",
+          "url": "https://aka.ms/QSP/website"
+        },
+        {
+          "label": "Customer guidance",
+          "url": "https://aka.ms/SecureNow"
+        },
+        {
+          "label": "Strengthen security through modernization",
+          "url": "https://aka.ms/QSP/Modernization/Blog"
+        }
+      ]
+    },
+    {
+      "title": "MDASH helps teams strengthen cryptography in source code",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+      "published": "2026-12-18T17:00:00+00:00",
+      "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog.",
+      "author": "Dana Baril",
+      "source": "Microsoft Security Blog",
+      "source_id": "mssecurity",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Security Blog",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ],
+      "body": "Moving toward post-quantum cryptography (PQC) starts with a practical question: where does your software depend on cryptography that needs to change? On December 2, 2026, the National Security Agency (NSA) urged owners, operators, and vendors of National Security Systems to accelerate their transition to post-quantum cryptography. Its accompanying advisory, Immediate Actions to Push Toward Post-Quantum, begins with visibility: identify where cryptography is used and use that inventory to prioritize remediation.1,2 Similarly, Microsoft accelerated the Microsoft Quantum Safe Program (QSP) timeline transitioning our own products and services to PQC. We have enhanced MDASH capabilities to help security and engineering teams take that first step in their source code. The capability identifies cryptographic usages that fall outside the algorithms approved in the NSA’s CNSA 2.0 suite and its CNSA 1.0 interim baseline and turns them into code-level findings with supporting context and remediation guidance. It helps connect a migration priority to the place where an engineer can act. What we are introducing The new detection reports cryptographic usages that fall outside both CNSA 2.0 and the CNSA 1.0 interim baseline, as a weak or risky algorithm (CWE-327) or insufficient key length (CWE-326), with one finding per site. It covers four areas of use:2 Key establishment: Elliptic-curve Diffie-Hellman on curves other than P-384 and P-521 (such as P-256, secp256k1, P-192, and P-224), RSA below 3072 bits, finite-field Diffie-Hellman below 3072 bits or using deprecated groups, and the pre-standard SecP256r1Kyber768Draft00 code point. This includes TLS and SSH configurations pinned to disallowed classical groups. Digital signatures: Digital Signature Algorithm (DSA) of any size, EdDSA (Ed25519, Ed448, XEdDSA), ECDSA on P-256 and other non-P-384/P-521 curves, RSA below 3072 bits, and pairing curves such as BLS12-381 and BN254. Symmetric encryption: AES-128 and AES-192, including legacy import and compatibility decrypt paths. Cryptographic hashing: SHA-256, which falls short of the SHA-384 minimum in CNSA 2.0 and the CNSA 1.0 interim baseline when used for security-relevant digests. These findings are not a declaration that the algorithm is currently exploitable, and they are not Common Vulnerabilities and Exposures (CVEs). CWE-327 and CWE-326 are the closest classifications available in the tooling, and we use them as a practical way to group findings against the CNSA 2.0...",
+      "links": [
+        {
+          "label": "Immediate Actions to Push Toward Post-Quantum",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        },
+        {
+          "label": "transitioning our own products and services to PQC",
+          "url": "https://www.microsoft.com/en-us/trust-center/security/ai-accelerated-cryptographic-risk"
+        },
+        {
+          "label": "MDASH",
+          "url": "https://learn.microsoft.com/en-us/security-exposure-management/ai-code-security-overview"
+        },
+        {
+          "label": "Microsoft Defender",
+          "url": "https://www.microsoft.com/en-us/security/business/microsoft-defender"
+        },
+        {
+          "label": "post on post-quantum cryptography and crypto-agility",
+          "url": "https://techcommunity.microsoft.com/blog/post-quantum-crypto-tech-blog/post-quantum-cryptography-and-crypto-agility/4530365"
+        },
+        {
+          "label": "Learn more about MDASH and its preview onboarding requirements",
+          "url": "https://learn.microsoft.com/en-us/security-exposure-management/codename-mdash-faq"
+        },
+        {
+          "label": "submit interest via the customer intake form",
+          "url": "https://aka.ms/MDASHSignUp"
+        },
+        {
+          "label": "Accelerating the transition to stronger cryptography",
+          "url": "https://aka.ms/QSP/Update/Dec2026"
+        },
+        {
+          "label": "website.",
+          "url": "https://www.microsoft.com/en-us/security/business"
+        },
+        {
+          "label": "Security blog",
+          "url": "https://www.microsoft.com/security/blog/"
+        },
+        {
+          "label": "Microsoft Security",
+          "url": "https://www.linkedin.com/showcase/microsoft-security/"
+        },
+        {
+          "label": "@MSFTSecurity",
+          "url": "https://twitter.com/@MSFTSecurity"
+        }
+      ]
+    },
+    {
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "published": "2026-12-18T12:00:00+00:00",
+      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and...",
+      "author": "CISA",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "cisa_security",
+      "source_group": "Official CISA",
+      "source_kind": "rss",
+      "vendor": "CISA",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "cisa-advisories",
+          "name": "CISA Advisories",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "CISA Advisories"
+      ],
+      "body": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-152070 Acronis Backup Improper Authorization Vulnerability CVE-2026-152079 Acronis Backup OS Command Injection Vulnerability CVE-2026-155111 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-155112 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-155117 Mitel MiCollab Improper Input Validation Privilege Escalation Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria. Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+      "links": [
+        {
+          "label": "Known Exploited Vulnerabilities (KEV) Catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "CVE-2026-146857",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-146857"
+        },
+        {
+          "label": "CVE-2026-146859",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-146859"
+        },
+        {
+          "label": "CVE-2026-146868",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-146868"
+        },
+        {
+          "label": "CVE-2026-146879",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-146879"
+        },
+        {
+          "label": "CVE-2026-146888",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-146888"
+        },
+        {
+          "label": "CVE-2026-152070",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-152070"
+        },
+        {
+          "label": "CVE-2026-152079",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-152079"
+        },
+        {
+          "label": "CVE-2026-155111",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-155111"
+        },
+        {
+          "label": "CVE-2026-155112",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-155112"
+        },
+        {
+          "label": "CVE-2026-155117",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-155117"
+        },
+        {
+          "label": "Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk",
+          "url": "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
+        }
+      ]
+    },
     {
       "title": "Issue with Strands Shell - URL path scope enforcement issues (CVE-2026-150292, CVE-2026-150370)",
       "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/",
@@ -200,6 +425,958 @@
           "label": "C excerpt",
           "url": "https://aka.ms/forge-cexcerpt2"
         }
+      ]
+    },
+    {
+      "title": "GCP-2026-100",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-100",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-12-18Description Description Severity Notes According to VMware security advisory VMSA-2026-0012, multiple vulnerabilities in VMware ESXi and vCenter were privately reported to Broadcom. For remediation guidance and product-specific details, see the following bulletins: Google Cloud...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-12-18Description Description Severity Notes According to VMware security advisory VMSA-2026-0012, multiple vulnerabilities in VMware ESXi and vCenter were privately reported to Broadcom. For remediation guidance and product-specific details, see the following bulletins: Google Cloud VMware Engine security bulletin VMware solution on Google Cloud security bulletin Critical VMSA-2026-0012 CVE-2026-149556 CVE-2026-149565 CVE-2026-149566 CVE-2026-149567",
+      "links": [
+        {
+          "label": "VMSA-2026-0012",
+          "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+        },
+        {
+          "label": "Google Cloud VMware Engine security bulletin",
+          "url": "https://docs.cloud.google.com/vmware-engine/docs/security-bulletins#gcp-2026-100"
+        },
+        {
+          "label": "VMware solution on Google Cloud security bulletin",
+          "url": "https://docs.cloud.google.com/vmware-engine/docs/vmware-solution/security-bulletins#gcp-2026-100"
+        },
+        {
+          "label": "CVE-2026-149556",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-149556"
+        },
+        {
+          "label": "CVE-2026-149565",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-149565"
+        },
+        {
+          "label": "CVE-2026-149566",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-149566"
+        },
+        {
+          "label": "CVE-2026-149567",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-149567"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-098",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-098",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-12-16Description Description Severity Notes A vulnerability in Apigee API hub could allow an authenticated attacker to view the API Gateway configurations of other tenant projects. Google mitigated this vulnerability for all Apigee API hub environments. What should I do? No customer...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-12-16Description Description Severity Notes A vulnerability in Apigee API hub could allow an authenticated attacker to view the API Gateway configurations of other tenant projects. Google mitigated this vulnerability for all Apigee API hub environments. What should I do? No customer action is required. Google manages Apigee API hub infrastructure and applied the fix to the managed service on September 23, 2026. What vulnerabilities are being addressed? A Confused Deputy vulnerability was identified in the Apigee API hub synchronization workflow. Because the synchronization worker relied on mutable database fields to enforce authorization boundaries under certain conditions, an authenticated attacker could alter queued configuration tasks and gain unauthorized read access to OpenAPI specifications and operational topology metadata across tenant API gateways. High CVE-2026-106168",
+      "links": [
+        {
+          "label": "CVE-2026-106168",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-106168"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-097",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-097",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-12-11Description Description Severity Notes A privilege escalation vulnerability in Google Kubernetes Engine (GKE) allows a principal with limited permissions to obtain the permissions of a more privileged IAM service account in the same Google Cloud project. For more information,...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ]
+    },
+    {
+      "title": "GCP-2026-095",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-095",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-12-10Description Description Severity Notes A vulnerability (CVE-2026-126533) was discovered in Kubernetes kube-controller-manager and client-go's metadata client that allows an authenticated user who can create or update a namespace object and control an HTTP endpoint served by a...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-12-10Description Description Severity Notes A vulnerability (CVE-2026-126533) was discovered in Kubernetes kube-controller-manager and client-go's metadata client that allows an authenticated user who can create or update a namespace object and control an HTTP endpoint served by a Pod, Service, or Node to exfiltrate the system:serviceaccount:kube-system:generic-garbage-collector bearer token via an HTTP 302 redirect on a proxy subresource, enabling cluster-wide privilege escalation on GKE Standard and root privilege escalation on GKE Autopilot nodes. For instructions and more details, see the GKE security bulletin. High CVE-2026-126533",
+      "links": [
+        {
+          "label": "GKE security bulletin",
+          "url": "https://docs.cloud.google.com/kubernetes-engine/security-bulletins#gcp-2026-095"
+        },
+        {
+          "label": "CVE-2026-126533",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-126533"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-094",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-094",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-12-08Description Description Severity Notes A vulnerability (CVE-2026-124275) was discovered in Kubernetes that allows an authenticated user with permissions to create, update, or patch CustomResourceDefinitions (CRDs) and read the corresponding custom resources to trigger a data...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-12-08Description Description Severity Notes A vulnerability (CVE-2026-124275) was discovered in Kubernetes that allows an authenticated user with permissions to create, update, or patch CustomResourceDefinitions (CRDs) and read the corresponding custom resources to trigger a data race. That race may result in remote code execution (RCE) on the control plane running as the kube-apiserver process, or denial of service. For instructions and more details, see the GKE security bulletin. Critical CVE-2026-124275",
+      "links": [
+        {
+          "label": "GKE security bulletin",
+          "url": "https://docs.cloud.google.com/kubernetes-engine/security-bulletins#gcp-2026-094"
+        },
+        {
+          "label": "CVE-2026-124275",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-124275"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-093",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-093",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-12-07Description Description Severity Notes Security vulnerabilities were discovered in Istio (ISTIO-SECURITY-2026-010). For instructions and more details, see the Cloud Service Mesh security bulletin. High CVE-2026-145368 GHSA-r567-vfff-9c27 CVE-2026-145366 GHSA-jjv7-h974-mjch...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-12-07Description Description Severity Notes Security vulnerabilities were discovered in Istio (ISTIO-SECURITY-2026-010). For instructions and more details, see the Cloud Service Mesh security bulletin. High CVE-2026-145368 GHSA-r567-vfff-9c27 CVE-2026-145366 GHSA-jjv7-h974-mjch CVE-2026-145370 GHSA-7vw6-2xxx-fch6 CVE-2026-145372 GHSA-vwc3-94w5-r373 CVE-2026-145369 GHSA-94hp-7c48-x2x3",
+      "links": [
+        {
+          "label": "ISTIO-SECURITY-2026-010",
+          "url": "https://istio.io/latest/news/security/istio-security-2026-010/"
+        },
+        {
+          "label": "Cloud Service Mesh security bulletin",
+          "url": "https://docs.cloud.google.com/service-mesh/docs/security-bulletins#gcp-2026-093"
+        },
+        {
+          "label": "CVE-2026-145368",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-145368"
+        },
+        {
+          "label": "GHSA-r567-vfff-9c27",
+          "url": "https://github.com/istio/istio/security/advisories/GHSA-r567-vfff-9c27"
+        },
+        {
+          "label": "CVE-2026-145366",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-145366"
+        },
+        {
+          "label": "GHSA-jjv7-h974-mjch",
+          "url": "https://github.com/istio/istio/security/advisories/GHSA-jjv7-h974-mjch"
+        },
+        {
+          "label": "CVE-2026-145370",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-145370"
+        },
+        {
+          "label": "GHSA-7vw6-2xxx-fch6",
+          "url": "https://github.com/istio/istio/security/advisories/GHSA-7vw6-2xxx-fch6"
+        },
+        {
+          "label": "CVE-2026-145372",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-145372"
+        },
+        {
+          "label": "GHSA-vwc3-94w5-r373",
+          "url": "https://github.com/istio/istio/security/advisories/GHSA-vwc3-94w5-r373"
+        },
+        {
+          "label": "CVE-2026-145369",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-145369"
+        },
+        {
+          "label": "GHSA-94hp-7c48-x2x3",
+          "url": "https://github.com/istio/istio/security/advisories/GHSA-94hp-7c48-x2x3"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-092",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-092",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-12-07Description Description Severity Notes A Path Traversal vulnerability in Git branch handling was discovered in BigQuery Studio, Colab Enterprise, and Dataform. What should I do? No customer action is required. This vulnerability was patched on October 1, 2026. What...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-12-07Description Description Severity Notes A Path Traversal vulnerability in Git branch handling was discovered in BigQuery Studio, Colab Enterprise, and Dataform. What should I do? No customer action is required. This vulnerability was patched on October 1, 2026. What vulnerabilities are being addressed? An authenticated remote attacker could delete arbitrary Git reference files, such as branches and tags, in repositories of other tenants. High CVE-2026-110740",
+      "links": [
+        {
+          "label": "CVE-2026-110740",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-110740"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-091",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-091",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-11-25Description Description Severity Notes According to VMware security advisory VMSA-2026-0011, multiple vulnerabilities were identified in VMware vCenter, ESXi, and VMware Cloud Foundation. For remediation guidance and product-specific details, see the following bulletins: Google...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-11-25Description Description Severity Notes According to VMware security advisory VMSA-2026-0011, multiple vulnerabilities were identified in VMware vCenter, ESXi, and VMware Cloud Foundation. For remediation guidance and product-specific details, see the following bulletins: Google Cloud VMware Engine security bulletin VMware solution on Google Cloud security bulletin Critical VMSA-2026-0011 CVE-2026-123903 CVE-2026-123904 CVE-2026-123905 CVE-2026-123906 CVE-2026-123907 CVE-2026-123908 CVE-2026-123909 CVE-2026-123910 CVE-2026-123911 CVE-2026-123912 CVE-2026-123913 CVE-2026-123914 CVE-2026-123915 CVE-2026-123916",
+      "links": [
+        {
+          "label": "VMSA-2026-0011",
+          "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+        },
+        {
+          "label": "Google Cloud VMware Engine security bulletin",
+          "url": "https://docs.cloud.google.com/vmware-engine/docs/security-bulletins#gcp-2026-091"
+        },
+        {
+          "label": "VMware solution on Google Cloud security bulletin",
+          "url": "https://docs.cloud.google.com/vmware-engine/docs/vmware-solution/security-bulletins#gcp-2026-091"
+        },
+        {
+          "label": "CVE-2026-123903",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123903"
+        },
+        {
+          "label": "CVE-2026-123904",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123904"
+        },
+        {
+          "label": "CVE-2026-123905",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123905"
+        },
+        {
+          "label": "CVE-2026-123906",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123906"
+        },
+        {
+          "label": "CVE-2026-123907",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123907"
+        },
+        {
+          "label": "CVE-2026-123908",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123908"
+        },
+        {
+          "label": "CVE-2026-123909",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123909"
+        },
+        {
+          "label": "CVE-2026-123910",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123910"
+        },
+        {
+          "label": "CVE-2026-123911",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123911"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-090",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-090",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-11-20Description Description Severity Notes 2026-11-23 Update: Added details on patched PHP versions on App Engine, Cloud Run, and Cloud Run functions and noted additional details on CVEs addressed by the updated PHP versions. A critical vulnerability was discovered in PHP's default...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-11-20Description Description Severity Notes 2026-11-23 Update: Added details on patched PHP versions on App Engine, Cloud Run, and Cloud Run functions and noted additional details on CVEs addressed by the updated PHP versions. A critical vulnerability was discovered in PHP's default file-based session handler. This impacts the following PHP versions: PHP 8.5 < 8.5.13 PHP 8.4 < 8.4.28 PHP 8.3 < 8.3.37 PHP 8.2 < 8.2.36 PHP 8.1, PHP 7.2 (end of life, no fix available) The following Google Cloud products are impacted: App Engine Standard (second-generation PHP 7.2–8.5 runtimes) App Engine Flexible Cloud Run Cloud Run functions What should I do? Patched PHP runtimes are available across App Engine Standard, App Engine Flexible, Cloud Run, and Cloud Run functions. The updated PHP versions include updates against CVE-2026-126714, CVE-2026-115560, and other important security fixes. Take the following action. Immediate mitigation, all PHP applications Disable Session Upload Progress: If your application does not require tracking upload progress, disabling this feature in php.ini mitigates the primary attack path for phpAfterShell (CVE-2026-126714) in particular: session.upload_progress.enabled = 0 Where feasible, switch PHP session storage away from local filesystem handlers (session.save_handler = files) to an external store such as Redis, Memcache, or a database. Self-managed containers Cloud Run containers and App Engine flexible custom runtimes can upgrade immediately to upstream PHP 8.2.36, 8.3.37, 8.4.28, or 8.5.13, rebuild, and redeploy without waiting on Google-managed runtime rollouts. Managed runtimes with automatic base image updates Apply the Disable Session Upload Progress mitigations above App Engine standard (second-generation PHP 8.2–8.5) and Cloud Run services / Cloud Run functions with automatic base image updates enabled receive patched PHP runtimes automatically. Managed runtimes without automatic updates or pinned versions: Apply the Disable Session Upload Progress mitigations above App Engine flexible (managed PHP runtime), Cloud Run jobs and worker pools, Cloud Functions (1st gen), and deployments pinned to a specific patch string must rebuild and redeploy to pick up the updated runtime images. End-of-life PHP versions (7.2–8.1): No upstream patches will be released for PHP 8.1 or earlier. Customers should upgrade to a supported PHP runtime (8.2 or later) or apply the php.ini / non-file session mitigations above. What...",
+      "links": [
+        {
+          "label": "App Engine Standard",
+          "url": "https://docs.cloud.google.com/appengine/docs/standard/php-gen2/release-notes#November_21_2026"
+        },
+        {
+          "label": "App Engine Flexible",
+          "url": "https://docs.cloud.google.com/appengine/docs/flexible/php/release-notes#November_21_2026"
+        },
+        {
+          "label": "Cloud Run",
+          "url": "https://docs.cloud.google.com/run/docs/release-notes#November_21_2026"
+        },
+        {
+          "label": "Cloud Run functions",
+          "url": "https://docs.cloud.google.com/functions/docs/release-notes#November_21_2026"
+        },
+        {
+          "label": "CVE-2026-126714",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-126714"
+        },
+        {
+          "label": "CVE-2026-115560",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-115560"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-089",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-089",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-11-20Description Description Severity Notes On November 18, 2026, F5 disclosed HTTP/2 vulnerabilities CVE-2026-123633 and CVE-2026-123007 in NGINX Open Source (1.19.7-1.31.8 for CVE-2026-123633; 1.9.5-1.31.8 for CVE-2026-123007) and NGINX Plus, alongside eight additional NGINX CVEs...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-11-20Description Description Severity Notes On November 18, 2026, F5 disclosed HTTP/2 vulnerabilities CVE-2026-123633 and CVE-2026-123007 in NGINX Open Source (1.19.7-1.31.8 for CVE-2026-123633; 1.9.5-1.31.8 for CVE-2026-123007) and NGINX Plus, alongside eight additional NGINX CVEs in F5's master advisory (K000164058). Under specific configuration and traffic conditions, an unauthenticated remote attacker can crash an NGINX worker process (DoS) or potentially achieve remote code execution (RCE). Google Cloud's core load balancing and managed infrastructure (including Google Front End, Cloud Load Balancing, GKE control plane, Cloud Run, Cloud Functions, and App Engine) are not affected. This bulletin provides guidance for customers operating self-managed NGINX deployments on Google Cloud. What should I do? Managed Google Cloud services: No customer action is required if you rely solely on unaffected Google Cloud managed platforms (including Google Front End, Cloud Load Balancing, GKE control plane, Cloud Run, Cloud Functions, and App Engine). Google is patching any isolated Google-managed components internally, with zero customer impact and no customer action required. Customer-managed NGINX on Google Cloud (GKE Ingress Controllers, Compute Engine VMs, and NGINX-based Cloud Marketplace images): Google has also temporarily delisted affected Google-maintained Click-to-Deploy NGINX listings on Cloud Marketplace while patched images are being prepared. Patch: Upgrade NGINX Open Source to 1.31.9 (mainline) or 1.30.7 (stable), or NGINX Plus to the latest fixed releases (37.0.7.1 / 37.2.0.1 for CVE-2026-123633; 37.0.8.1 / 37.3.0.1 for CVE-2026-123007) in F5 advisory K000164058 to remediate these vulnerabilities and all November 18 F5 CVEs (see also the Wiz research blog). Temporary mitigation (if unable to patch immediately): Disable HTTP/2 on exposed NGINX listeners (for example, set use-http2: \"false\" in ingress-nginx or remove http2 listener directives and reload), or place a Google Cloud External Application Load Balancer in front of NGINX configured to speak HTTP/1.1 to backends. (Note: Disabling HTTP/2 does not mitigate non-HTTP/2 CVEs, so upgrading to a patched release remains recommended.) What vulnerabilities are being addressed? CVE-2026-123633 (NGINX Open Source 1.19.7-1.31.8; NGINX Plus R33+ / 37.0.0-37.2.0.0): Reentrant HTTP/2 connection-draining heap use-after-free in ngx_http_v2_module when reverse proxying (proxy_pass,...",
+      "links": [
+        {
+          "label": "K000164058",
+          "url": "https://my.f5.com/manage/s/article/K000164058"
+        },
+        {
+          "label": "1.31.9",
+          "url": "https://github.com/nginx/nginx/releases/tag/release-1.31.9"
+        },
+        {
+          "label": "Wiz research blog",
+          "url": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities"
+        },
+        {
+          "label": "CVE-2026-123633",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123633"
+        },
+        {
+          "label": "CVE-2026-123007",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123007"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-088",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-088",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-11-19Updated: 2026-11-20Description Description Severity Notes 2026-11-20 Update: Added GKE patch versions containing fixes for Container-Optimized OS for minor versions 1.32 and 1.33. Patches for GKE 1.37 on Container-Optimized OS and Ubuntu node images are still in progress. A...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-11-19Updated: 2026-11-20Description Description Severity Notes 2026-11-20 Update: Added GKE patch versions containing fixes for Container-Optimized OS for minor versions 1.32 and 1.33. Patches for GKE 1.37 on Container-Optimized OS and Ubuntu node images are still in progress. A denial-of-service vulnerability (CVE-2026-99288) was discovered in the Linux kernel TCP implementation. The flaw can cause a kernel panic (denial of service) on the affected virtual machine; it does not allow privilege escalation or container breakout to code execution on the host. A remote attacker can trigger it by sending specially crafted TCP packets to a reachable TCP listener on a node, Pod, or the cluster control plane's IP-based endpoint. Internal traffic within the same VPC can also trigger this vulnerability. GKE Standard clusters and GKE Autopilot clusters running Container-Optimized OS or Ubuntu prior to the patched versions are affected across both cluster control planes and worker nodes. Pods running in GKE Sandbox (gVisor) and Windows Server node pools are not affected. For instructions and more details, see the GKE security bulletin. High CVE-2026-99288",
+      "links": [
+        {
+          "label": "GKE security bulletin",
+          "url": "https://docs.cloud.google.com/kubernetes-engine/security-bulletins#gcp-2026-088"
+        },
+        {
+          "label": "CVE-2026-99288",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-087",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-087",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-11-19Description Description Severity Notes Two vulnerabilities in the nginx HTTP/2 module, CVE-2026-123633 and CVE-2026-123007, can let a remote, unauthenticated attacker run code on an nginx server that accepts HTTP/2 connections. Both are fixed in nginx 1.30.7. The Router in...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-11-19Description Description Severity Notes Two vulnerabilities in the nginx HTTP/2 module, CVE-2026-123633 and CVE-2026-123007, can let a remote, unauthenticated attacker run code on an nginx server that accepts HTTP/2 connections. Both are fixed in nginx 1.30.7. The Router in Apigee Edge for Private Cloud 4.54.00 and 4.53.01 uses an nginx version in the affected range. Routers are not affected in the default and supported configuration, because HTTP/2 is not supported on Router virtual hosts. For more information, see the Apigee security bulletin. Critical CVE-2026-123007 CVE-2026-123633",
+      "links": [
+        {
+          "label": "Apigee security bulletin",
+          "url": "https://docs.cloud.google.com/apigee/docs/security-bulletins/security-bulletins#gcp-2026-087"
+        },
+        {
+          "label": "CVE-2026-123007",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123007"
+        },
+        {
+          "label": "CVE-2026-123633",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123633"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-086",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-086",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-11-19Description Description Severity Notes According to VMware security advisory VMSA-2026-0010, a vulnerability was identified in VMware Aria Operations and VMware Cloud Foundation (VCF). Broadcom will make patches available to remediate this vulnerability in affected Broadcom...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-11-19Description Description Severity Notes According to VMware security advisory VMSA-2026-0010, a vulnerability was identified in VMware Aria Operations and VMware Cloud Foundation (VCF). Broadcom will make patches available to remediate this vulnerability in affected Broadcom products. For remediation guidance and product-specific details, see the following bulletins: Google Cloud VMware Engine security bulletin VMware solution on Google Cloud security bulletin Critical VMSA-2026-0010 CVE-2026-119618",
+      "links": [
+        {
+          "label": "VMSA-2026-0010",
+          "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39625"
+        },
+        {
+          "label": "Google Cloud VMware Engine security bulletin",
+          "url": "https://docs.cloud.google.com/vmware-engine/docs/security-bulletins#gcp-2026-086"
+        },
+        {
+          "label": "VMware solution on Google Cloud security bulletin",
+          "url": "https://docs.cloud.google.com/vmware-engine/docs/vmware-solution/security-bulletins#gcp-2026-086"
+        },
+        {
+          "label": "CVE-2026-119618",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119618"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-085",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-085",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-11-19Description Description Severity Notes According to VMware security advisory VMSA-2026-0009, a vulnerability was identified in VMware vCenter and VMware Cloud Foundation (VCF). There are no known workarounds for this reported vulnerability. For remediation guidance and...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-11-19Description Description Severity Notes According to VMware security advisory VMSA-2026-0009, a vulnerability was identified in VMware vCenter and VMware Cloud Foundation (VCF). There are no known workarounds for this reported vulnerability. For remediation guidance and product-specific details, see the following bulletins: Google Cloud VMware Engine security bulletin VMware solution on Google Cloud security bulletin Critical VMSA-2026-0009 CVE-2026-123890",
+      "links": [
+        {
+          "label": "VMSA-2026-0009",
+          "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39495"
+        },
+        {
+          "label": "Google Cloud VMware Engine security bulletin",
+          "url": "https://docs.cloud.google.com/vmware-engine/docs/security-bulletins#gcp-2026-085"
+        },
+        {
+          "label": "VMware solution on Google Cloud security bulletin",
+          "url": "https://docs.cloud.google.com/vmware-engine/docs/vmware-solution/security-bulletins#gcp-2026-085"
+        },
+        {
+          "label": "CVE-2026-123890",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123890"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-084",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-084",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-11-19Description Description Severity Notes A path traversal vulnerability in workspace directory handling and Git integration was discovered in Dataform, BigQuery Studio, and Colab Enterprise. What should I do? No customer action is required. This vulnerability was patched on...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-11-19Description Description Severity Notes A path traversal vulnerability in workspace directory handling and Git integration was discovered in Dataform, BigQuery Studio, and Colab Enterprise. What should I do? No customer action is required. This vulnerability was patched on October 10, 2026. What vulnerabilities are being addressed? An authenticated remote attacker could read private files and create arbitrary files across tenant repositories. Critical CVE-2026-126054",
+      "links": [
+        {
+          "label": "CVE-2026-126054",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-126054"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-083",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-083",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-11-18Description Description Severity Notes A Deserialization of Untrusted Data vulnerability was discovered in integration execution parameter handling in Application Integration versions prior to September 22, 2026. What should I do? No customer action is required. This...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-11-18Description Description Severity Notes A Deserialization of Untrusted Data vulnerability was discovered in integration execution parameter handling in Application Integration versions prior to September 22, 2026. What should I do? No customer action is required. This vulnerability was patched on September 22, 2026. What vulnerabilities are being addressed? An authenticated user could use a crafted serialized object to run arbitrary code. Critical CVE-2026-106169",
+      "links": [
+        {
+          "label": "CVE-2026-106169",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-106169"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-082",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-082",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-11-17Updated: 2026-11-23Description Description Severity Notes 2026-11-23 Update: Updated the Dataflow and Managed Service for Apache Airflow guidance in the What should I do? section with links to the Dataflow security bulletin and patched Managed Service for Apache Airflow...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-11-17Updated: 2026-11-23Description Description Severity Notes 2026-11-23 Update: Updated the Dataflow and Managed Service for Apache Airflow guidance in the What should I do? section with links to the Dataflow security bulletin and patched Managed Service for Apache Airflow versions. 2026-11-20 Update: Patched Java 17 (17.0.21.1+2), Java 21 (21.0.13.1+2), and Java 25 (25.0.5.1+2) runtime base images and Buildpacks packages have finished rolling out across Cloud Run, Cloud Run functions, Cloud Functions (1st gen), App Engine, and Google Cloud Buildpacks. Updated the Google Cloud Buildpacks and Cloud Run, Cloud Run functions, Cloud Functions, and App Engine guidance and added Managed Service for Apache Airflow in the What should I do? section. A remote code execution vulnerability (CVE-2026-114938) was disclosed in OpenJDK 17.0.6 and later (including 17.0.6+, 21.x, 25.x, and 27.x across Eclipse Temurin and other distributions) on x86-64 processors that support AVX-512 VBMI. OpenJDK 8, 11, and 17.0.0 through 17.0.5 are not affected. Workloads running unpatched OpenJDK 17.0.6 or later on Google Cloud (whether self-managed in VMs and containers or running on managed services such as Google Kubernetes Engine, Cloud Run, Cloud Run functions, Cloud Functions, App Engine, Managed Service for Apache Spark, or Dataflow) may be affected. Google Cloud hypervisors and hardware isolation boundaries between customer VMs and containers are not affected. Google is rolling out mitigations and updates across affected Google-managed services, control planes, and base images, and will update this bulletin as updates become available. What should I do? Immediate mitigation (without waiting for a JDK upgrade): Mitigate affected workloads right away by setting (or appending to) the environment variable JDK_JAVA_OPTIONS=\"-XX:+IgnoreUnrecognizedVMOptions -XX:UseAVX=2\" (or passing those flags to your java startup command) and restarting or redeploying. Upgrade to patched OS packages, JDK releases, or container images as they become available, then remove the flag. Google Cloud Buildpacks: Patched Java 17 (17.0.21.1+2), Java 21 (21.0.13.1+2), and Java 25 (25.0.5.1+2) runtimes are available (see the Buildpacks release notes). Rebuild and redeploy your applications (leaving GOOGLE_RUNTIME_VERSION unset or pinned to a major or minor version such as 17, 21, 25, or 17.0, 21.0, 25.0, rather than the four-part patch string) to pick up the patched Java runtime, and then...",
+      "links": [
+        {
+          "label": "Buildpacks release notes",
+          "url": "https://docs.cloud.google.com/docs/buildpacks/release-notes#November_20_2026"
+        },
+        {
+          "label": "Cloud Run",
+          "url": "https://docs.cloud.google.com/run/docs/release-notes#November_20_2026"
+        },
+        {
+          "label": "Cloud Run functions and Cloud Functions (1st gen)",
+          "url": "https://docs.cloud.google.com/functions/docs/release-notes#November_20_2026"
+        },
+        {
+          "label": "App Engine standard environment",
+          "url": "https://docs.cloud.google.com/appengine/docs/standard/java-gen2/release-notes#November_20_2026"
+        },
+        {
+          "label": "App Engine flexible environment",
+          "url": "https://docs.cloud.google.com/appengine/docs/flexible/java/release-notes#November_20_2026"
+        },
+        {
+          "label": "Dataflow security bulletins",
+          "url": "https://docs.cloud.google.com/dataflow/docs/security-bulletins#gcp-2026-082"
+        },
+        {
+          "label": "November 20, 2026 Managed Service for Apache Airflow release notes",
+          "url": "https://docs.cloud.google.com/composer/docs/release-notes#November_20_2026"
+        },
+        {
+          "label": "Apigee security bulletins",
+          "url": "https://docs.cloud.google.com/apigee/docs/security-bulletins/security-bulletins#gcp-2026-082"
+        },
+        {
+          "label": "CVE-2026-114938",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114938"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-081",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-081",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-11-10Description Description Severity Notes AMD has disclosed three vulnerabilities that affect 5th generation AMD EPYC processors (code-named Turin): CVE-2024-36350 and CVE-2024-36357, which AMD previously disclosed for earlier EPYC processors, and a new vulnerability,...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-11-10Description Description Severity Notes AMD has disclosed three vulnerabilities that affect 5th generation AMD EPYC processors (code-named Turin): CVE-2024-36350 and CVE-2024-36357, which AMD previously disclosed for earlier EPYC processors, and a new vulnerability, CVE-2026-0004. Under certain conditions, an attacker could infer data from the store queue or the L1 data cache, potentially leaking sensitive information across privilege boundaries. Affected Compute Engine machine series: C4D, N4D, H4D, Z4D, and G4, including C4D and Z4D bare metal instances. Google has applied mitigations that protect against attacks between VMs and between VMs and the host. To protect against attacks inside a VM, such as between processes, you need to update your guest operating system. What should I do? VMs: Update your guest operating system when your OS vendor releases fixes. Starting November 10th, Google will update the CPU information that VMs report so that patched guest kernels can turn on their mitigations. After the update reaches your VM, stop and start the VM. Rebooting the guest OS isn't enough. Bare metal and nested virtualization: If you run your own OS or hypervisor on a bare metal instance, apply your vendor's fixes when they're available. If you run a hypervisor inside a VM, Google will update the CPU information that VMs report so that patched guest kernels can turn on their mitigations. After the update reaches your VM, stop and start the VM. Rebooting the guest OS isn't enough. GKE: Updated GKE node images for Turin-based bare metal instances will be made available. Upgrading your nodes picks up the CPU information update. This bulletin will be updated once the new node image is available. Cloud Run: No action is required. For more information, see AMD security bulletins AMD-SB-7073 and AMD-SB-3055. What vulnerabilities are being addressed? CVE-2024-36350 (TSA-SQ): may allow an attacker to infer data from previous stores, potentially leaking sensitive information. CVE-2024-36357 (TSA-L1): may allow an attacker to infer data in the L1 data cache, potentially leaking sensitive information across privilege boundaries. CVE-2026-0004: may allow an attacker to infer data in the L1 data cache, potentially leaking sensitive information across privilege boundaries. These are Transient Scheduler Attacks (TSA), a type of side-channel vulnerability. Under certain conditions, the processor can briefly use data before confirming it's valid. An...",
+      "links": [
+        {
+          "label": "AMD-SB-7073",
+          "url": "https://www.amd.com/en/resources/product-security/bulletin/amd-sb-7073.html"
+        },
+        {
+          "label": "AMD-SB-3055",
+          "url": "https://www.amd.com/en/resources/product-security/bulletin/amd-sb-3055.html"
+        },
+        {
+          "label": "CVE-2024-36350",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-36350"
+        },
+        {
+          "label": "CVE-2024-36357",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-36357"
+        },
+        {
+          "label": "CVE-2026-0004",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-0004"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-080",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-080",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-11-09Updated: 2026-11-12Description Description Severity Notes Security vulnerabilities were discovered in Istio (ISTIO-SECURITY-2026-009). For instructions and more details, see the Cloud Service Mesh security bulletin. High CVE-2026-31836 GHSA-635j-qv98-9275 GHSA-cxwg-46mx-q8hf...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ]
+    },
+    {
+      "title": "GCP-2026-079",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-079",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-11-05Description Description Severity Notes Per advisory VMSA-2026-0008, Broadcom has identified an out-of-bounds write remote code execution vulnerability in the SDDC Manager Node.js Brotli decoder. This impacts only VMware solution on Google Cloud running VMware Cloud Foundation...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-11-05Description Description Severity Notes Per advisory VMSA-2026-0008, Broadcom has identified an out-of-bounds write remote code execution vulnerability in the SDDC Manager Node.js Brotli decoder. This impacts only VMware solution on Google Cloud running VMware Cloud Foundation 9.1.x and does not impact Google Cloud VMware Engine. What should I do? To remediate, apply the Broadcom-recommended workarounds outlined in the VMSA-2026-0008 advisory. For more information, see the VMware solution on Google Cloud security bulletin. Critical VMSA-2026-0008 CVE-2026-111497",
+      "links": [
+        {
+          "label": "VMSA-2026-0008",
+          "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39445"
+        },
+        {
+          "label": "VMware solution on Google Cloud",
+          "url": "https://docs.cloud.google.com/vmware-engine/docs/vmware-solution/overview"
+        },
+        {
+          "label": "VMware solution on Google Cloud security bulletin",
+          "url": "https://docs.cloud.google.com/vmware-engine/docs/vmware-solution/security-bulletins#gcp-2026-079"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-078",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-078",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-11-04Updated: 2026-11-30Description Description Severity Notes 2026-11-30 Update: Added patch versions for GKE on Ubuntu. 2026-11-18 Update: Added patch versions for GKE. A vulnerability (CVE-2026-98432) was discovered in the Linux kernel IPv4 TCP stack. The flaw can cause a kernel...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-11-04Updated: 2026-11-30Description Description Severity Notes 2026-11-30 Update: Added patch versions for GKE on Ubuntu. 2026-11-18 Update: Added patch versions for GKE. A vulnerability (CVE-2026-98432) was discovered in the Linux kernel IPv4 TCP stack. The flaw can cause a kernel panic or a container escape (root code execution on the node). An unprivileged process in a container can trigger it locally, without special capabilities such as CAP_NET_RAW. A network attacker can also trigger it by sending TCP packets with IPv4 options to a listener on the node or on the cluster control plane. The network attack requires access to a TCP listener on your nodes, Pods, or the control plane's IP-based endpoint. Clusters that restrict this access to trusted sources, for example with firewall rules and control plane authorized networks, are not exposed to network attacks. GKE Standard clusters and GKE Autopilot clusters are impacted. For instructions and more details, see the GKE security bulletin. Medium CVE-2026-98432",
+      "links": [
+        {
+          "label": "GKE security bulletin",
+          "url": "https://docs.cloud.google.com/kubernetes-engine/security-bulletins#gcp-2026-078"
+        },
+        {
+          "label": "CVE-2026-98432",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98432"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-077",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-077",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-11-03Description Description Severity Notes Following the private-key compromise of intermediate Certificate Authorities (CAs) associated with eMudhra (emSign), outbound TLS connections trusting affected roots—specifically emSign ECC Root CA - G3—are vulnerable to Man-in-the-Middle...",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
+      ],
+      "body": "Published: 2026-11-03Description Description Severity Notes Following the private-key compromise of intermediate Certificate Authorities (CAs) associated with eMudhra (emSign), outbound TLS connections trusting affected roots—specifically emSign ECC Root CA - G3—are vulnerable to Man-in-the-Middle (MITM) interception. An attacker possessing compromised intermediate keys can issue fraudulent TLS certificates for arbitrary domain names. Outbound HTTPS connections made from Apigee runtimes (such as TargetEndpoints, TargetServers, ServiceCallouts, and outbound JWKS policy lookups) using default or unmanaged system trust stores may accept forged certificates. This security bulletin outlines required remediation steps for Apigee, Apigee Hybrid, Apigee Edge (SaaS), and Apigee Edge for Private Cloud (OPDK). For more information, see the Apigee security bulletin. Medium CVE-2026-111943 CVE-2026-91403",
+      "links": [
+        {
+          "label": "Apigee security bulletin",
+          "url": "https://docs.cloud.google.com/apigee/docs/security-bulletins/security-bulletins#gcp-2026-077"
+        },
+        {
+          "label": "CVE-2026-111943",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111943"
+        },
+        {
+          "label": "CVE-2026-91403",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-91403"
+        }
+      ]
+    },
+    {
+      "title": "GCP-2026-076",
+      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-076",
+      "published": "2026-12-17T20:59:13+00:00",
+      "summary": "Published: 2026-11-02Description Description Severity Notes A security vulnerability was discovered in Istio (ISTIO-SECURITY-2026-008). For instructions and more details, see the Cloud Service Mesh security bulletin. Medium CVE-2026-111943",
+      "author": "Google Cloud",
+      "source": "Google Cloud Security Bulletins",
+      "source_id": "gcp_security",
+      "source_group": "Official Google Cloud",
+      "source_kind": "rss",
+      "vendor": "Google Cloud",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "gcp-security",
+          "name": "Google Cloud Security",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "Google Cloud Security"
       ]
     },
     {
@@ -1025,81 +2202,6 @@
       ]
     },
     {
-      "title": "Oxford Instruments Imaris Viewer",
-      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-      "published": "2026-12-17T12:00:00+00:00",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3...",
-      "author": "CISA",
-      "source": "CISA Cybersecurity Advisories",
-      "source_id": "cisa_security",
-      "source_group": "Official CISA",
-      "source_kind": "rss",
-      "vendor": "CISA",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "cisa-advisories",
-          "name": "CISA Advisories",
-          "score": 6
-        }
-      ],
-      "tags": [
-        "CISA Advisories"
-      ],
-      "body": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United Kingdom Vulnerabilities Expand All + CVE-2026-155310 A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file. Read More 1 Affected Product Oxford Instruments Imaris Viewer <=11.01 Product Status: known_affected Remediations MitigationOxford Instruments are aware of the vulnerabilities and are currently working on a fix. Users are encouraged to reach out directly to Oxford Instruments for support. Additional Metrics Relevant CWE: CWE-824 Access of Uninitialized Pointer CVSS Version Base Score Base Severity Vector String 3.1 7.8 HIGH CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H 4.0 8.4 HIGH CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-155311 A security issue exists within Oxford Instruments Imaris Viewer due to a memory corruption vulnerability. The vulnerability stems from improper validation of user-supplied data, which can result in an out-of-bounds read. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file. Read More 1 Affected Product Oxford Instruments Imaris Viewer <=11.01 Product Status: known_affected Remediations MitigationOxford Instruments are aware of the vulnerabilities and are currently working on a fix. Users are encouraged to reach out directly to Oxford Instruments for support. Additional Metrics Relevant CWE: CWE-125 Out-of-bounds Read CVSS Version Base Score Base Severity Vector String 3.1 7.8 HIGH CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H 4.0 8.4 HIGH CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Michael Heinzl...",
-      "links": [
-        {
-          "label": "View CSAF",
-          "url": "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-351-02.json"
-        },
-        {
-          "label": "Expand All +",
-          "url": "https://www.cisa.gov/#"
-        },
-        {
-          "label": "CWE-824 Access of Uninitialized Pointer",
-          "url": "https://cwe.mitre.org/data/definitions/824.html"
-        },
-        {
-          "label": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
-        },
-        {
-          "label": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-          "url": "https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
-        },
-        {
-          "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-155310"
-        },
-        {
-          "label": "CWE-125 Out-of-bounds Read",
-          "url": "https://cwe.mitre.org/data/definitions/125.html"
-        },
-        {
-          "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-155311"
-        },
-        {
-          "label": "not accessible from the internet",
-          "url": "https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01"
-        },
-        {
-          "label": "control systems security recommended practices",
-          "url": "https://www.cisa.gov/resources-tools/resources/ics-recommended-practices"
-        },
-        {
-          "label": "cisa.gov/ics",
-          "url": "https://www.cisa.gov/topics/industrial-control-systems"
-        },
-        {
-          "label": "Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies",
-          "url": "https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf"
-        }
-      ]
-    },
-    {
       "title": "LPD-MAX LPD-503",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
       "published": "2026-12-17T12:00:00+00:00",
@@ -1171,6 +2273,81 @@
         {
           "label": "ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies",
           "url": "https://www.cisa.gov/news-events/news/targeted-cyber-intrusion-detection-and-mitigation-strategies-update-b"
+        }
+      ]
+    },
+    {
+      "title": "Oxford Instruments Imaris Viewer",
+      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3...",
+      "author": "CISA",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "cisa_security",
+      "source_group": "Official CISA",
+      "source_kind": "rss",
+      "vendor": "CISA",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "cisa-advisories",
+          "name": "CISA Advisories",
+          "score": 6
+        }
+      ],
+      "tags": [
+        "CISA Advisories"
+      ],
+      "body": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United Kingdom Vulnerabilities Expand All + CVE-2026-155310 A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file. Read More 1 Affected Product Oxford Instruments Imaris Viewer <=11.01 Product Status: known_affected Remediations MitigationOxford Instruments are aware of the vulnerabilities and are currently working on a fix. Users are encouraged to reach out directly to Oxford Instruments for support. Additional Metrics Relevant CWE: CWE-824 Access of Uninitialized Pointer CVSS Version Base Score Base Severity Vector String 3.1 7.8 HIGH CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H 4.0 8.4 HIGH CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-155311 A security issue exists within Oxford Instruments Imaris Viewer due to a memory corruption vulnerability. The vulnerability stems from improper validation of user-supplied data, which can result in an out-of-bounds read. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file. Read More 1 Affected Product Oxford Instruments Imaris Viewer <=11.01 Product Status: known_affected Remediations MitigationOxford Instruments are aware of the vulnerabilities and are currently working on a fix. Users are encouraged to reach out directly to Oxford Instruments for support. Additional Metrics Relevant CWE: CWE-125 Out-of-bounds Read CVSS Version Base Score Base Severity Vector String 3.1 7.8 HIGH CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H 4.0 8.4 HIGH CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Michael Heinzl...",
+      "links": [
+        {
+          "label": "View CSAF",
+          "url": "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-351-02.json"
+        },
+        {
+          "label": "Expand All +",
+          "url": "https://www.cisa.gov/#"
+        },
+        {
+          "label": "CWE-824 Access of Uninitialized Pointer",
+          "url": "https://cwe.mitre.org/data/definitions/824.html"
+        },
+        {
+          "label": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "label": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "url": "https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "label": "View CVE Details",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-155310"
+        },
+        {
+          "label": "CWE-125 Out-of-bounds Read",
+          "url": "https://cwe.mitre.org/data/definitions/125.html"
+        },
+        {
+          "label": "View CVE Details",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-155311"
+        },
+        {
+          "label": "not accessible from the internet",
+          "url": "https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01"
+        },
+        {
+          "label": "control systems security recommended practices",
+          "url": "https://www.cisa.gov/resources-tools/resources/ics-recommended-practices"
+        },
+        {
+          "label": "cisa.gov/ics",
+          "url": "https://www.cisa.gov/topics/industrial-control-systems"
+        },
+        {
+          "label": "Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies",
+          "url": "https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf"
         }
       ]
     },
@@ -1398,978 +2575,6 @@
         {
           "label": "our intake form",
           "url": "https://aka.ms/appassurerequest"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-098",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-098",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-12-16Description Description Severity Notes A vulnerability in Apigee API hub could allow an authenticated attacker to view the API Gateway configurations of other tenant projects. Google mitigated this vulnerability for all Apigee API hub environments. What should I do? No customer...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-12-16Description Description Severity Notes A vulnerability in Apigee API hub could allow an authenticated attacker to view the API Gateway configurations of other tenant projects. Google mitigated this vulnerability for all Apigee API hub environments. What should I do? No customer action is required. Google manages Apigee API hub infrastructure and applied the fix to the managed service on September 23, 2026. What vulnerabilities are being addressed? A Confused Deputy vulnerability was identified in the Apigee API hub synchronization workflow. Because the synchronization worker relied on mutable database fields to enforce authorization boundaries under certain conditions, an authenticated attacker could alter queued configuration tasks and gain unauthorized read access to OpenAPI specifications and operational topology metadata across tenant API gateways. High CVE-2026-106168",
-      "links": [
-        {
-          "label": "CVE-2026-106168",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-106168"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-097",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-097",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-12-11Description Description Severity Notes A privilege escalation vulnerability in Google Kubernetes Engine (GKE) allows a principal with limited permissions to obtain the permissions of a more privileged IAM service account in the same Google Cloud project. For more information,...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ]
-    },
-    {
-      "title": "GCP-2026-095",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-095",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-12-10Description Description Severity Notes A vulnerability (CVE-2026-126533) was discovered in Kubernetes kube-controller-manager and client-go's metadata client that allows an authenticated user who can create or update a namespace object and control an HTTP endpoint served by a...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-12-10Description Description Severity Notes A vulnerability (CVE-2026-126533) was discovered in Kubernetes kube-controller-manager and client-go's metadata client that allows an authenticated user who can create or update a namespace object and control an HTTP endpoint served by a Pod, Service, or Node to exfiltrate the system:serviceaccount:kube-system:generic-garbage-collector bearer token via an HTTP 302 redirect on a proxy subresource, enabling cluster-wide privilege escalation on GKE Standard and root privilege escalation on GKE Autopilot nodes. For instructions and more details, see the GKE security bulletin. High CVE-2026-126533",
-      "links": [
-        {
-          "label": "GKE security bulletin",
-          "url": "https://docs.cloud.google.com/kubernetes-engine/security-bulletins#gcp-2026-095"
-        },
-        {
-          "label": "CVE-2026-126533",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-126533"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-094",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-094",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-12-08Description Description Severity Notes A vulnerability (CVE-2026-124275) was discovered in Kubernetes that allows an authenticated user with permissions to create, update, or patch CustomResourceDefinitions (CRDs) and read the corresponding custom resources to trigger a data...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-12-08Description Description Severity Notes A vulnerability (CVE-2026-124275) was discovered in Kubernetes that allows an authenticated user with permissions to create, update, or patch CustomResourceDefinitions (CRDs) and read the corresponding custom resources to trigger a data race. That race may result in remote code execution (RCE) on the control plane running as the kube-apiserver process, or denial of service. For instructions and more details, see the GKE security bulletin. Critical CVE-2026-124275",
-      "links": [
-        {
-          "label": "GKE security bulletin",
-          "url": "https://docs.cloud.google.com/kubernetes-engine/security-bulletins#gcp-2026-094"
-        },
-        {
-          "label": "CVE-2026-124275",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-124275"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-093",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-093",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-12-07Description Description Severity Notes Security vulnerabilities were discovered in Istio (ISTIO-SECURITY-2026-010). For instructions and more details, see the Cloud Service Mesh security bulletin. High CVE-2026-145368 GHSA-r567-vfff-9c27 CVE-2026-145366 GHSA-jjv7-h974-mjch...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-12-07Description Description Severity Notes Security vulnerabilities were discovered in Istio (ISTIO-SECURITY-2026-010). For instructions and more details, see the Cloud Service Mesh security bulletin. High CVE-2026-145368 GHSA-r567-vfff-9c27 CVE-2026-145366 GHSA-jjv7-h974-mjch CVE-2026-145370 GHSA-7vw6-2xxx-fch6 CVE-2026-145372 GHSA-vwc3-94w5-r373 CVE-2026-145369 GHSA-94hp-7c48-x2x3",
-      "links": [
-        {
-          "label": "ISTIO-SECURITY-2026-010",
-          "url": "https://istio.io/latest/news/security/istio-security-2026-010/"
-        },
-        {
-          "label": "Cloud Service Mesh security bulletin",
-          "url": "https://docs.cloud.google.com/service-mesh/docs/security-bulletins#gcp-2026-093"
-        },
-        {
-          "label": "CVE-2026-145368",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-145368"
-        },
-        {
-          "label": "GHSA-r567-vfff-9c27",
-          "url": "https://github.com/istio/istio/security/advisories/GHSA-r567-vfff-9c27"
-        },
-        {
-          "label": "CVE-2026-145366",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-145366"
-        },
-        {
-          "label": "GHSA-jjv7-h974-mjch",
-          "url": "https://github.com/istio/istio/security/advisories/GHSA-jjv7-h974-mjch"
-        },
-        {
-          "label": "CVE-2026-145370",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-145370"
-        },
-        {
-          "label": "GHSA-7vw6-2xxx-fch6",
-          "url": "https://github.com/istio/istio/security/advisories/GHSA-7vw6-2xxx-fch6"
-        },
-        {
-          "label": "CVE-2026-145372",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-145372"
-        },
-        {
-          "label": "GHSA-vwc3-94w5-r373",
-          "url": "https://github.com/istio/istio/security/advisories/GHSA-vwc3-94w5-r373"
-        },
-        {
-          "label": "CVE-2026-145369",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-145369"
-        },
-        {
-          "label": "GHSA-94hp-7c48-x2x3",
-          "url": "https://github.com/istio/istio/security/advisories/GHSA-94hp-7c48-x2x3"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-092",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-092",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-12-07Description Description Severity Notes A Path Traversal vulnerability in Git branch handling was discovered in BigQuery Studio, Colab Enterprise, and Dataform. What should I do? No customer action is required. This vulnerability was patched on October 1, 2026. What...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-12-07Description Description Severity Notes A Path Traversal vulnerability in Git branch handling was discovered in BigQuery Studio, Colab Enterprise, and Dataform. What should I do? No customer action is required. This vulnerability was patched on October 1, 2026. What vulnerabilities are being addressed? An authenticated remote attacker could delete arbitrary Git reference files, such as branches and tags, in repositories of other tenants. High CVE-2026-110740",
-      "links": [
-        {
-          "label": "CVE-2026-110740",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-110740"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-091",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-091",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-11-25Description Description Severity Notes According to VMware security advisory VMSA-2026-0011, multiple vulnerabilities were identified in VMware vCenter, ESXi, and VMware Cloud Foundation. For remediation guidance and product-specific details, see the following bulletins: Google...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-11-25Description Description Severity Notes According to VMware security advisory VMSA-2026-0011, multiple vulnerabilities were identified in VMware vCenter, ESXi, and VMware Cloud Foundation. For remediation guidance and product-specific details, see the following bulletins: Google Cloud VMware Engine security bulletin VMware solution on Google Cloud security bulletin Critical VMSA-2026-0011 CVE-2026-123903 CVE-2026-123904 CVE-2026-123905 CVE-2026-123906 CVE-2026-123907 CVE-2026-123908 CVE-2026-123909 CVE-2026-123910 CVE-2026-123911 CVE-2026-123912 CVE-2026-123913 CVE-2026-123914 CVE-2026-123915 CVE-2026-123916",
-      "links": [
-        {
-          "label": "VMSA-2026-0011",
-          "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
-        },
-        {
-          "label": "Google Cloud VMware Engine security bulletin",
-          "url": "https://docs.cloud.google.com/vmware-engine/docs/security-bulletins#gcp-2026-091"
-        },
-        {
-          "label": "VMware solution on Google Cloud security bulletin",
-          "url": "https://docs.cloud.google.com/vmware-engine/docs/vmware-solution/security-bulletins#gcp-2026-091"
-        },
-        {
-          "label": "CVE-2026-123903",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123903"
-        },
-        {
-          "label": "CVE-2026-123904",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123904"
-        },
-        {
-          "label": "CVE-2026-123905",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123905"
-        },
-        {
-          "label": "CVE-2026-123906",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123906"
-        },
-        {
-          "label": "CVE-2026-123907",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123907"
-        },
-        {
-          "label": "CVE-2026-123908",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123908"
-        },
-        {
-          "label": "CVE-2026-123909",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123909"
-        },
-        {
-          "label": "CVE-2026-123910",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123910"
-        },
-        {
-          "label": "CVE-2026-123911",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123911"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-090",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-090",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-11-20Description Description Severity Notes 2026-11-23 Update: Added details on patched PHP versions on App Engine, Cloud Run, and Cloud Run functions and noted additional details on CVEs addressed by the updated PHP versions. A critical vulnerability was discovered in PHP's default...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-11-20Description Description Severity Notes 2026-11-23 Update: Added details on patched PHP versions on App Engine, Cloud Run, and Cloud Run functions and noted additional details on CVEs addressed by the updated PHP versions. A critical vulnerability was discovered in PHP's default file-based session handler. This impacts the following PHP versions: PHP 8.5 < 8.5.13 PHP 8.4 < 8.4.28 PHP 8.3 < 8.3.37 PHP 8.2 < 8.2.36 PHP 8.1, PHP 7.2 (end of life, no fix available) The following Google Cloud products are impacted: App Engine Standard (second-generation PHP 7.2–8.5 runtimes) App Engine Flexible Cloud Run Cloud Run functions What should I do? Patched PHP runtimes are available across App Engine Standard, App Engine Flexible, Cloud Run, and Cloud Run functions. The updated PHP versions include updates against CVE-2026-126714, CVE-2026-115560, and other important security fixes. Take the following action. Immediate mitigation, all PHP applications Disable Session Upload Progress: If your application does not require tracking upload progress, disabling this feature in php.ini mitigates the primary attack path for phpAfterShell (CVE-2026-126714) in particular: session.upload_progress.enabled = 0 Where feasible, switch PHP session storage away from local filesystem handlers (session.save_handler = files) to an external store such as Redis, Memcache, or a database. Self-managed containers Cloud Run containers and App Engine flexible custom runtimes can upgrade immediately to upstream PHP 8.2.36, 8.3.37, 8.4.28, or 8.5.13, rebuild, and redeploy without waiting on Google-managed runtime rollouts. Managed runtimes with automatic base image updates Apply the Disable Session Upload Progress mitigations above App Engine standard (second-generation PHP 8.2–8.5) and Cloud Run services / Cloud Run functions with automatic base image updates enabled receive patched PHP runtimes automatically. Managed runtimes without automatic updates or pinned versions: Apply the Disable Session Upload Progress mitigations above App Engine flexible (managed PHP runtime), Cloud Run jobs and worker pools, Cloud Functions (1st gen), and deployments pinned to a specific patch string must rebuild and redeploy to pick up the updated runtime images. End-of-life PHP versions (7.2–8.1): No upstream patches will be released for PHP 8.1 or earlier. Customers should upgrade to a supported PHP runtime (8.2 or later) or apply the php.ini / non-file session mitigations above. What...",
-      "links": [
-        {
-          "label": "App Engine Standard",
-          "url": "https://docs.cloud.google.com/appengine/docs/standard/php-gen2/release-notes#November_21_2026"
-        },
-        {
-          "label": "App Engine Flexible",
-          "url": "https://docs.cloud.google.com/appengine/docs/flexible/php/release-notes#November_21_2026"
-        },
-        {
-          "label": "Cloud Run",
-          "url": "https://docs.cloud.google.com/run/docs/release-notes#November_21_2026"
-        },
-        {
-          "label": "Cloud Run functions",
-          "url": "https://docs.cloud.google.com/functions/docs/release-notes#November_21_2026"
-        },
-        {
-          "label": "CVE-2026-126714",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-126714"
-        },
-        {
-          "label": "CVE-2026-115560",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-115560"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-089",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-089",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-11-20Description Description Severity Notes On November 18, 2026, F5 disclosed HTTP/2 vulnerabilities CVE-2026-123633 and CVE-2026-123007 in NGINX Open Source (1.19.7-1.31.8 for CVE-2026-123633; 1.9.5-1.31.8 for CVE-2026-123007) and NGINX Plus, alongside eight additional NGINX CVEs...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-11-20Description Description Severity Notes On November 18, 2026, F5 disclosed HTTP/2 vulnerabilities CVE-2026-123633 and CVE-2026-123007 in NGINX Open Source (1.19.7-1.31.8 for CVE-2026-123633; 1.9.5-1.31.8 for CVE-2026-123007) and NGINX Plus, alongside eight additional NGINX CVEs in F5's master advisory (K000164058). Under specific configuration and traffic conditions, an unauthenticated remote attacker can crash an NGINX worker process (DoS) or potentially achieve remote code execution (RCE). Google Cloud's core load balancing and managed infrastructure (including Google Front End, Cloud Load Balancing, GKE control plane, Cloud Run, Cloud Functions, and App Engine) are not affected. This bulletin provides guidance for customers operating self-managed NGINX deployments on Google Cloud. What should I do? Managed Google Cloud services: No customer action is required if you rely solely on unaffected Google Cloud managed platforms (including Google Front End, Cloud Load Balancing, GKE control plane, Cloud Run, Cloud Functions, and App Engine). Google is patching any isolated Google-managed components internally, with zero customer impact and no customer action required. Customer-managed NGINX on Google Cloud (GKE Ingress Controllers, Compute Engine VMs, and NGINX-based Cloud Marketplace images): Google has also temporarily delisted affected Google-maintained Click-to-Deploy NGINX listings on Cloud Marketplace while patched images are being prepared. Patch: Upgrade NGINX Open Source to 1.31.9 (mainline) or 1.30.7 (stable), or NGINX Plus to the latest fixed releases (37.0.7.1 / 37.2.0.1 for CVE-2026-123633; 37.0.8.1 / 37.3.0.1 for CVE-2026-123007) in F5 advisory K000164058 to remediate these vulnerabilities and all November 18 F5 CVEs (see also the Wiz research blog). Temporary mitigation (if unable to patch immediately): Disable HTTP/2 on exposed NGINX listeners (for example, set use-http2: \"false\" in ingress-nginx or remove http2 listener directives and reload), or place a Google Cloud External Application Load Balancer in front of NGINX configured to speak HTTP/1.1 to backends. (Note: Disabling HTTP/2 does not mitigate non-HTTP/2 CVEs, so upgrading to a patched release remains recommended.) What vulnerabilities are being addressed? CVE-2026-123633 (NGINX Open Source 1.19.7-1.31.8; NGINX Plus R33+ / 37.0.0-37.2.0.0): Reentrant HTTP/2 connection-draining heap use-after-free in ngx_http_v2_module when reverse proxying (proxy_pass,...",
-      "links": [
-        {
-          "label": "K000164058",
-          "url": "https://my.f5.com/manage/s/article/K000164058"
-        },
-        {
-          "label": "1.31.9",
-          "url": "https://github.com/nginx/nginx/releases/tag/release-1.31.9"
-        },
-        {
-          "label": "Wiz research blog",
-          "url": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities"
-        },
-        {
-          "label": "CVE-2026-123633",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123633"
-        },
-        {
-          "label": "CVE-2026-123007",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123007"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-088",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-088",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-11-19Updated: 2026-11-20Description Description Severity Notes 2026-11-20 Update: Added GKE patch versions containing fixes for Container-Optimized OS for minor versions 1.32 and 1.33. Patches for GKE 1.37 on Container-Optimized OS and Ubuntu node images are still in progress. A...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-11-19Updated: 2026-11-20Description Description Severity Notes 2026-11-20 Update: Added GKE patch versions containing fixes for Container-Optimized OS for minor versions 1.32 and 1.33. Patches for GKE 1.37 on Container-Optimized OS and Ubuntu node images are still in progress. A denial-of-service vulnerability (CVE-2026-99288) was discovered in the Linux kernel TCP implementation. The flaw can cause a kernel panic (denial of service) on the affected virtual machine; it does not allow privilege escalation or container breakout to code execution on the host. A remote attacker can trigger it by sending specially crafted TCP packets to a reachable TCP listener on a node, Pod, or the cluster control plane's IP-based endpoint. Internal traffic within the same VPC can also trigger this vulnerability. GKE Standard clusters and GKE Autopilot clusters running Container-Optimized OS or Ubuntu prior to the patched versions are affected across both cluster control planes and worker nodes. Pods running in GKE Sandbox (gVisor) and Windows Server node pools are not affected. For instructions and more details, see the GKE security bulletin. High CVE-2026-99288",
-      "links": [
-        {
-          "label": "GKE security bulletin",
-          "url": "https://docs.cloud.google.com/kubernetes-engine/security-bulletins#gcp-2026-088"
-        },
-        {
-          "label": "CVE-2026-99288",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-99288"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-087",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-087",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-11-19Description Description Severity Notes Two vulnerabilities in the nginx HTTP/2 module, CVE-2026-123633 and CVE-2026-123007, can let a remote, unauthenticated attacker run code on an nginx server that accepts HTTP/2 connections. Both are fixed in nginx 1.30.7. The Router in...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-11-19Description Description Severity Notes Two vulnerabilities in the nginx HTTP/2 module, CVE-2026-123633 and CVE-2026-123007, can let a remote, unauthenticated attacker run code on an nginx server that accepts HTTP/2 connections. Both are fixed in nginx 1.30.7. The Router in Apigee Edge for Private Cloud 4.54.00 and 4.53.01 uses an nginx version in the affected range. Routers are not affected in the default and supported configuration, because HTTP/2 is not supported on Router virtual hosts. For more information, see the Apigee security bulletin. Critical CVE-2026-123007 CVE-2026-123633",
-      "links": [
-        {
-          "label": "Apigee security bulletin",
-          "url": "https://docs.cloud.google.com/apigee/docs/security-bulletins/security-bulletins#gcp-2026-087"
-        },
-        {
-          "label": "CVE-2026-123007",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123007"
-        },
-        {
-          "label": "CVE-2026-123633",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123633"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-086",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-086",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-11-19Description Description Severity Notes According to VMware security advisory VMSA-2026-0010, a vulnerability was identified in VMware Aria Operations and VMware Cloud Foundation (VCF). Broadcom will make patches available to remediate this vulnerability in affected Broadcom...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-11-19Description Description Severity Notes According to VMware security advisory VMSA-2026-0010, a vulnerability was identified in VMware Aria Operations and VMware Cloud Foundation (VCF). Broadcom will make patches available to remediate this vulnerability in affected Broadcom products. For remediation guidance and product-specific details, see the following bulletins: Google Cloud VMware Engine security bulletin VMware solution on Google Cloud security bulletin Critical VMSA-2026-0010 CVE-2026-119618",
-      "links": [
-        {
-          "label": "VMSA-2026-0010",
-          "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39625"
-        },
-        {
-          "label": "Google Cloud VMware Engine security bulletin",
-          "url": "https://docs.cloud.google.com/vmware-engine/docs/security-bulletins#gcp-2026-086"
-        },
-        {
-          "label": "VMware solution on Google Cloud security bulletin",
-          "url": "https://docs.cloud.google.com/vmware-engine/docs/vmware-solution/security-bulletins#gcp-2026-086"
-        },
-        {
-          "label": "CVE-2026-119618",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119618"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-085",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-085",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-11-19Description Description Severity Notes According to VMware security advisory VMSA-2026-0009, a vulnerability was identified in VMware vCenter and VMware Cloud Foundation (VCF). There are no known workarounds for this reported vulnerability. For remediation guidance and...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-11-19Description Description Severity Notes According to VMware security advisory VMSA-2026-0009, a vulnerability was identified in VMware vCenter and VMware Cloud Foundation (VCF). There are no known workarounds for this reported vulnerability. For remediation guidance and product-specific details, see the following bulletins: Google Cloud VMware Engine security bulletin VMware solution on Google Cloud security bulletin Critical VMSA-2026-0009 CVE-2026-123890",
-      "links": [
-        {
-          "label": "VMSA-2026-0009",
-          "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39495"
-        },
-        {
-          "label": "Google Cloud VMware Engine security bulletin",
-          "url": "https://docs.cloud.google.com/vmware-engine/docs/security-bulletins#gcp-2026-085"
-        },
-        {
-          "label": "VMware solution on Google Cloud security bulletin",
-          "url": "https://docs.cloud.google.com/vmware-engine/docs/vmware-solution/security-bulletins#gcp-2026-085"
-        },
-        {
-          "label": "CVE-2026-123890",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-123890"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-084",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-084",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-11-19Description Description Severity Notes A path traversal vulnerability in workspace directory handling and Git integration was discovered in Dataform, BigQuery Studio, and Colab Enterprise. What should I do? No customer action is required. This vulnerability was patched on...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-11-19Description Description Severity Notes A path traversal vulnerability in workspace directory handling and Git integration was discovered in Dataform, BigQuery Studio, and Colab Enterprise. What should I do? No customer action is required. This vulnerability was patched on October 10, 2026. What vulnerabilities are being addressed? An authenticated remote attacker could read private files and create arbitrary files across tenant repositories. Critical CVE-2026-126054",
-      "links": [
-        {
-          "label": "CVE-2026-126054",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-126054"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-083",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-083",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-11-18Description Description Severity Notes A Deserialization of Untrusted Data vulnerability was discovered in integration execution parameter handling in Application Integration versions prior to September 22, 2026. What should I do? No customer action is required. This...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-11-18Description Description Severity Notes A Deserialization of Untrusted Data vulnerability was discovered in integration execution parameter handling in Application Integration versions prior to September 22, 2026. What should I do? No customer action is required. This vulnerability was patched on September 22, 2026. What vulnerabilities are being addressed? An authenticated user could use a crafted serialized object to run arbitrary code. Critical CVE-2026-106169",
-      "links": [
-        {
-          "label": "CVE-2026-106169",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-106169"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-082",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-082",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-11-17Updated: 2026-11-23Description Description Severity Notes 2026-11-23 Update: Updated the Dataflow and Managed Service for Apache Airflow guidance in the What should I do? section with links to the Dataflow security bulletin and patched Managed Service for Apache Airflow...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-11-17Updated: 2026-11-23Description Description Severity Notes 2026-11-23 Update: Updated the Dataflow and Managed Service for Apache Airflow guidance in the What should I do? section with links to the Dataflow security bulletin and patched Managed Service for Apache Airflow versions. 2026-11-20 Update: Patched Java 17 (17.0.21.1+2), Java 21 (21.0.13.1+2), and Java 25 (25.0.5.1+2) runtime base images and Buildpacks packages have finished rolling out across Cloud Run, Cloud Run functions, Cloud Functions (1st gen), App Engine, and Google Cloud Buildpacks. Updated the Google Cloud Buildpacks and Cloud Run, Cloud Run functions, Cloud Functions, and App Engine guidance and added Managed Service for Apache Airflow in the What should I do? section. A remote code execution vulnerability (CVE-2026-114938) was disclosed in OpenJDK 17.0.6 and later (including 17.0.6+, 21.x, 25.x, and 27.x across Eclipse Temurin and other distributions) on x86-64 processors that support AVX-512 VBMI. OpenJDK 8, 11, and 17.0.0 through 17.0.5 are not affected. Workloads running unpatched OpenJDK 17.0.6 or later on Google Cloud (whether self-managed in VMs and containers or running on managed services such as Google Kubernetes Engine, Cloud Run, Cloud Run functions, Cloud Functions, App Engine, Managed Service for Apache Spark, or Dataflow) may be affected. Google Cloud hypervisors and hardware isolation boundaries between customer VMs and containers are not affected. Google is rolling out mitigations and updates across affected Google-managed services, control planes, and base images, and will update this bulletin as updates become available. What should I do? Immediate mitigation (without waiting for a JDK upgrade): Mitigate affected workloads right away by setting (or appending to) the environment variable JDK_JAVA_OPTIONS=\"-XX:+IgnoreUnrecognizedVMOptions -XX:UseAVX=2\" (or passing those flags to your java startup command) and restarting or redeploying. Upgrade to patched OS packages, JDK releases, or container images as they become available, then remove the flag. Google Cloud Buildpacks: Patched Java 17 (17.0.21.1+2), Java 21 (21.0.13.1+2), and Java 25 (25.0.5.1+2) runtimes are available (see the Buildpacks release notes). Rebuild and redeploy your applications (leaving GOOGLE_RUNTIME_VERSION unset or pinned to a major or minor version such as 17, 21, 25, or 17.0, 21.0, 25.0, rather than the four-part patch string) to pick up the patched Java runtime, and then...",
-      "links": [
-        {
-          "label": "Buildpacks release notes",
-          "url": "https://docs.cloud.google.com/docs/buildpacks/release-notes#November_20_2026"
-        },
-        {
-          "label": "Cloud Run",
-          "url": "https://docs.cloud.google.com/run/docs/release-notes#November_20_2026"
-        },
-        {
-          "label": "Cloud Run functions and Cloud Functions (1st gen)",
-          "url": "https://docs.cloud.google.com/functions/docs/release-notes#November_20_2026"
-        },
-        {
-          "label": "App Engine standard environment",
-          "url": "https://docs.cloud.google.com/appengine/docs/standard/java-gen2/release-notes#November_20_2026"
-        },
-        {
-          "label": "App Engine flexible environment",
-          "url": "https://docs.cloud.google.com/appengine/docs/flexible/java/release-notes#November_20_2026"
-        },
-        {
-          "label": "Dataflow security bulletins",
-          "url": "https://docs.cloud.google.com/dataflow/docs/security-bulletins#gcp-2026-082"
-        },
-        {
-          "label": "November 20, 2026 Managed Service for Apache Airflow release notes",
-          "url": "https://docs.cloud.google.com/composer/docs/release-notes#November_20_2026"
-        },
-        {
-          "label": "Apigee security bulletins",
-          "url": "https://docs.cloud.google.com/apigee/docs/security-bulletins/security-bulletins#gcp-2026-082"
-        },
-        {
-          "label": "CVE-2026-114938",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114938"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-081",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-081",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-11-10Description Description Severity Notes AMD has disclosed three vulnerabilities that affect 5th generation AMD EPYC processors (code-named Turin): CVE-2024-36350 and CVE-2024-36357, which AMD previously disclosed for earlier EPYC processors, and a new vulnerability,...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-11-10Description Description Severity Notes AMD has disclosed three vulnerabilities that affect 5th generation AMD EPYC processors (code-named Turin): CVE-2024-36350 and CVE-2024-36357, which AMD previously disclosed for earlier EPYC processors, and a new vulnerability, CVE-2026-0004. Under certain conditions, an attacker could infer data from the store queue or the L1 data cache, potentially leaking sensitive information across privilege boundaries. Affected Compute Engine machine series: C4D, N4D, H4D, Z4D, and G4, including C4D and Z4D bare metal instances. Google has applied mitigations that protect against attacks between VMs and between VMs and the host. To protect against attacks inside a VM, such as between processes, you need to update your guest operating system. What should I do? VMs: Update your guest operating system when your OS vendor releases fixes. Starting November 10th, Google will update the CPU information that VMs report so that patched guest kernels can turn on their mitigations. After the update reaches your VM, stop and start the VM. Rebooting the guest OS isn't enough. Bare metal and nested virtualization: If you run your own OS or hypervisor on a bare metal instance, apply your vendor's fixes when they're available. If you run a hypervisor inside a VM, Google will update the CPU information that VMs report so that patched guest kernels can turn on their mitigations. After the update reaches your VM, stop and start the VM. Rebooting the guest OS isn't enough. GKE: Updated GKE node images for Turin-based bare metal instances will be made available. Upgrading your nodes picks up the CPU information update. This bulletin will be updated once the new node image is available. Cloud Run: No action is required. For more information, see AMD security bulletins AMD-SB-7073 and AMD-SB-3055. What vulnerabilities are being addressed? CVE-2024-36350 (TSA-SQ): may allow an attacker to infer data from previous stores, potentially leaking sensitive information. CVE-2024-36357 (TSA-L1): may allow an attacker to infer data in the L1 data cache, potentially leaking sensitive information across privilege boundaries. CVE-2026-0004: may allow an attacker to infer data in the L1 data cache, potentially leaking sensitive information across privilege boundaries. These are Transient Scheduler Attacks (TSA), a type of side-channel vulnerability. Under certain conditions, the processor can briefly use data before confirming it's valid. An...",
-      "links": [
-        {
-          "label": "AMD-SB-7073",
-          "url": "https://www.amd.com/en/resources/product-security/bulletin/amd-sb-7073.html"
-        },
-        {
-          "label": "AMD-SB-3055",
-          "url": "https://www.amd.com/en/resources/product-security/bulletin/amd-sb-3055.html"
-        },
-        {
-          "label": "CVE-2024-36350",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-36350"
-        },
-        {
-          "label": "CVE-2024-36357",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-36357"
-        },
-        {
-          "label": "CVE-2026-0004",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-0004"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-080",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-080",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-11-09Updated: 2026-11-12Description Description Severity Notes Security vulnerabilities were discovered in Istio (ISTIO-SECURITY-2026-009). For instructions and more details, see the Cloud Service Mesh security bulletin. High CVE-2026-31836 GHSA-635j-qv98-9275 GHSA-cxwg-46mx-q8hf...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ]
-    },
-    {
-      "title": "GCP-2026-079",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-079",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-11-05Description Description Severity Notes Per advisory VMSA-2026-0008, Broadcom has identified an out-of-bounds write remote code execution vulnerability in the SDDC Manager Node.js Brotli decoder. This impacts only VMware solution on Google Cloud running VMware Cloud Foundation...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-11-05Description Description Severity Notes Per advisory VMSA-2026-0008, Broadcom has identified an out-of-bounds write remote code execution vulnerability in the SDDC Manager Node.js Brotli decoder. This impacts only VMware solution on Google Cloud running VMware Cloud Foundation 9.1.x and does not impact Google Cloud VMware Engine. What should I do? To remediate, apply the Broadcom-recommended workarounds outlined in the VMSA-2026-0008 advisory. For more information, see the VMware solution on Google Cloud security bulletin. Critical VMSA-2026-0008 CVE-2026-111497",
-      "links": [
-        {
-          "label": "VMSA-2026-0008",
-          "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39445"
-        },
-        {
-          "label": "VMware solution on Google Cloud",
-          "url": "https://docs.cloud.google.com/vmware-engine/docs/vmware-solution/overview"
-        },
-        {
-          "label": "VMware solution on Google Cloud security bulletin",
-          "url": "https://docs.cloud.google.com/vmware-engine/docs/vmware-solution/security-bulletins#gcp-2026-079"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-078",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-078",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-11-04Updated: 2026-11-30Description Description Severity Notes 2026-11-30 Update: Added patch versions for GKE on Ubuntu. 2026-11-18 Update: Added patch versions for GKE. A vulnerability (CVE-2026-98432) was discovered in the Linux kernel IPv4 TCP stack. The flaw can cause a kernel...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-11-04Updated: 2026-11-30Description Description Severity Notes 2026-11-30 Update: Added patch versions for GKE on Ubuntu. 2026-11-18 Update: Added patch versions for GKE. A vulnerability (CVE-2026-98432) was discovered in the Linux kernel IPv4 TCP stack. The flaw can cause a kernel panic or a container escape (root code execution on the node). An unprivileged process in a container can trigger it locally, without special capabilities such as CAP_NET_RAW. A network attacker can also trigger it by sending TCP packets with IPv4 options to a listener on the node or on the cluster control plane. The network attack requires access to a TCP listener on your nodes, Pods, or the control plane's IP-based endpoint. Clusters that restrict this access to trusted sources, for example with firewall rules and control plane authorized networks, are not exposed to network attacks. GKE Standard clusters and GKE Autopilot clusters are impacted. For instructions and more details, see the GKE security bulletin. Medium CVE-2026-98432",
-      "links": [
-        {
-          "label": "GKE security bulletin",
-          "url": "https://docs.cloud.google.com/kubernetes-engine/security-bulletins#gcp-2026-078"
-        },
-        {
-          "label": "CVE-2026-98432",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-98432"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-077",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-077",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-11-03Description Description Severity Notes Following the private-key compromise of intermediate Certificate Authorities (CAs) associated with eMudhra (emSign), outbound TLS connections trusting affected roots—specifically emSign ECC Root CA - G3—are vulnerable to Man-in-the-Middle...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-11-03Description Description Severity Notes Following the private-key compromise of intermediate Certificate Authorities (CAs) associated with eMudhra (emSign), outbound TLS connections trusting affected roots—specifically emSign ECC Root CA - G3—are vulnerable to Man-in-the-Middle (MITM) interception. An attacker possessing compromised intermediate keys can issue fraudulent TLS certificates for arbitrary domain names. Outbound HTTPS connections made from Apigee runtimes (such as TargetEndpoints, TargetServers, ServiceCallouts, and outbound JWKS policy lookups) using default or unmanaged system trust stores may accept forged certificates. This security bulletin outlines required remediation steps for Apigee, Apigee Hybrid, Apigee Edge (SaaS), and Apigee Edge for Private Cloud (OPDK). For more information, see the Apigee security bulletin. Medium CVE-2026-111943 CVE-2026-91403",
-      "links": [
-        {
-          "label": "Apigee security bulletin",
-          "url": "https://docs.cloud.google.com/apigee/docs/security-bulletins/security-bulletins#gcp-2026-077"
-        },
-        {
-          "label": "CVE-2026-111943",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111943"
-        },
-        {
-          "label": "CVE-2026-91403",
-          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-91403"
-        }
-      ]
-    },
-    {
-      "title": "GCP-2026-076",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-076",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-11-02Description Description Severity Notes A security vulnerability was discovered in Istio (ISTIO-SECURITY-2026-008). For instructions and more details, see the Cloud Service Mesh security bulletin. Medium CVE-2026-111943",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ]
-    },
-    {
-      "title": "GCP-2026-075",
-      "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-075",
-      "published": "2026-12-16T17:28:27+00:00",
-      "summary": "Published: 2026-11-02Description Description Severity Notes On Saturday, October 17, 2026, Google received a report from a security researcher regarding the compromise of private keys associated with eight eMudhra subordinate Certification Authority (CA) certificates, including those cross-signed...",
-      "author": "Google Cloud",
-      "source": "Google Cloud Security Bulletins",
-      "source_id": "gcp_security",
-      "source_group": "Official Google Cloud",
-      "source_kind": "rss",
-      "vendor": "Google Cloud",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "gcp-security",
-          "name": "Google Cloud Security",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "Google Cloud Security"
-      ],
-      "body": "Published: 2026-11-02Description Description Severity Notes On Saturday, October 17, 2026, Google received a report from a security researcher regarding the compromise of private keys associated with eight eMudhra subordinate Certification Authority (CA) certificates, including those cross-signed by AAA Certificate Services. Consequently, these CA certificates are no longer trusted and are being revoked. Google Cloud infrastructure has not been breached. Security telemetry shows no evidence of exploitation against Google Cloud workloads. Applications built with the Google Cloud SDK Libraries are affected if their TLS trust store still accepts emSign ECC Root CA - G3, emSign Root TLS CA - G3, or AAA Certificate Services. The Google Cloud SDK Libraries themselves don't bundle CA certificates, with one exception: Java's com.google.api-client:google-api-client before 2.9.2. In all other cases, the trust store comes from a transport dependency (including the Google-maintained gRPC packages), the language runtime, or the operating system, so the fix is an update to those rather than to the Google Cloud SDK Libraries. In Java, Ruby, and PHP, upgrading the Google client libraries also pulls the fix in. The sections below give the action for each language. What should I do? Find your language below and apply the recommended actions. Then rebuild and redeploy your container images. Python The following packages are affected: certifi earlier than 2026.10.19 (REST transports). httplib2 earlier than 0.32.1, used by google-api-python-client and google-auth-httplib2; its bundled trust store is used when certifi is not installed. grpcio earlier than 1.84.1 (gRPC transports); bundled root store, does not read the operating system trust store. You can take the following actions to resolve these issues: Upgrade certifi to 2026.10.19 or later. Upgrade httplib2 to 0.32.1 or later. Upgrade grpcio to 1.84.1 or later. Patch releases for earlier release lines are being published; see GHSA-2xm2-c8xx-p9vh for the current list of fixed versions. Advisories: GHSA-6q48-6c7w-9gw2 (certifi), GHSA-2xm2-c8xx-p9vh (grpcio). Java The following packages and trust stores are affected: com.google.api-client:google-api-client earlier than 2.9.2, when the HTTP transport is created with GoogleNetHttpTransport.newTrustedTransport(). Versions earlier than 2.9.0 always use a bundled trust store that includes AAA Certificate Services; versions 2.9.0 and 2.9.1 use it when the Java Development Kit...",
-      "links": [
-        {
-          "label": "GHSA-2xm2-c8xx-p9vh",
-          "url": "https://github.com/grpc/grpc/security/advisories/GHSA-2xm2-c8xx-p9vh"
-        },
-        {
-          "label": "GHSA-6q48-6c7w-9gw2",
-          "url": "https://github.com/certifi/python-certifi/security/advisories/GHSA-6q48-6c7w-9gw2"
-        },
-        {
-          "label": "GHSA-m4gc-hcgx-wmc7",
-          "url": "https://github.com/googleapis/google-api-java-client/security/advisories/GHSA-m4gc-hcgx-wmc7"
-        },
-        {
-          "label": "GHSA-p3vr-xp4c-r8fh",
-          "url": "https://github.com/grpc/grpc/security/advisories/GHSA-p3vr-xp4c-r8fh"
-        },
-        {
-          "label": "GHSA-gvrc-7wf9-p7hg",
-          "url": "https://github.com/grpc/grpc/security/advisories/GHSA-gvrc-7wf9-p7hg"
-        },
-        {
-          "label": "deprecated",
-          "url": "https://github.com/grpc/grpc-node/tree/grpc@1.24.x/packages/grpc-native-core"
-        },
-        {
-          "label": "migrate",
-          "url": "https://github.com/grpc/grpc-node/blob/master/packages/grpc-js/README.md#migrating-from-grpc"
-        },
-        {
-          "label": "GO-2026-6809/CVE-2026-111943",
-          "url": "https://pkg.go.dev/vuln/GO-2026-6809"
-        },
-        {
-          "label": "the legacy",
-          "url": "https://grpc.io/blog/grpc-csharp-future/"
-        },
-        {
-          "label": "migrate",
-          "url": "https://learn.microsoft.com/aspnet/core/grpc/migration"
-        },
-        {
-          "label": "RUSTSEC-2026-0382",
-          "url": "https://rustsec.org/advisories/RUSTSEC-2026-0382.html"
-        },
-        {
-          "label": "RUSTSEC-2026-0383",
-          "url": "https://rustsec.org/advisories/RUSTSEC-2026-0383.html"
         }
       ]
     },
@@ -3176,156 +3381,6 @@
       ]
     },
     {
-      "title": "Siemens WIBU CodeMeter Runtime",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-      "published": "2026-12-15T12:00:00+00:00",
-      "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and...",
-      "author": "CISA",
-      "source": "CISA Cybersecurity Advisories",
-      "source_id": "cisa_security",
-      "source_group": "Official CISA",
-      "source_kind": "rss",
-      "vendor": "CISA",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "cisa-advisories",
-          "name": "CISA Advisories",
-          "score": 6
-        }
-      ],
-      "tags": [
-        "CISA Advisories"
-      ],
-      "body": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V6.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V7.0 vers:intdot/<7.0.1 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC WinCC OA V3.19 vers:intdot/<3.19.27 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC WinCC OA V3.20 vers:intdot/<3.20.17.1 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC WinCC OA V3.21 vers:intdot/<3.21.7 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMIT OTS V2510 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMIT V11 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) CVSS Vendor Equipment v3 8.6 Siemens SIMATIC PCS neo V5.0 5 Vulnerabilities Improper Link Resolution Before File Access ('Link Following'), Improper Access Control, Use of Externally-Controlled Format String, Improper Handling of Length Parameter Inconsistency, Authorization Bypass Through User-Controlled Key Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-81572 In CodeMeter Runtime from version 8.40 to (excluding) 8.41a and 9.00 to (excluding) 9.10, cmu.exe --create-io --file C: creates a predictable temporary file under C:\\CM-Stick. The directory and file paths are not properly checked for NTFS reparse points, such as junctions or symbolic links, before file operations are performed. A local attacker can create a junction at the temporary file that points to an arbitrary system path. Because CodeMeter Runtime runs with System privileges, this could allow arbitrary files to be deleted with System privileges and potentially enable local privilege escalation. Read More 8 Affected Products SIMATIC PCS neo V5.0...",
-      "links": [
-        {
-          "label": "View CSAF",
-          "url": "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-17.json"
-        },
-        {
-          "label": "Expand All +",
-          "url": "https://www.cisa.gov/#"
-        },
-        {
-          "label": "CWE-59 Improper Link Resolution Before File Access ('Link Following')",
-          "url": "https://cwe.mitre.org/data/definitions/59.html"
-        },
-        {
-          "label": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
-        },
-        {
-          "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-81572"
-        },
-        {
-          "label": "CWE-284 Improper Access Control",
-          "url": "https://cwe.mitre.org/data/definitions/284.html"
-        },
-        {
-          "label": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:L",
-          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:L"
-        },
-        {
-          "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-81573"
-        },
-        {
-          "label": "CWE-134 Use of Externally-Controlled Format String",
-          "url": "https://cwe.mitre.org/data/definitions/134.html"
-        },
-        {
-          "label": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H",
-          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H"
-        },
-        {
-          "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-81574"
-        },
-        {
-          "label": "CWE-130 Improper Handling of Length Parameter Inconsistency",
-          "url": "https://cwe.mitre.org/data/definitions/130.html"
-        }
-      ]
-    },
-    {
-      "title": "Mitsubishi Electric GX Works3",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
-      "published": "2026-12-15T12:00:00+00:00",
-      "summary": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project...",
-      "author": "CISA",
-      "source": "CISA Cybersecurity Advisories",
-      "source_id": "cisa_security",
-      "source_group": "Official CISA",
-      "source_kind": "rss",
-      "vendor": "CISA",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "cisa-advisories",
-          "name": "CISA Advisories",
-          "score": 6
-        }
-      ],
-      "tags": [
-        "CISA Advisories"
-      ],
-      "body": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view, tamper with, destroy, or delete protected the protected control programs information. The following versions of Mitsubishi Electric GX Works3 are affected: Mitsubishi Electric GX Works3 vers:all/* (CVE-2026-128787) CVSS Vendor Equipment v3 8.8 Mitsubishi Electric Mitsubishi Electric GX Works3 1 Vulnerability Authentication Bypass Using an Alternate Path or Channel Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Japan Vulnerabilities CVE-2026-128787 Authentication Bypass Using an Alternate Path or Channel (CWE-288) vulnerability in GX Works3 allows a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view, tamper with, destroy, or delete protected the protected control programs information. Read More 1 Affected Product Mitsubishi Electric GX Works3: vers:all/* Product Status: known_affected Remediations No fix plannedThere are no plans to release fixed version for GX Works3. For users of this product, refer to the Mitsubishi Electric security advisory \"https://www.mitsubishielectric.com/psirt/vulnerability/pdf/2026-008_en.pdf\" and take the actions described there. WorkaroundFor customers of the affected product, Mitsubishi Electric recommends downloading version 1.096A or later from the link \"https://www.mitsubishielectric.com/fa/download/software/detailsearch.page?mode=software&kisyu=/plceng&shiryoid=1000001411&lang=2&select=0&softid=1&infostatus=1_2_1&viewradio=0&viewstatus=&viewpos=\", installing it, and setting the security version for projects to \"2\", to avoid the risk of exploitation of this vulnerability. Please refer to \"15.9 Preventing Illegal Access to/Falsification of Data (Security Version)\" in \"GX Works3 Operating Manual\" for details. The manual can be viewed with the \"e-Manual Viewer\" included with GX Works3. For more information about the workaround, refer to the Mitsubishi Electric security advisory available at \"https://www.mitsubishielectric.com/psirt/vulnerability/pdf/2026-008_en.pdf\". MitigationFor customers of the affected product,...",
-      "links": [
-        {
-          "label": "View CSAF",
-          "url": "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-02.json"
-        },
-        {
-          "label": "Read More",
-          "url": "https://www.cisa.gov/#"
-        },
-        {
-          "label": "CWE-288 Authentication Bypass Using an Alternate Path or Channel",
-          "url": "https://cwe.mitre.org/data/definitions/288.html"
-        },
-        {
-          "label": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
-        },
-        {
-          "label": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:H",
-          "url": "https://www.first.org/cvss/calculator/4.0#CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:H"
-        },
-        {
-          "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-128787"
-        },
-        {
-          "label": "not accessible from the internet",
-          "url": "https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01"
-        },
-        {
-          "label": "control systems security recommended practices",
-          "url": "https://www.cisa.gov/resources-tools/resources/ics-recommended-practices"
-        },
-        {
-          "label": "cisa.gov/ics",
-          "url": "https://www.cisa.gov/topics/industrial-control-systems"
-        },
-        {
-          "label": "Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies",
-          "url": "https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf"
-        },
-        {
-          "label": "proactive defense of ICS assets",
-          "url": "https://www.cisa.gov/sites/default/files/publications/Cybersecurity_Best_Practices_for_Industrial_Control_Systems.pdf"
-        },
-        {
-          "label": "ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies",
-          "url": "https://www.cisa.gov/news-events/news/targeted-cyber-intrusion-detection-and-mitigation-strategies-update-b"
-        }
-      ]
-    },
-    {
       "title": "Siemens Polarion",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
       "published": "2026-12-15T12:00:00+00:00",
@@ -3476,57 +3531,6 @@
       ]
     },
     {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "published": "2026-12-15T12:00:00+00:00",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data...",
-      "author": "CISA",
-      "source": "CISA Cybersecurity Advisories",
-      "source_id": "cisa_security",
-      "source_group": "Official CISA",
-      "source_kind": "rss",
-      "vendor": "CISA",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "cisa-advisories",
-          "name": "CISA Advisories",
-          "score": 15
-        }
-      ],
-      "tags": [
-        "CISA Advisories"
-      ],
-      "body": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria. Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
-      "links": [
-        {
-          "label": "Known Exploited Vulnerabilities (KEV) Catalog",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "CVE-2026-123903",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-123903"
-        },
-        {
-          "label": "CVE-2026-142119",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-142119"
-        },
-        {
-          "label": "Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk",
-          "url": "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
-        },
-        {
-          "label": "specified criteria",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities"
-        },
-        {
-          "label": "KEV Nomination Form",
-          "url": "https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w"
-        }
-      ]
-    },
-    {
       "title": "Siemens SIMATIC S7-1500",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
       "published": "2026-12-15T12:00:00+00:00",
@@ -3602,6 +3606,57 @@
       ]
     },
     {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "published": "2026-12-15T12:00:00+00:00",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data...",
+      "author": "CISA",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "cisa_security",
+      "source_group": "Official CISA",
+      "source_kind": "rss",
+      "vendor": "CISA",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "cisa-advisories",
+          "name": "CISA Advisories",
+          "score": 15
+        }
+      ],
+      "tags": [
+        "CISA Advisories"
+      ],
+      "body": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria. Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+      "links": [
+        {
+          "label": "Known Exploited Vulnerabilities (KEV) Catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "CVE-2026-123903",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-123903"
+        },
+        {
+          "label": "CVE-2026-142119",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-142119"
+        },
+        {
+          "label": "Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk",
+          "url": "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
+        },
+        {
+          "label": "specified criteria",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities"
+        },
+        {
+          "label": "KEV Nomination Form",
+          "url": "https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w"
+        }
+      ]
+    },
+    {
       "title": "Siemens Private Mendix Platform",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
       "published": "2026-12-15T12:00:00+00:00",
@@ -3673,6 +3728,81 @@
         {
           "label": "Recognizing and Avoiding Email Scams",
           "url": "https://www.cisa.gov/secure-our-world/teach-employees-avoid-phishing"
+        }
+      ]
+    },
+    {
+      "title": "Siemens SIMATIC S7 PLCs Web Server",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+      "published": "2026-12-15T12:00:00+00:00",
+      "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could...",
+      "author": "CISA",
+      "source": "CISA Cybersecurity Advisories",
+      "source_id": "cisa_security",
+      "source_group": "Official CISA",
+      "source_kind": "rss",
+      "vendor": "CISA",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "cisa-advisories",
+          "name": "CISA Advisories",
+          "score": 6
+        }
+      ],
+      "tags": [
+        "CISA Advisories"
+      ],
+      "body": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where the web server is accessed directly without an intermediate HTTP proxy are not affected. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7 PLCs Web Server are affected: SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC Drive Controller CPU 1507D TF (6ES7615-7DF10-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ00-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ01-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SK03-0AB0) vers:intdot/<4.2.0 (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DJ00-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DJ01-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DK03-0AB0) vers:intdot/<4.2.0 (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1512SP F-1 PN (6ES7512-1SK00-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1512SP F-1 PN (6ES7512-1SK01-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1512SP F-1 PN (6ES7512-1SM03-0AB0) vers:intdot/<4.2.0 (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1512SP-1 PN (6ES7512-1DK00-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1512SP-1 PN (6ES7512-1DK01-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1512SP-1 PN (6ES7512-1DM03-0AB0) vers:intdot/<4.2.0 (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1514SP F-2 PN (6ES7514-2SN03-0AB0) vers:intdot/<4.2.0 (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1514SP-2 PN (6ES7514-2DN03-0AB0) vers:intdot/<4.2.0 (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1514SPT F-2 PN (6ES7514-2WN03-0AB0)...",
+      "links": [
+        {
+          "label": "View CSAF",
+          "url": "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-14.json"
+        },
+        {
+          "label": "Expand All +",
+          "url": "https://www.cisa.gov/#"
+        },
+        {
+          "label": "CWE-444 Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Smuggling')",
+          "url": "https://cwe.mitre.org/data/definitions/444.html"
+        },
+        {
+          "label": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+          "url": "https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+        },
+        {
+          "label": "View CVE Details",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-64978"
+        },
+        {
+          "label": "View CVE Details",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-64979"
+        },
+        {
+          "label": "not accessible from the internet",
+          "url": "https://www.cisa.gov/uscert/ics/alerts/ICS-ALERT-10-301-01"
+        },
+        {
+          "label": "control systems security recommended practices",
+          "url": "https://www.cisa.gov/resources-tools/resources/ics-recommended-practices"
+        },
+        {
+          "label": "cisa.gov/ics",
+          "url": "https://www.cisa.gov/topics/industrial-control-systems"
+        },
+        {
+          "label": "Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies",
+          "url": "https://www.cisa.gov/sites/default/files/recommended_practices/NCCIC_ICS-CERT_Defense_in_Depth_2016_S508C.pdf"
+        },
+        {
+          "label": "proactive defense of ICS assets",
+          "url": "https://www.cisa.gov/sites/default/files/publications/Cybersecurity_Best_Practices_for_Industrial_Control_Systems.pdf"
+        },
+        {
+          "label": "ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies",
+          "url": "https://www.cisa.gov/news-events/news/targeted-cyber-intrusion-detection-and-mitigation-strategies-update-b"
         }
       ]
     },
@@ -5178,81 +5308,6 @@
       ]
     },
     {
-      "title": "What’s new in Microsoft Security: December 2026",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-      "published": "2026-12-03T17:00:00+00:00",
-      "summary": "This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams. The post What’s new in Microsoft Security: December 2026 appeared first on Microsoft Security Blog.",
-      "author": "Lindsay Myers",
-      "source": "Microsoft Security Blog",
-      "source_id": "mssecurity",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Security Blog",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ],
-      "body": "In this article Investigate and act on security signals with Microsoft PerceptionProtect vulnerable systems and local agents with Microsoft DefenderTurn device findings into policy with Microsoft IntuneGovern agent access and tenant configuration with Microsoft EntraStay in the Loop Security teams need to turn findings into decisions they can defend: establish what happened across an attack, determine which vulnerabilities require immediate protection, and apply appropriate controls as AI agents interact with devices, data, and tools. Doing that work requires more than visibility. It requires enough context to choose a response and clear authority over what happens next. Many of the capabilities covered in this edition were introduced at Microsoft Ignite, November 17–20, 2026. This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams—from investigating an incident to managing device compliance and maintaining consistent controls across tenants. Here’s what’s new: Investigate and act on security signals with Microsoft Perception Turn more of your alerts into in-depth investigations For supported alert types, the Triage Agent in Microsoft Perception analyzes available signals, proposes a verdict, and provides supporting reasoning for analyst review. Teams can configure it to run automatically for selected alerts or start it manually. Supported examples include user-reported phishing, password spray, suspicious PowerShell commands, and suspicious OAuth applications. Based on Microsoft’s analysis of approximately 8 million alerts across specified Microsoft Defender workloads, approximately 80% of the analyzed alert volume was within Triage Agent coverage.1 Coverage varies by alert type and customer environment. Teams can configure automatic runs or start one from Defender, then review the reasoning and ask follow-up questions. The supported alert list is being updated in Microsoft Learn. Figure 1: Triage Agent workflow analyzing a successful MFA login alert in Microsoft Defender. But knowing which alerts matter is only the beginning. Analysts can launch the Attack Investigation Agent themselves or configure it to start automatically. Its investigation can span multiple alerts and incidents—not only those handled by triage. The agent analyzes available evidence to help reconstruct potential entry points, attack progression, and affected entities. Its report can bring together a timeline, observed scope and...",
-      "links": [
-        {
-          "label": "Investigate and act on security signals with Microsoft Perception",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#investigate-and-act-on-security-signals-with-microsoft-perception"
-        },
-        {
-          "label": "Protect vulnerable systems and local agents with Microsoft Defender",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#protect-vulnerable-systems-and-local-agents-with-microsoft-defender"
-        },
-        {
-          "label": "Turn device findings into policy with Microsoft Intune",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#turn-device-findings-into-policy-with-microsoft-intune"
-        },
-        {
-          "label": "Govern agent access and tenant configuration with Microsoft Entra",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#govern-agent-access-and-tenant-configuration-with-microsoft-entra"
-        },
-        {
-          "label": "Stay in the Loop",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#stay-in-the-loop"
-        },
-        {
-          "label": "Microsoft Ignite",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/"
-        },
-        {
-          "label": "In the Loop",
-          "url": "https://www.microsoft.com/en-us/security/blog/tag/in-the-loop/"
-        },
-        {
-          "label": "Triage Agent",
-          "url": "https://learn.microsoft.com/en-us/security/agentic-security/triage-agent?tabs=email-alerts#supported-alerts"
-        },
-        {
-          "label": "Microsoft Perception",
-          "url": "https://www.microsoft.com/en-us/security/business/microsoft-perception-agentic-system"
-        },
-        {
-          "label": "Attack Investigation Agent",
-          "url": "https://learn.microsoft.com/en-us/security/agentic-security/attack-investigation-agent"
-        },
-        {
-          "label": "Threat Intelligence Agent",
-          "url": "https://learn.microsoft.com/en-us/security/agentic-security/threat-intelligence-agent"
-        },
-        {
-          "label": "Detection Authoring Agent",
-          "url": "https://learn.microsoft.com/en-us/security/agentic-security/detection-authoring-agent"
-        }
-      ]
-    },
-    {
       "title": "Cryptographic agility: part of your PQC migration",
       "link": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
       "published": "2026-12-03T12:00:00+00:00",
@@ -5282,44 +5337,44 @@
       "published": "2026-12-03T02:34:26+00:00",
       "summary": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor appeared first on Microsoft Security Blog.",
       "author": "Microsoft Security Research",
-      "source": "Microsoft Security Blog",
-      "source_id": "mssecurity",
+      "source": "Microsoft Threat Intelligence",
+      "source_id": "threat_intel",
       "source_group": "Official Microsoft",
       "source_kind": "rss",
       "vendor": "Microsoft",
-      "source_category": "Security Blog",
+      "source_category": "Threat Intelligence",
       "board_id": null,
       "products": [
         {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
+          "id": "threat-intelligence",
+          "name": "Threat Intelligence",
+          "score": 5
         }
       ],
       "tags": [
-        "General Security"
+        "Threat Intelligence"
       ],
       "body": "In this article Activity OverviewAttack chain overviewTechnical analysisMitigation and protection guidanceLearn more As of November 9, 2026, Microsoft Threat Intelligence investigated a software supply chain compromise affecting Q-Dir and DesktopOK, applications developed by SoftwareOK. Microsoft identified that threat actors tampered with installers and updaters for these two third-party utilities on the vendor’s official SoftwareOK download and update channel, so users who followed normal, trusted update practices were exposed. The altered files launch the legitimate application as cover while silently installing DeviceSync, a Python-based remote access trojan (RAT). Microsoft Defender investigations identified persistence and recurring command-and-control (C2) communication, with attackers using the Python RAT for system discovery and searches for AI and machine-learning software. On some devices, attackers also deployed a separate native backdoor that maintained its own C2 connections and supported plugin execution, extending the intrusion beyond the Python agent. Organizations should remove affected packages from deployment paths, isolate devices on which the backdoor ran, remove the persistence mechanisms, and investigate the later native payload separately. Closing or replacing the utility does not remove the threat, due to persistence techniques allowing the backdoor to relaunch during Windows sign-in. Effective recovery requires removing the RAT and its startup entry, checking for the second backdoor, and replacing tampered packages in any software distribution system that could reinstall them. Activity Overview How the utilities reach Windows devices SoftwareOK distributes Windows utilities, including Q-Dir, a file manager, and DesktopOK, which saves and restores desktop icon layouts. Users can run the utilities from downloaded installers or portable packages. Organizations also distribute them through package managers and software-deployment systems; existing Q-Dir installations have their own update path. The attack added another execution path to the utility package. The outer installer launched a separate runtime and backdoor while the expected application remained available to the user. The application and installer are distinct files: a publisher signature on an embedded utility does not authenticate the surrounding installer or the components it downloads. Initial access through tampered software packages Microsoft observed execution...",
       "links": [
         {
           "label": "Activity Overview",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#activity-overview"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#activity-overview"
         },
         {
           "label": "Attack chain overview",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#attack-chain-overview"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#attack-chain-overview"
         },
         {
           "label": "Technical analysis",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#technical-analysis"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#technical-analysis"
         },
         {
           "label": "Mitigation and protection guidance",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#mitigation-and-protection-guidance"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#mitigation-and-protection-guidance"
         },
         {
           "label": "Learn more",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#learn-more"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#learn-more"
         },
         {
           "label": "App Control for Business",
@@ -5605,10 +5660,10 @@
       ]
     },
     {
-      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
-      "link": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "link": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
       "published": "2026-12-02T12:00:00+00:00",
-      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
       "author": "",
       "source": "NCSC Security Feed",
       "source_id": "ncsc_security",
@@ -5629,10 +5684,10 @@
       ]
     },
     {
-      "title": "Outsourced IT? Make Cyber Essentials easier",
-      "link": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+      "link": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
       "published": "2026-12-02T12:00:00+00:00",
-      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
+      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
       "author": "",
       "source": "NCSC Security Feed",
       "source_id": "ncsc_security",
@@ -6355,123 +6410,6 @@
       ],
       "tags": [
         "Splunk Security"
-      ]
-    },
-    {
-      "title": "[In preview] Public Preview: AI bot ruleset for Azure Front Door Premium WAF",
-      "link": "https://azure.microsoft.com/updates?id=581604",
-      "published": "2026-11-18T18:27:29+00:00",
-      "summary": "Announcing the public preview of the AI bot ruleset for Azure Web Application Firewall (WAF) on Azure Front Door Premium. AI crawlers and agents visit your site for different reasons, and you may want to allow some but not others. Robots.txt only works wh",
-      "author": "Microsoft",
-      "source": "Azure Service Updates",
-      "source_id": "azure_updates",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Service Updates",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "Ignite 2026: What's new in Microsoft Defender & Sentinel",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/ignite-2026-what-s-new-in-microsoft-defender-sentinel/ba-p/4569975",
-      "published": "2026-11-18T15:04:28+00:00",
-      "summary": "At Microsoft Ignite 2026, we’re announcing new innovations across Microsoft Defender and Microsoft Sentinel that bring security operations and threat protection closer together, help organizations get ahead of attacks, secure AI agents and strengthen protection across critical workloads. The...",
-      "author": "Caroline_Lee",
-      "source": "Microsoft Defender XDR",
-      "source_id": "defender_xdr",
-      "source_group": "TechCommunity",
-      "source_kind": "techcommunity",
-      "vendor": "Microsoft",
-      "source_category": "XDR",
-      "board_id": "microsoftthreatprotectionblog",
-      "products": [
-        {
-          "id": "defender-xdr",
-          "name": "Microsoft Defender XDR",
-          "score": 11
-        },
-        {
-          "id": "sentinel",
-          "name": "Microsoft Sentinel",
-          "score": 10
-        },
-        {
-          "id": "ai-security",
-          "name": "AI Security",
-          "score": 6
-        },
-        {
-          "id": "threat-intelligence",
-          "name": "Threat Intelligence",
-          "score": 5
-        }
-      ],
-      "tags": [
-        "Microsoft Defender XDR",
-        "Microsoft Sentinel",
-        "AI Security",
-        "Threat Intelligence"
-      ],
-      "body": "At Microsoft Ignite 2026, we’re announcing new innovations across Microsoft Defender and Microsoft Sentinel that bring security operations and threat protection closer together, help organizations get ahead of attacks, secure AI agents and strengthen protection across critical workloads. The foundation for agentic security: Integrated Security Operations Center (ISOC) in Microsoft Defender now includes the full breadth of SIEM capabilities and 90-days of built-in Defender data. Protection before the patch: Vulnerability shielding in Defender autonomously protects exposed systems before and during active attacks, giving security teams more time to deploy permanent patches to vulnerabilities. Protect AI agents wherever they run: Manage security posture for third-party agent platforms, prevent device code phishing and extend runtime protection for local AI agents on Windows. Protect people where they work: Extend defenses against browser-based attacks, malicious QR codes in Teams, and synthetic media threats. Together, these innovations build on a shared foundation of signals, actuators, and coordinated response to help security teams move faster and stop attacks before they spread. The foundation for agentic security ISOC now includes the full breadth of SIEM capabilities and 90 days of built-in retention The integrated SOC brings SIEM and threat protection together to provide the foundation for the agentic SOC. It gives people and agents shared context and the ability to see, understand, and act across the environment, so the security stack works as one system. Building on the September 23 announcement, core ISOC capabilities in Microsoft Defender are now generally available, including case management, playbooks, workbooks and UEBA. Workspace creation and third-party ingestion are also generally available. In addition, we are expanding the preview to include the full breadth of SIEM capabilities for eligible Defender customers, while enabling existing Sentinel customers to opt into ISOC. “What excites us most about ISOC is having a single pane of glass for security operations. Bringing SIEM and XDR together simplifies the analyst experience, while giving us an opportunity to optimize ingestion and automation costs.” - Farhan Nadeem, Senior Security Officer, Government of Nunavut New capabilities available in preview include 90 days of built-in Defender data retention, SOC optimization recommendations, Content Hub, detections as code, and automation audit...",
-      "links": [
-        {
-          "label": "September 23 announcement",
-          "url": "https://aka.ms/ISOC-launch-event"
-        },
-        {
-          "label": "existing Sentinel customers to opt",
-          "url": "https://aka.ms/Sentinel-Blog-Ignite26"
-        },
-        {
-          "label": "Learn more.",
-          "url": "https://aka.ms/vulnerabilityshielding"
-        },
-        {
-          "label": "Agent 365 through connected platforms",
-          "url": "https://learn.microsoft.com/microsoft-agent-365/admin/connected-platforms"
-        },
-        {
-          "label": "local AI agent discovery",
-          "url": "https://techcommunity.microsoft.com/blog/MicrosoftThreatProtectionBlog/now-generally-available-discover-local-ai-agents-with-microsoft-defender/4568216"
-        },
-        {
-          "label": "here",
-          "url": "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix"
-        },
-        {
-          "label": "blog",
-          "url": "https://aka.ms/id-sec-ignite26-githubcli"
-        },
-        {
-          "label": "accounted for 12.8% of all intrusions observed by Microsoft Defender this year",
-          "url": "https://www.microsoft.com/en-us/corporate-responsibility/topics/cybersecurity/reports/microsoft-digital-defense-report/"
-        },
-        {
-          "label": "Learn more about Ignite 2026 Defender endpoint security announcements.",
-          "url": "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-2026-what%E2%80%99s-new-in-endpoint-security/4573835"
-        },
-        {
-          "label": "Microsoft Ignite opening keynote",
-          "url": "https://ignite.microsoft.com/en-US/sessions/1787856726055001EpP1-1789751960282001d6eI?source=/sessions/1787854985119001tn8f-1791588326483001Cne4"
-        },
-        {
-          "label": "The Alert Is Dead. The Blueprint for the Agentic SOC",
-          "url": "https://ignite.microsoft.com/en-US/sessions/1787856622349001EKGC-1791588130792001CK8Y?source=sessions"
-        },
-        {
-          "label": "How Threat Research Powers Attack Disruption in the AI Era",
-          "url": "https://ignite.microsoft.com/en-US/sessions/1787856623724001E2uS-1791814919196001Cabn?source=sessions"
-        }
       ]
     }
   ]
