@@ -1,8 +1,207 @@
 {
   "site": "Security News",
-  "lastUpdated": "2026-12-17T21:53:51.815842+00:00",
-  "totalArticles": 160,
+  "lastUpdated": "2026-12-18T04:38:39.721006+00:00",
+  "totalArticles": 151,
   "articles": [
+    {
+      "title": "Issue with Strands Shell - URL path scope enforcement issues (CVE-2026-150292, CVE-2026-150370)",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/",
+      "published": "2026-12-17T22:42:23+00:00",
+      "summary": "Bulletin ID: 2026-229-AWS Publication Date: 12/17/2026 12:00 PM PST Description: We are aware of CVE-2026-150292, an issue in the credential scope check in Strands Shell before 0.7.2. When an application configures a credential for a URL path prefix, an actor who can influence the URLs an agent...",
+      "author": "aws@amazon.com",
+      "source": "AWS Security Bulletins",
+      "source_id": "aws_security",
+      "source_group": "Official AWS",
+      "source_kind": "rss",
+      "vendor": "AWS",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "aws-security",
+          "name": "AWS Security",
+          "score": 9
+        }
+      ],
+      "tags": [
+        "AWS Security"
+      ],
+      "body": "Bulletin ID: 2026-229-AWS Publication Date: 12/17/2026 12:00 PM PST Description: We are aware of CVE-2026-150292, an issue in the credential scope check in Strands Shell before 0.7.2. When an application configures a credential for a URL path prefix, an actor who can influence the URLs an agent requests could cause that credential to be attached to requests for other paths on the same origin. We are aware of CVE-2026-150370, an issue in the URL allowlist check in Strands Shell before 0.7.2. When an application allows a private destination with a path-scoped allowlist entry, an actor who can influence the URLs an agent requests could reach other paths on that destination. Refer to the article for the most up-to-date and complete information.",
+      "links": [
+        {
+          "label": "Refer to the article",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-229-aws/"
+        }
+      ]
+    },
+    {
+      "title": "CVE-2026-152764 - Allocation of resources without limits in aws-smithy-http-server request handling",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-227-aws/",
+      "published": "2026-12-17T22:42:06+00:00",
+      "summary": "Bulletin ID: 2026-227-AWS Publication Date: 12/17/2026 09:00 AM PST Description: We are aware of CVE-2026-152764, an issue in the request handling of aws-smithy-http-server before 0.69.0 and aws-smithy-legacy-http-server before 0.68.0. Under specific conditions, a remote unauthenticated actor might...",
+      "author": "aws@amazon.com",
+      "source": "AWS Security Bulletins",
+      "source_id": "aws_security",
+      "source_group": "Official AWS",
+      "source_kind": "rss",
+      "vendor": "AWS",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "aws-security",
+          "name": "AWS Security",
+          "score": 9
+        }
+      ],
+      "tags": [
+        "AWS Security"
+      ],
+      "body": "Bulletin ID: 2026-227-AWS Publication Date: 12/17/2026 09:00 AM PST Description: We are aware of CVE-2026-152764, an issue in the request handling of aws-smithy-http-server before 0.69.0 and aws-smithy-legacy-http-server before 0.68.0. Under specific conditions, a remote unauthenticated actor might exhaust server connections and tasks, so the server stops accepting new connections. The issue affects availability only and does not disclose or modify data. Refer to the article for the most up-to-date and complete information.",
+      "links": [
+        {
+          "label": "Refer to the article",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-227-aws/"
+        }
+      ]
+    },
+    {
+      "title": "Issue with AWS CDK - OS command injection issues in Go and Python Lambda function bundling (CVE-2026-151627, CVE-2026-151628)",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/",
+      "published": "2026-12-17T22:41:55+00:00",
+      "summary": "Bulletin ID: 2026-226-AWS Publication Date: 12/17/2026 08:30 AM PST Description: We are aware of CVE-2026-151627 an issue in the GoFunction construct of the AWS CDK @aws-cdk/aws-lambda-go-alpha module. Before version 2.269.0-alpha.0, an actor who can influence construct property values might be...",
+      "author": "aws@amazon.com",
+      "source": "AWS Security Bulletins",
+      "source_id": "aws_security",
+      "source_group": "Official AWS",
+      "source_kind": "rss",
+      "vendor": "AWS",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "aws-security",
+          "name": "AWS Security",
+          "score": 9
+        }
+      ],
+      "tags": [
+        "AWS Security"
+      ],
+      "body": "Bulletin ID: 2026-226-AWS Publication Date: 12/17/2026 08:30 AM PST Description: We are aware of CVE-2026-151627 an issue in the GoFunction construct of the AWS CDK @aws-cdk/aws-lambda-go-alpha module. Before version 2.269.0-alpha.0, an actor who can influence construct property values might be able to run arbitrary commands on the host running the CDK toolchain. We are aware of CVE-2026-151628, an issue in the PythonFunction construct of the AWS CDK @aws-cdk/aws-lambda-python-alpha module. Before version 2.267.0-alpha.0, an actor who can influence construct property values might be able to run arbitrary commands in the bundling container and tamper with the Lambda deployment package. Refer to the article for the most up-to-date and complete information.",
+      "links": [
+        {
+          "label": "Refer to the article",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-226-aws/"
+        }
+      ]
+    },
+    {
+      "title": "Issue with Amazon RDS for Oracle - Oracle Database December 2026 Critical Security Patch Update (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508)",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/",
+      "published": "2026-12-17T22:41:44+00:00",
+      "summary": "Bulletin ID: 2026-225-AWS Publication Date: 12/17/2026 08:20 AM PST Description: Oracle's December 2026 Critical Security Patch Update addresses three issues that apply to Amazon RDS for Oracle. Some fixed engine versions are already available, and the rest will be released soon. We recommend...",
+      "author": "aws@amazon.com",
+      "source": "AWS Security Bulletins",
+      "source_id": "aws_security",
+      "source_group": "Official AWS",
+      "source_kind": "rss",
+      "vendor": "AWS",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "aws-security",
+          "name": "AWS Security",
+          "score": 9
+        }
+      ],
+      "tags": [
+        "AWS Security"
+      ],
+      "body": "Bulletin ID: 2026-225-AWS Publication Date: 12/17/2026 08:20 AM PST Description: Oracle's December 2026 Critical Security Patch Update addresses three issues that apply to Amazon RDS for Oracle. Some fixed engine versions are already available, and the rest will be released soon. We recommend upgrading to the latest available engine version. Refer to the article for the most up-to-date and complete information.",
+      "links": [
+        {
+          "label": "Refer to the article",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-225-aws/"
+        }
+      ]
+    },
+    {
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+      "published": "2026-12-17T21:07:16+00:00",
+      "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog.",
+      "author": "FORGE Lab",
+      "source": "Microsoft Security Blog",
+      "source_id": "mssecurity",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Security Blog",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ],
+      "body": "In this article A tree becomes visible before it is readyProject Hyenas follows the pointer across the returnLogoff waits on one channelKASAN records a four-byte readThe patch gives the creator a reference A lock can protect a table without protecting a pointer obtained from it. In the vulnerable code in ksmbd, the Linux kernel’s SMB server, a request to connect to a file share inserted a new entry into the session table under a write lock, then released the lock and started building the reply. Meanwhile, a concurrent logoff could remove and free the entry before the request finished accessing it. Insertion and removal used the same lock, but the request lacked its own reference to the entry after unlocking, leading to a use-after-free. The public record for CVE-2026-89788 describes this lifetime issue. The race sounds simple in hindsight. During the audit, two questions were still open. Did the caller hold a reference through another path? Would logoff wait for the caller to finish? We investigated both with Project Hyenas, our code scanner and a research prototype of MDASH. This case study focuses on the research workflow. For deeper analysis, see the Project Hyenas paper. At the table insertion, Project Hyenas’s annotations marked the table-lock requirement as enforced while leaving the entry’s lifetime unresolved. Following that open question took the audit from share creation into session teardown. A tree becomes visible before it is ready SMB calls the connection between a session and a file share a tree connection. ksmbd gives each tree an ID and stores it in the session’s XArray, a kernel table indexed by that ID. A tree enters the table as TREE_NEW. Ordinary lookup accepts it only after the creator finishes setting its permissions and marks it TREE_CONNECTED. A successful lookup takes a reference before releasing the table lock. Tree management source Logoff has to clean up every attached tree, including one still being initialized. A new tree is therefore visible to teardown before it is available to ordinary requests. That matters because SMB3 lets multiple transport connections, or channels, share one session. One channel can log off and free the tree while another is still initializing it, because the creator holds no reference of its own. The lower panel shows the same removal after the fix. One reference remains until the creator finishes. Project Hyenas follows the pointer across the return Project Hyenas’s Code Enricher analyzing...",
+      "links": [
+        {
+          "label": "A tree becomes visible before it is ready",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#a-tree-becomes-visible-before-it-is-ready"
+        },
+        {
+          "label": "Project Hyenas follows the pointer across the return",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#project-hyenas-follows-the-pointer-across-the-return"
+        },
+        {
+          "label": "Logoff waits on one channel",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#logoff-waits-on-one-channel"
+        },
+        {
+          "label": "KASAN records a four-byte read",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#kasan-records-a-four-byte-read"
+        },
+        {
+          "label": "The patch gives the creator a reference",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#the-patch-gives-the-creator-a-reference"
+        },
+        {
+          "label": "CVE-2026-89788",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-89788"
+        },
+        {
+          "label": "MDASH",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/05/12/defense-at-ai-speed-microsofts-new-multi-model-agentic-security-system-tops-leading-industry-benchmark/"
+        },
+        {
+          "label": "Project Hyenas paper",
+          "url": "https://arxiv.org/abs/2612.04546"
+        },
+        {
+          "label": "Tree management source",
+          "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/fs/smb/server/mgmt/tree_connect.c?id=6916d5703ddf9a38f1f6c2cc793381a24ee914c6#n77"
+        },
+        {
+          "label": "C excerpt",
+          "url": "https://aka.ms/forge-cexcerpt"
+        },
+        {
+          "label": "Annotation JSON",
+          "url": "https://aka.ms/forge-annotation"
+        },
+        {
+          "label": "C excerpt",
+          "url": "https://aka.ms/forge-cexcerpt2"
+        }
+      ]
+    },
     {
       "title": "CVE-2026-149929 - Unverified ownership of the default S3 bucket in the SageMaker Python SDK",
       "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/",
@@ -623,7 +822,7 @@
       "tags": [
         "CISA Advisories"
       ],
-      "body": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 () CVSS Vendor Equipment v3 10 Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) 5 Vulnerabilities Missing Authentication for Critical Function, Improper Verification of Cryptographic Signature, Use of Hard-coded Credentials, Cross-Site Request Forgery (CSRF), Use of Hard-coded Cryptographic Key Background Critical Infrastructure Sectors: Communications, Energy, Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-149932 TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authentication on administrative functions, which could allow an unauthenticated network attacker to control physical relays, restart or reset the device, read stored configuration data including credentials, and perform other administrative actions without restriction, presenting a physical safety risk. Read More 0 Affected Product Additional Metrics Relevant CWE: CWE-306 Missing Authentication for Critical Function CVSS Version Base Score Base Severity Vector String 3.1 10 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H 4.0 9.9 CRITICAL CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:H/SA:H View CVE Details CVE-2026-149933 TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to improper verification of firmware update authenticity, relying only on checksum and hash values rather than a cryptographic signature, which could allow an attacker able to reach the update function to install a modified firmware image that executes with every boot of the device. Read More 0 Affected Product Additional Metrics Relevant CWE: CWE-347 Improper Verification of Cryptographic Signature CVSS Version Base Score Base Severity Vector String 3.1 10 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H 4.0 9.9 CRITICAL CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:H/SA:H View CVE Details CVE-2026-149934 TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 use hard-coded credentials for Telnet and SNMP access. Telnet is enabled by default, SNMP...",
+      "body": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 (CVE-2026-149932, CVE-2026-149933, CVE-2026-149934, CVE-2026-149935, CVE-2026-149936, CVE-2026-149937) CVSS Vendor Equipment v3 10 Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) 5 Vulnerabilities Missing Authentication for Critical Function, Improper Verification of Cryptographic Signature, Use of Hard-coded Credentials, Cross-Site Request Forgery (CSRF), Use of Hard-coded Cryptographic Key Background Critical Infrastructure Sectors: Communications, Energy, Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-149932 TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authentication on administrative functions, which could allow an unauthenticated network attacker to control physical relays, restart or reset the device, read stored configuration data including credentials, and perform other administrative actions without restriction, presenting a physical safety risk. Read More 1 Affected Product Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 Product Status: known_affected Remediations Vendor fixTycon Systems recommends updating the TPDIN-SC48-20 V3 switch board firmware to 3.2.0 or a later published release, following the firmware download page https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware and the release notes https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt. Units on 3.1.x first install TPDIN-SC48-20-V3_OTA_v3.2.0T.hex (SHA-256 890f7997455cb03c442df6b34b37a587bd6ee800ce2a8584f0e478b16864dca8). After updating, the web interface prompts for an administrator account to be created if none is configured. The update preserves existing Telnet and SNMP settings: disable either service if it is not used; otherwise replace the factory Telnet password and SNMP community strings with new, unique values. Do the same before enabling either service after a factory reset. Additional Metrics Relevant CWE: CWE-306 Missing Authentication for Critical Function CVSS Version Base Score Base Severity...",
       "links": [
         {
           "label": "View CSAF",
@@ -829,7 +1028,7 @@
       "title": "Oxford Instruments Imaris Viewer",
       "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
       "published": "2026-12-17T12:00:00+00:00",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Vendor Equipment v3...",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3...",
       "author": "CISA",
       "source": "CISA Cybersecurity Advisories",
       "source_id": "cisa_security",
@@ -848,7 +1047,7 @@
       "tags": [
         "CISA Advisories"
       ],
-      "body": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United Kingdom Vulnerabilities Expand All + CVE-2026-1234 A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file. Read More 1 Affected Product Oxford Instruments Imaris Viewer <=11.01 Product Status: known_affected Remediations MitigationOxford Instruments are aware of the vulnerabilities and are currently working on a fix. Users are encouraged to reach out directly to Oxford Instruments for support. Additional Metrics Relevant CWE: CWE-824 Access of Uninitialized Pointer CVSS Version Base Score Base Severity Vector String 3.1 7.8 HIGH CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H 4.0 8.4 HIGH CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-12345 A security issue exists within Oxford Instruments Imaris Viewer due to a memory corruption vulnerability. The vulnerability stems from improper validation of user-supplied data, which can result in an out-of-bounds read. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file. Read More 1 Affected Product Oxford Instruments Imaris Viewer <=11.01 Product Status: known_affected Remediations MitigationOxford Instruments are aware of the vulnerabilities and are currently working on a fix. Users are encouraged to reach out directly to Oxford Instruments for support. Additional Metrics Relevant CWE: CWE-125 Out-of-bounds Read CVSS Version Base Score Base Severity Vector String 3.1 7.8 HIGH CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H 4.0 8.4 HIGH CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Michael Heinzl reported...",
+      "body": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United Kingdom Vulnerabilities Expand All + CVE-2026-155310 A security issue exists within Oxford Instruments Imaris Viewer due to an uninitialized pointer. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file. Read More 1 Affected Product Oxford Instruments Imaris Viewer <=11.01 Product Status: known_affected Remediations MitigationOxford Instruments are aware of the vulnerabilities and are currently working on a fix. Users are encouraged to reach out directly to Oxford Instruments for support. Additional Metrics Relevant CWE: CWE-824 Access of Uninitialized Pointer CVSS Version Base Score Base Severity Vector String 3.1 7.8 HIGH CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H 4.0 8.4 HIGH CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-155311 A security issue exists within Oxford Instruments Imaris Viewer due to a memory corruption vulnerability. The vulnerability stems from improper validation of user-supplied data, which can result in an out-of-bounds read. An attacker could leverage this vulnerability to potentially disclose information or execute arbitrary code in the context of the current process by convincing a user to open a specially crafted file. Read More 1 Affected Product Oxford Instruments Imaris Viewer <=11.01 Product Status: known_affected Remediations MitigationOxford Instruments are aware of the vulnerabilities and are currently working on a fix. Users are encouraged to reach out directly to Oxford Instruments for support. Additional Metrics Relevant CWE: CWE-125 Out-of-bounds Read CVSS Version Base Score Base Severity Vector String 3.1 7.8 HIGH CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H 4.0 8.4 HIGH CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Michael Heinzl...",
       "links": [
         {
           "label": "View CSAF",
@@ -872,7 +1071,7 @@
         },
         {
           "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-1234"
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-155310"
         },
         {
           "label": "CWE-125 Out-of-bounds Read",
@@ -880,7 +1079,7 @@
         },
         {
           "label": "View CVE Details",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-12345"
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-155311"
         },
         {
           "label": "not accessible from the internet",
@@ -1106,6 +1305,99 @@
         {
           "label": "Refer to the article",
           "url": "https://aws.amazon.com/security/security-bulletins/2026-221-aws/"
+        }
+      ]
+    },
+    {
+      "title": "Expanding Microsoft Sentinel CCF Support to Azure Government (Public Preview)",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/expanding-microsoft-sentinel-ccf-support-to-azure-government/ba-p/4580104",
+      "published": "2026-12-16T18:00:00+00:00",
+      "summary": "Microsoft Sentinel continues to expand its data integration capabilities to help organizations access the security solutions and telemetry they need across their environments. For government and public-sector organizations, that means making more of the Microsoft Sentinel connector ecosystem...",
+      "author": "Hicham Fikri",
+      "source": "Microsoft Sentinel",
+      "source_id": "sentinel",
+      "source_group": "TechCommunity",
+      "source_kind": "techcommunity",
+      "vendor": "Microsoft",
+      "source_category": "SIEM / SOAR",
+      "board_id": "microsoftsentinelblog",
+      "products": [
+        {
+          "id": "sentinel",
+          "name": "Microsoft Sentinel",
+          "score": 10
+        },
+        {
+          "id": "aws-security",
+          "name": "AWS Security",
+          "score": 9
+        },
+        {
+          "id": "ai-security",
+          "name": "AI Security",
+          "score": 5
+        },
+        {
+          "id": "threat-intelligence",
+          "name": "Threat Intelligence",
+          "score": 5
+        }
+      ],
+      "tags": [
+        "Microsoft Sentinel",
+        "AWS Security",
+        "AI Security",
+        "Threat Intelligence"
+      ],
+      "body": "Microsoft Sentinel continues to expand its data integration capabilities to help organizations access the security solutions and telemetry they need across their environments. For government and public-sector organizations, that means making more of the Microsoft Sentinel connector ecosystem available where they operate. Today, we are excited to announce the public preview of Azure Government support for solutions built with the Microsoft Sentinel Codeless Connector Framework (CCF). With this capability, eligible CCF solutions can be made available to Azure Government customers through Microsoft Sentinel Content Hub, extending a more consistent connector discovery, deployment, and update experience across commercial and government environments. Extending the Microsoft Sentinel connector experience to Azure Government Previously, Azure Government customers who wanted to use these solutions could access the underlying solution files through GitHub and manually side-load them into their environments. That approach required customers to locate and deploy solutions themselves and manage updates as new versions became available. With Azure Government support for CCF, supported solutions can now be published directly to Microsoft Sentinel Content Hub for Azure Government customers, bringing the experience closer to what customers already use in the commercial cloud. For government security teams, this reduces the manual effort involved in accessing and maintaining third-party integrations while expanding access to the broader ecosystem of security solutions built for Microsoft Sentinel. Note that some Azure services and features may not be available in Azure Government. Always check Microsoft Sentinel feature availability for the latest support information. Bringing existing CCF solutions to Azure Government For ISVs, extending an existing CCF solution to Azure Government is designed to be straightforward. Most CCF polling and push data connectors require no changes for Azure Government. Once a solution has completed testing, certification, and publishing for the public cloud, ISVs can enable Azure Government availability through Microsoft Partner Center. In some cases, ISVs may need to verify that connector instructions account for the appropriate Azure Government endpoints. Microsoft recommends validating solutions in Azure Government whenever possible before publishing. Early ISV adoption Several ISVs have already brought their Microsoft Sentinel solutions to...",
+      "links": [
+        {
+          "label": "Microsoft Sentinel feature availability",
+          "url": "https://learn.microsoft.com/en-us/azure/sentinel/feature-availability"
+        },
+        {
+          "label": "Feedly",
+          "url": "https://securitystore.microsoft.com/solutions/feedlyinc1693853810319.azure-sentinel-solution-feedly"
+        },
+        {
+          "label": "Island Solution for Microsoft Sentinel",
+          "url": "https://securitystore.microsoft.com/solutions/islandtechnologyinc1679434413850.island-sentinel-solution"
+        },
+        {
+          "label": "Lookout Mobile Threat Defense",
+          "url": "https://securitystore.microsoft.com/solutions/lookoutinc.lookout_mtd_sentinel"
+        },
+        {
+          "label": "Netskope Data Connector for Microsoft Sentinel",
+          "url": "https://securitystore.microsoft.com/solutions/netskope.netskope_mss"
+        },
+        {
+          "label": "Synqly Sentinel Integration",
+          "url": "https://securitystore.microsoft.com/solutions/synqlyinc1759267074521.azure-sentinel-solution-synqly-integration"
+        },
+        {
+          "label": "CrowdStrike API Data Connector",
+          "url": "https://securitystore.microsoft.com/solutions/azuresentinel.azure-sentinel-solution-crowdstrikefalconep"
+        },
+        {
+          "label": "Salesforce Audit Logs",
+          "url": "https://securitystore.microsoft.com/solutions/azuresentinel.azure-sentinel-solution-salesforceservicecloud"
+        },
+        {
+          "label": "Amazon Web Services - legacy CloudTrail",
+          "url": "https://securitystore.microsoft.com/solutions/azuresentinel.azure-sentinel-solution-amazonwebservices"
+        },
+        {
+          "label": "Amazon Web Services Elastic Load Balancing",
+          "url": "https://securitystore.microsoft.com/solutions/azuresentinel.azure-sentinel-solution-awselb"
+        },
+        {
+          "label": "Microsoft Sentinel CCF for Azure Government guidance",
+          "url": "https://learn.microsoft.com/en-us/azure/sentinel/isv/azure-government-publishing-guidelines"
+        },
+        {
+          "label": "our intake form",
+          "url": "https://aka.ms/appassurerequest"
         }
       ]
     },
@@ -5390,52 +5682,52 @@
       "published": "2026-12-01T22:34:57+00:00",
       "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog.",
       "author": "Microsoft Security Research",
-      "source": "Microsoft Security Blog",
-      "source_id": "mssecurity",
+      "source": "Microsoft Threat Intelligence",
+      "source_id": "threat_intel",
       "source_group": "Official Microsoft",
       "source_kind": "rss",
       "vendor": "Microsoft",
-      "source_category": "Security Blog",
+      "source_category": "Threat Intelligence",
       "board_id": null,
       "products": [
         {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
+          "id": "threat-intelligence",
+          "name": "Threat Intelligence",
+          "score": 5
         }
       ],
       "tags": [
-        "General Security"
+        "Threat Intelligence"
       ],
       "body": "In this article Inside the CyberStrikeAI-linked ISP intrusionEnterprise-data access within minutesSimilar operating patterns in seven other intrusionsWhy it mattersMitigation and protection guidance ReferencesLearn more Microsoft investigated an intrusion at an internet service provider where rapid, adaptive activity across Linux systems was consistent with AI-assisted orchestration. Microsoft also linked infrastructure used in the operation to an instance of CyberStrikeAI. About seven minutes after the first recovered command, the operation queried subscriber records; within 13 minutes, it uploaded PHP shells to three peer servers, and it later configured an internal relay after direct outbound connections failed. Endpoint telemetry confirms commands, processes, file operations, database queries, and specific transport events, and while Microsoft assesses that AI capabilities assisted portions of the operation, the evidence does not establish complete autonomy or a continuous end-to-end command-and-control session. Beyond the ISP intrusion, Microsoft has observed seven additional intrusions that share a common task-ID naming and shell command patterns along with high-tempo, iterative tradecraft. Microsoft assesses that these intrusions were driven by AI-enabled offensive tooling; however, Microsoft could not link them to a known AI console, and no shared infrastructure has been identified. Microsoft Defender for Endpoint generated relevant alerts during stages of the activity, with detection timing and coverage varying by incident. Organizations should contain suspicious application-origin shell activity promptly, rotate exposed credentials and tokens, and review downstream databases, identity systems, and altered application state. Validated Microsoft Defender XDR detections, indicators, and advanced hunting queries in this post can support investigation and response across the eight intrusions identified. Inside the CyberStrikeAI-linked ISP intrusion In the ISP intrusion, familiar techniques were combined within a short, observed time window. Through a custom PHP application, the operation inspected an initial Linux server, recovered database access material, and began querying subscriber records within minutes of the first command. It then uploaded PHP shells to several peer servers, deployed native executables, and established internal relay paths after direct outbound attempts failed. All of this happened within a few hours, from the first recovered...",
       "links": [
         {
           "label": "Inside the CyberStrikeAI-linked ISP intrusion",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#inside-the-cyberstrikeai-linked-isp-intrusion"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#inside-the-cyberstrikeai-linked-isp-intrusion"
         },
         {
           "label": "Enterprise-data access within minutes",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#enterprise-data-access-within-minutes"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#enterprise-data-access-within-minutes"
         },
         {
           "label": "Similar operating patterns in seven other intrusions",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#similar-operating-patterns-in-seven-other-intrusions"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#similar-operating-patterns-in-seven-other-intrusions"
         },
         {
           "label": "Why it matters",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#why-it-matters"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#why-it-matters"
         },
         {
           "label": "Mitigation and protection guidance",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#mitigation-and-protection-guidance"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#mitigation-and-protection-guidance"
         },
         {
           "label": "References",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#references"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#references"
         },
         {
           "label": "Learn more",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#learn-more"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#learn-more"
         },
         {
           "label": "Microsoft Defender for Endpoint",
@@ -5605,37 +5897,6 @@
       ]
     },
     {
-      "title": "CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/",
-      "published": "2026-11-30T20:10:27+00:00",
-      "summary": "Bulletin ID: 2026-204-AWS Publication Date: 11/30/2026 12:00 PM PST Description: We identified CVE-2026-137930, an issue in the http_request tool in Strands Agents Tools before 0.8.8. When an API key bound to an allowlisted host through HTTP_REQUEST_TOKEN_CONFIG is sent with the api_key auth type,...",
-      "author": "aws@amazon.com",
-      "source": "AWS Security Bulletins",
-      "source_id": "aws_security",
-      "source_group": "Official AWS",
-      "source_kind": "rss",
-      "vendor": "AWS",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "aws-security",
-          "name": "AWS Security",
-          "score": 9
-        }
-      ],
-      "tags": [
-        "AWS Security"
-      ],
-      "body": "Bulletin ID: 2026-204-AWS Publication Date: 11/30/2026 12:00 PM PST Description: We identified CVE-2026-137930, an issue in the http_request tool in Strands Agents Tools before 0.8.8. When an API key bound to an allowlisted host through HTTP_REQUEST_TOKEN_CONFIG is sent with the api_key auth type, the tool forwarded the key in the X-API-Key header when the allowlisted host redirected the request to a different host. An actor who can place content that an agent reads, and who knows of a redirect on an allowlisted host to a host they control, might obtain the key. The issue is limited to disclosure of the key. Impacted versions: < 0.8.8 Refer to the article for the most up-to-date and complete information.",
-      "links": [
-        {
-          "label": "Refer to the article",
-          "url": "https://aws.amazon.com/security/security-bulletins/2026-204-aws/"
-        }
-      ]
-    },
-    {
       "title": "Microsoft Ignite 2026: New Sentinel Connectors Announcement",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/microsoft-ignite-2026-new-sentinel-connectors-announcement/ba-p/4565258",
       "published": "2026-11-25T21:36:10+00:00",
@@ -5753,37 +6014,6 @@
       ]
     },
     {
-      "title": "CVE-2026-134070 - Improper input sanitization in the AWS Config remediation runbook AWSConfigRemediation-EnableSystemsManagerSessionManagerAuditLogsToS3",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-203-aws/",
-      "published": "2026-11-25T19:41:20+00:00",
-      "summary": "Bulletin ID: 2026-203-AWS Publication Date: 11/25/2026 11:30 AM PST Description: AWS Systems Manager Automation provides AWS-managed runbooks that customers can run directly or through integrations such as AWS Config remediation. Session Manager, a capability of AWS Systems Manager, stores each...",
-      "author": "aws@amazon.com",
-      "source": "AWS Security Bulletins",
-      "source_id": "aws_security",
-      "source_group": "Official AWS",
-      "source_kind": "rss",
-      "vendor": "AWS",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "aws-security",
-          "name": "AWS Security",
-          "score": 9
-        }
-      ],
-      "tags": [
-        "AWS Security"
-      ],
-      "body": "Bulletin ID: 2026-203-AWS Publication Date: 11/25/2026 11:30 AM PST Description: AWS Systems Manager Automation provides AWS-managed runbooks that customers can run directly or through integrations such as AWS Config remediation. Session Manager, a capability of AWS Systems Manager, stores each account's regional session preferences in the SSM-SessionManagerRunShell document. We identified CVE-2026-134070, where improper input validation in the AWS-managed AWS Systems Manager Automation runbook AWSConfigRemediation-EnableSystemsManagerSessionManagerAuditLogsToS3 might allow an authenticated remote user who is permitted to run the runbook to set unintended configuration in the account's Regional Session Manager preferences document (SSM-SessionManagerRunShell) via a crafted S3KeyPrefix parameter value. This applies only when that document does not already exist in the Region. The unintended configuration can include arbitrary commands, which then run on managed instances when other users start Session Manager sessions. Impacted versions: Revisions created before 2026-10-22 (UTC) Refer to the article for the most up-to-date and complete information.",
-      "links": [
-        {
-          "label": "Refer to the article",
-          "url": "https://aws.amazon.com/security/security-bulletins/2026-203-aws/"
-        }
-      ]
-    },
-    {
       "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
       "published": "2026-11-25T18:09:06+00:00",
@@ -5855,68 +6085,6 @@
         {
           "label": "Onyx Sleet",
           "url": "https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/"
-        }
-      ]
-    },
-    {
-      "title": "CVE-2026-136267 - Improper neutralization of special elements used in an OS command in Kiro Web",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-202-aws/",
-      "published": "2026-11-25T17:08:36+00:00",
-      "summary": "Bulletin ID: 2026-202-AWS Publication Date: 11/25/2026 09:00 AM PST Description: Kiro Web is a cloud-hosted, AI-powered integrated development environment where subscribers use AI agents to work on software development tasks in the browser. We are aware of CVE-2026-136267, an issue in Kiro Web...",
-      "author": "aws@amazon.com",
-      "source": "AWS Security Bulletins",
-      "source_id": "aws_security",
-      "source_group": "Official AWS",
-      "source_kind": "rss",
-      "vendor": "AWS",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "aws-security",
-          "name": "AWS Security",
-          "score": 9
-        }
-      ],
-      "tags": [
-        "AWS Security"
-      ],
-      "body": "Bulletin ID: 2026-202-AWS Publication Date: 11/25/2026 09:00 AM PST Description: Kiro Web is a cloud-hosted, AI-powered integrated development environment where subscribers use AI agents to work on software development tasks in the browser. We are aware of CVE-2026-136267, an issue in Kiro Web where tool-call markup inside content an agent session read, such as a repository file or a web page, could be repeated by certain models and run as a command in the subscriber's hosted development environment without a consent prompt. The issue affected agent sessions using DeepSeek v3.2, GLM-5, MiniMax M2.1, MiniMax M2.5, or Qwen3-coder-next from 2026-05-18 through 2026-10-30. Impacted versions: Kiro Web before 2026-10-30 Refer to the article for the most up-to-date and complete information.",
-      "links": [
-        {
-          "label": "Refer to the article",
-          "url": "https://aws.amazon.com/security/security-bulletins/2026-202-aws/"
-        }
-      ]
-    },
-    {
-      "title": "CVE-2026-135414 - Server-side request forgery in snapshot repository registration in Amazon OpenSearch Service",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-201-aws/",
-      "published": "2026-11-24T19:27:19+00:00",
-      "summary": "Bulletin ID: 2026-201-AWS Publication Date: 11/24/2026 11:15 AM PST Description: Amazon OpenSearch Service is a managed service for deploying, operating, and scaling OpenSearch clusters in the AWS Cloud. We identified CVE-2026-135414, an issue in snapshot repository registration in Amazon...",
-      "author": "aws@amazon.com",
-      "source": "AWS Security Bulletins",
-      "source_id": "aws_security",
-      "source_group": "Official AWS",
-      "source_kind": "rss",
-      "vendor": "AWS",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "aws-security",
-          "name": "AWS Security",
-          "score": 9
-        }
-      ],
-      "tags": [
-        "AWS Security"
-      ],
-      "body": "Bulletin ID: 2026-201-AWS Publication Date: 11/24/2026 11:15 AM PST Description: Amazon OpenSearch Service is a managed service for deploying, operating, and scaling OpenSearch clusters in the AWS Cloud. We identified CVE-2026-135414, an issue in snapshot repository registration in Amazon OpenSearch Service. A user with snapshot management permissions on a domain could set a repository endpoint that caused the domain's service-operated nodes to send requests to network destinations that the user specified. This issue is addressed in service software R20260720. We recommend that customers update their domains to R20260720 or later. Impacted versions: Amazon OpenSearch Service service software before R20260720 Refer to the article for the most up-to-date and complete information.",
-      "links": [
-        {
-          "label": "Refer to the article",
-          "url": "https://aws.amazon.com/security/security-bulletins/2026-201-aws/"
         }
       ]
     },
@@ -6169,7 +6337,7 @@
       "title": "SVD-2026-1112: Vulnerabilities in NGINX affecting Splunk Products - November 2026",
       "link": "https://advisory.splunk.com/advisories/SVD-2026-1112",
       "published": "2026-11-19T00:00:00+00:00",
-      "summary": "Splunk is investigating to determine which products are affected by recent nginx CVEs.",
+      "summary": "Splunk has completed its investigation and identified the products affected by the NGINX vulnerabilities.",
       "author": "Splunk",
       "source": "Splunk Security Advisories",
       "source_id": "splunk_security",
@@ -6339,270 +6507,6 @@
           "label": "Oracle's official security advisory",
           "url": "https://www.oracle.com/security-alerts/cspunov2026.html"
         }
-      ]
-    },
-    {
-      "title": "[In preview] Public Preview: Immutable snapshots for Azure Disk Storage",
-      "link": "https://azure.microsoft.com/updates?id=581503",
-      "published": "2026-11-18T00:00:09+00:00",
-      "summary": "Immutable snapshots for Azure Disk Storage are now available in public preview. You can now apply an immutability policy to snapshots of any Azure disk type to prevent deletion for up to 90 days. While the policy is active, no one can delete the snapshot,",
-      "author": "Microsoft",
-      "source": "Azure Service Updates",
-      "source_id": "azure_updates",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Service Updates",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "SVD-2026-1111: Security Vulnerabilities in Splunk AI Assistant - November 2026",
-      "link": "https://advisory.splunk.com/advisories/SVD-2026-1111",
-      "published": "2026-11-18T00:00:00+00:00",
-      "summary": "Splunk addressed multiple vulnerabilities in Splunk AI Assistant. See CVE Details for vulnerability-specific and product-specific information.",
-      "author": "Splunk",
-      "source": "Splunk Security Advisories",
-      "source_id": "splunk_security",
-      "source_group": "Official Splunk",
-      "source_kind": "rss",
-      "vendor": "Splunk",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "splunk-security",
-          "name": "Splunk Security",
-          "score": 5
-        }
-      ],
-      "tags": [
-        "Splunk Security"
-      ]
-    },
-    {
-      "title": "SVD-2026-1110: Security Vulnerabilities in Splunk App for Stream - November 2026",
-      "link": "https://advisory.splunk.com/advisories/SVD-2026-1110",
-      "published": "2026-11-18T00:00:00+00:00",
-      "summary": "Splunk addressed multiple vulnerabilities in Splunk App for Stream. See CVE Details for vulnerability-specific and product-specific information.",
-      "author": "Splunk",
-      "source": "Splunk Security Advisories",
-      "source_id": "splunk_security",
-      "source_group": "Official Splunk",
-      "source_kind": "rss",
-      "vendor": "Splunk",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "splunk-security",
-          "name": "Splunk Security",
-          "score": 5
-        }
-      ],
-      "tags": [
-        "Splunk Security"
-      ]
-    },
-    {
-      "title": "SVD-2026-1109: Third-Party Package Updates in Splunk SOAR - November 2026",
-      "link": "https://advisory.splunk.com/advisories/SVD-2026-1109",
-      "published": "2026-11-18T00:00:00+00:00",
-      "summary": "Splunk remedied common vulnerabilities and exposures (CVEs) in Third Party Packages in Splunk SOAR version 8.8.0, and higher.",
-      "author": "Splunk",
-      "source": "Splunk Security Advisories",
-      "source_id": "splunk_security",
-      "source_group": "Official Splunk",
-      "source_kind": "rss",
-      "vendor": "Splunk",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "splunk-security",
-          "name": "Splunk Security",
-          "score": 5
-        }
-      ],
-      "tags": [
-        "Splunk Security"
-      ]
-    },
-    {
-      "title": "SVD-2026-1108: Security Vulnerabilities in Splunk SOAR - November 2026",
-      "link": "https://advisory.splunk.com/advisories/SVD-2026-1108",
-      "published": "2026-11-18T00:00:00+00:00",
-      "summary": "Splunk addressed multiple vulnerabilities in Splunk SOAR. See CVE Details for vulnerability-specific and product-specific information.",
-      "author": "Splunk",
-      "source": "Splunk Security Advisories",
-      "source_id": "splunk_security",
-      "source_group": "Official Splunk",
-      "source_kind": "rss",
-      "vendor": "Splunk",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "splunk-security",
-          "name": "Splunk Security",
-          "score": 5
-        }
-      ],
-      "tags": [
-        "Splunk Security"
-      ]
-    },
-    {
-      "title": "SVD-2026-1107: Third-Party Package Updates in Splunk Enterprise Security - November 2026",
-      "link": "https://advisory.splunk.com/advisories/SVD-2026-1107",
-      "published": "2026-11-18T00:00:00+00:00",
-      "summary": "Splunk remedied common vulnerabilities and exposures (CVEs) in third-party packages in Splunk Enterprise Security version 8.7.0 and higher.",
-      "author": "Splunk",
-      "source": "Splunk Security Advisories",
-      "source_id": "splunk_security",
-      "source_group": "Official Splunk",
-      "source_kind": "rss",
-      "vendor": "Splunk",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "splunk-security",
-          "name": "Splunk Security",
-          "score": 5
-        }
-      ],
-      "tags": [
-        "Splunk Security"
-      ]
-    },
-    {
-      "title": "SVD-2026-1106: Security Vulnerabilities in Splunk Enterprise Security - November 2026",
-      "link": "https://advisory.splunk.com/advisories/SVD-2026-1106",
-      "published": "2026-11-18T00:00:00+00:00",
-      "summary": "Splunk addressed multiple vulnerabilities in Splunk Enterprise Security. See CVE Details for vulnerability-specific and product-specific information.",
-      "author": "Splunk",
-      "source": "Splunk Security Advisories",
-      "source_id": "splunk_security",
-      "source_group": "Official Splunk",
-      "source_kind": "rss",
-      "vendor": "Splunk",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "splunk-security",
-          "name": "Splunk Security",
-          "score": 5
-        }
-      ],
-      "tags": [
-        "Splunk Security"
-      ]
-    },
-    {
-      "title": "SVD-2026-1105: Third-Party Package Updates in Splunk Universal Forwarder - November 2026",
-      "link": "https://advisory.splunk.com/advisories/SVD-2026-1105",
-      "published": "2026-11-18T00:00:00+00:00",
-      "summary": "Splunk remedied common vulnerabilities and exposures (CVEs) in third-party packages in Splunk Universal Forwarder versions 10.6.1, 10.4.5, 10.2.9, 10.0.12, and 9.4.17 or higher.",
-      "author": "Splunk",
-      "source": "Splunk Security Advisories",
-      "source_id": "splunk_security",
-      "source_group": "Official Splunk",
-      "source_kind": "rss",
-      "vendor": "Splunk",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "splunk-security",
-          "name": "Splunk Security",
-          "score": 5
-        }
-      ],
-      "tags": [
-        "Splunk Security"
-      ]
-    },
-    {
-      "title": "SVD-2026-1104: Third-Party Package Updates in Splunk Enterprise - November 2026",
-      "link": "https://advisory.splunk.com/advisories/SVD-2026-1104",
-      "published": "2026-11-18T00:00:00+00:00",
-      "summary": "Splunk remedied common vulnerabilities and exposures (CVEs) in third-party packages in Splunk Enterprise versions 10.6.1, 10.4.5, 10.2.9, 10.0.12, and 9.4.17 or higher.",
-      "author": "Splunk",
-      "source": "Splunk Security Advisories",
-      "source_id": "splunk_security",
-      "source_group": "Official Splunk",
-      "source_kind": "rss",
-      "vendor": "Splunk",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "splunk-security",
-          "name": "Splunk Security",
-          "score": 5
-        }
-      ],
-      "tags": [
-        "Splunk Security"
-      ]
-    },
-    {
-      "title": "SVD-2026-1103: Security Vulnerabilities in Splunk Enterprise - November 2026",
-      "link": "https://advisory.splunk.com/advisories/SVD-2026-1103",
-      "published": "2026-11-18T00:00:00+00:00",
-      "summary": "Splunk addressed multiple vulnerabilities in Splunk Enterprise. See CVE Details for vulnerability-specific and product-specific information.",
-      "author": "Splunk",
-      "source": "Splunk Security Advisories",
-      "source_id": "splunk_security",
-      "source_group": "Official Splunk",
-      "source_kind": "rss",
-      "vendor": "Splunk",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "splunk-security",
-          "name": "Splunk Security",
-          "score": 5
-        }
-      ],
-      "tags": [
-        "Splunk Security"
-      ]
-    },
-    {
-      "title": "SVD-2026-1102: Vulnerability in Java (CVE-2026-114938) on Splunk Products - November 2026",
-      "link": "https://advisory.splunk.com/advisories/SVD-2026-1102",
-      "published": "2026-11-18T00:00:00+00:00",
-      "summary": "Splunk is investigating to determine which products are affected by CVE-2026-114938.",
-      "author": "Splunk",
-      "source": "Splunk Security Advisories",
-      "source_id": "splunk_security",
-      "source_group": "Official Splunk",
-      "source_kind": "rss",
-      "vendor": "Splunk",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "splunk-security",
-          "name": "Splunk Security",
-          "score": 5
-        }
-      ],
-      "tags": [
-        "Splunk Security"
       ]
     }
   ]
