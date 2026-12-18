@@ -1,7 +1,7 @@
 {
   "site": "Security News",
-  "lastUpdated": "2026-12-18T04:38:39.721006+00:00",
-  "totalArticles": 151,
+  "lastUpdated": "2026-12-18T12:15:49.363283+00:00",
+  "totalArticles": 150,
   "articles": [
     {
       "title": "Issue with Strands Shell - URL path scope enforcement issues (CVE-2026-150292, CVE-2026-150370)",
@@ -5814,10 +5814,10 @@
       ]
     },
     {
-      "title": "NCSC statement on recent post-quantum cryptography research",
-      "link": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "link": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
       "published": "2026-12-01T12:00:00+00:00",
-      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
       "author": "",
       "source": "NCSC Security Feed",
       "source_id": "ncsc_security",
@@ -5838,10 +5838,10 @@
       ]
     },
     {
-      "title": "A major step change in AI's offensive cyber capability demands a response",
-      "link": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "title": "NCSC statement on recent post-quantum cryptography research",
+      "link": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
       "published": "2026-12-01T12:00:00+00:00",
-      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
       "author": "",
       "source": "NCSC Security Feed",
       "source_id": "ncsc_security",
@@ -6089,10 +6089,10 @@
       ]
     },
     {
-      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
-      "link": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "link": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "published": "2026-11-24T12:00:00+00:00",
-      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
       "author": "",
       "source": "NCSC Security Feed",
       "source_id": "ncsc_security",
@@ -6113,10 +6113,10 @@
       ]
     },
     {
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
-      "link": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "link": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
       "published": "2026-11-24T12:00:00+00:00",
-      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
       "author": "",
       "source": "NCSC Security Feed",
       "source_id": "ncsc_security",
@@ -6471,41 +6471,6 @@
         {
           "label": "How Threat Research Powers Attack Disruption in the AI Era",
           "url": "https://ignite.microsoft.com/en-US/sessions/1787856623724001E2uS-1791814919196001Cabn?source=sessions"
-        }
-      ]
-    },
-    {
-      "title": "Addressing Java4Shell CVE-2026-114938: upgrade guidance and Azure WAF mitigations",
-      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-java4shell-cve-2026-114938-upgrade-guidance-and-azure/ba-p/4574305",
-      "published": "2026-11-18T07:46:29+00:00",
-      "summary": "Introduction On November 17, 2026, CVE-2026-114938, also known as Java4Shell, a critical remote code execution (RCE) vulnerability affecting OpenJDK, was publicly disclosed. Under specific conditions, specially crafted Base64 input can trigger memory corruption in affected Java runtimes,...",
-      "author": "yuvalpery",
-      "source": "Azure Network Security",
-      "source_id": "network_security",
-      "source_group": "TechCommunity",
-      "source_kind": "techcommunity",
-      "vendor": "Microsoft",
-      "source_category": "Network Security",
-      "board_id": "azurenetworksecurityblog",
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ],
-      "body": "Introduction On November 17, 2026, CVE-2026-114938, also known as Java4Shell, a critical remote code execution (RCE) vulnerability affecting OpenJDK, was publicly disclosed. Under specific conditions, specially crafted Base64 input can trigger memory corruption in affected Java runtimes, potentially allowing unauthenticated attackers to execute arbitrary code. We strongly recommend that customers update the Java runtime used by their own applications to a patched version or update third-party Java-based applications to a version that includes the security fix, as applicable. Updating the affected Java runtime is the primary way to fully remediate this vulnerability. For further details, refer to Oracle's official security advisory. Azure Web Application Firewall (WAF) has developed mitigations designed to detect and block known HTTP-based exploitation patterns associated with this vulnerability, providing an additional layer of protection while customers apply the necessary security updates. These mitigations are intended to complement patching, not replace it. About CVE-2026-114938 CVE-2026-114938 is a memory-corruption vulnerability in OpenJDK's hardware-accelerated Base64 decoder. When an affected Java application processes specially crafted Base64 input, the vulnerability can cause heap memory corruption, potentially leading to application crashes, sensitive information disclosure, or remote code execution. The vulnerability primarily affects unpatched OpenJDK-based Java runtimes version 17.0.6 and later, including Java 21, 25, and 27, running on x86-64 processors supporting the AVX-512 VBMI instruction set. Exploitation requires attacker-controlled input to reach the vulnerable Base64 decoding functionality. ARM64 systems and x86-64 processors without AVX-512 VBMI support are not known to be affected. Recommended action: Update affected Java runtimes and third-party Java-based applications to versions containing the security fix as soon as possible. Treat Azure WAF mitigations as supplementary protection, not as a substitute for patching. Azure WAF protection If you are unable to upgrade your Java application to a patched version immediately, apply the following mitigations in the interim. Azure Front Door Since the vulnerability is exploited through malformed Base64 input, apply the following WAF custom rules based on where your application accepts Base64-encoded values in incoming HTTP requests: Request headers: Apply the request headers rule and...",
-      "links": [
-        {
-          "label": "CVE-2026-114938",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114938"
-        },
-        {
-          "label": "Oracle's official security advisory",
-          "url": "https://www.oracle.com/security-alerts/cspunov2026.html"
         }
       ]
     }
