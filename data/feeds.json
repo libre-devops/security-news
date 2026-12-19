@@ -1,8 +1,70 @@
 {
   "site": "Security News",
-  "lastUpdated": "2026-12-18T21:42:53.670584+00:00",
-  "totalArticles": 149,
+  "lastUpdated": "2026-12-19T04:30:14.708141+00:00",
+  "totalArticles": 150,
   "articles": [
+    {
+      "title": "Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688)",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/",
+      "published": "2026-12-18T22:21:48+00:00",
+      "summary": "Bulletin ID: 2026-234-AWS Publication Date: 12/18/2026 12:00 PM PST Description: We are aware of CVE-2026-155687, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. This issue might allow an actor who can add files to the artifact directory to obtain the...",
+      "author": "aws@amazon.com",
+      "source": "AWS Security Bulletins",
+      "source_id": "aws_security",
+      "source_group": "Official AWS",
+      "source_kind": "rss",
+      "vendor": "AWS",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "aws-security",
+          "name": "AWS Security",
+          "score": 9
+        }
+      ],
+      "tags": [
+        "AWS Security"
+      ],
+      "body": "Bulletin ID: 2026-234-AWS Publication Date: 12/18/2026 12:00 PM PST Description: We are aware of CVE-2026-155687, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. This issue might allow an actor who can add files to the artifact directory to obtain the deployment role's temporary AWS credentials via a symbolic link that points outside that directory. We are aware of CVE-2026-155688, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. This issue might allow an authenticated remote user with read access to the Lambda function to obtain the GitHub token stored by the checkout step. This affects workflows whose artifact directory contains a Git checkout. Refer to the article for the most up-to-date and complete information.",
+      "links": [
+        {
+          "label": "Refer to the article",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-234-aws/"
+        }
+      ]
+    },
+    {
+      "title": "Issue with Deep Java Library (DJL) - Model loading and remote URL loading issues (CVE-2026-155221, CVE-2026-155222)",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/",
+      "published": "2026-12-18T22:21:35+00:00",
+      "summary": "Bulletin ID: 2026-233-AWS Publication Date: 12/18/2026 11:30 AM PST Description: We are aware of CVE-2026-155221, an issue in model loading in Deep Java Library (DJL) before 0.37.0. Loading a model package that bundles Java source files might allow an actor who controls the package to run arbitrary...",
+      "author": "aws@amazon.com",
+      "source": "AWS Security Bulletins",
+      "source_id": "aws_security",
+      "source_group": "Official AWS",
+      "source_kind": "rss",
+      "vendor": "AWS",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "aws-security",
+          "name": "AWS Security",
+          "score": 9
+        }
+      ],
+      "tags": [
+        "AWS Security"
+      ],
+      "body": "Bulletin ID: 2026-233-AWS Publication Date: 12/18/2026 11:30 AM PST Description: We are aware of CVE-2026-155221, an issue in model loading in Deep Java Library (DJL) before 0.37.0. Loading a model package that bundles Java source files might allow an actor who controls the package to run arbitrary code in the process that loads the model. Version 0.37.0 disables compilation of bundled Java sources by default. We are aware of CVE-2026-155222, an issue in remote URL loading in Deep Java Library (DJL) before 0.37.0. An actor who controls an artifact URL might be able to send requests to non-public network destinations, including the cloud instance metadata service, directly or through an HTTP redirect. The actor might also be able to learn each destination's reachability, error text, and a digest of the response. Refer to the article for the most up-to-date and complete information.",
+      "links": [
+        {
+          "label": "Refer to the article",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-233-aws/"
+        }
+      ]
+    },
     {
       "title": "Accelerating the transition to stronger cryptography",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
@@ -154,6 +216,486 @@
       ]
     },
     {
+      "title": "Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153202: Use after free in DOM in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153202",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153096: Type confusion in V8 in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153096",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153097: Use after free in UI in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153097",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153203: Use after free in Loader in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153203",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153204: Use after free in Geometry in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153204",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153205: Incorrect authorization in Workers in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153205",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153206: Incorrect authorization in FileSystem in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153206",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153208: Use after free in Fullscreen in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153208",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153209: Missing authorization in MediaCapture in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153209",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153210: Incorrect authorization in Canvas in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153210",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153211: Use after free in ViewTransitions in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153211",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153212: Uninitialized resource in ServiceWorker in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153212",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153213: Improper initialization in Simple in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153213",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153214: Incorrect authorization in Bindings in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153214",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153215: Use after free in Grid in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153215",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153216: Use after free in Web Authentication (Passkeys & Security Keys) in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153216",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153217: Use after free in DOMStorage in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153217",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
+      "title": "Chromium CVE-2026-153218: Non-equivalent data transformation in WebSQL in Google Chrome",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153218",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "author": "Microsoft",
+      "source": "Microsoft Security Response Center",
+      "source_id": "msrc",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ]
+    },
+    {
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
       "published": "2026-12-18T12:00:00+00:00",
@@ -225,6 +767,99 @@
         {
           "label": "Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk",
           "url": "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"
+        }
+      ]
+    },
+    {
+      "title": "PHP Foundation Security Releases – December 17, 2026",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-232-aws/",
+      "published": "2026-12-17T22:42:51+00:00",
+      "summary": "Bulletin ID: 2026-232-AWS Publication Date: 12/17/2026 14:00 PM PST Description: AWS is aware of security releases that the PHP Foundation published on December 17, 2026. PHP versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 address 15 issues across the PHP 8.2, 8.3, 8.4, 8.5, and 8.6 branches. We...",
+      "author": "aws@amazon.com",
+      "source": "AWS Security Bulletins",
+      "source_id": "aws_security",
+      "source_group": "Official AWS",
+      "source_kind": "rss",
+      "vendor": "AWS",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "aws-security",
+          "name": "AWS Security",
+          "score": 9
+        }
+      ],
+      "tags": [
+        "AWS Security"
+      ],
+      "body": "Bulletin ID: 2026-232-AWS Publication Date: 12/17/2026 14:00 PM PST Description: AWS is aware of security releases that the PHP Foundation published on December 17, 2026. PHP versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 address 15 issues across the PHP 8.2, 8.3, 8.4, 8.5, and 8.6 branches. We recommend upgrading to the latest patched version for your PHP branch. Refer to the article for the most up-to-date and complete information.",
+      "links": [
+        {
+          "label": "Refer to the article",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-232-aws/"
+        }
+      ]
+    },
+    {
+      "title": "CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-231-aws/",
+      "published": "2026-12-17T22:42:42+00:00",
+      "summary": "Bulletin ID: 2026-231-AWS Publication Date: 12/17/2026 13:00 PM PST Description: We identified CVE-2026-154223, an issue in the MQTT5 client in aws-c-mqtt versions 0.8.0 through 1.1.1. The client did not check that an acknowledgement packet from the broker matched the type of the pending operation...",
+      "author": "aws@amazon.com",
+      "source": "AWS Security Bulletins",
+      "source_id": "aws_security",
+      "source_group": "Official AWS",
+      "source_kind": "rss",
+      "vendor": "AWS",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "aws-security",
+          "name": "AWS Security",
+          "score": 9
+        }
+      ],
+      "tags": [
+        "AWS Security"
+      ],
+      "body": "Bulletin ID: 2026-231-AWS Publication Date: 12/17/2026 13:00 PM PST Description: We identified CVE-2026-154223, an issue in the MQTT5 client in aws-c-mqtt versions 0.8.0 through 1.1.1. The client did not check that an acknowledgement packet from the broker matched the type of the pending operation it completed. An actor who controls an MQTT broker the client connects to might send a crafted acknowledgement packet that crashes the client application. Impacted versions: >= 0.8.0 AND < 1.1.2 Refer to the article for the most up-to-date and complete information.",
+      "links": [
+        {
+          "label": "Refer to the article",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-231-aws/"
+        }
+      ]
+    },
+    {
+      "title": "Issues with Loom for AWS - Authorization, resource group isolation and cross-site scripting issues",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-230-aws/",
+      "published": "2026-12-17T22:42:32+00:00",
+      "summary": "Bulletin ID: 2026-230-AWS Publication Date: 12/17/2026 12:30 PM PST Description: We are aware of five issues in Loom for AWS. These issues involve access controls between users and resource groups, stored credential handling, and the OAuth sign-in flow. Version 1.10.6 or later resolves all five...",
+      "author": "aws@amazon.com",
+      "source": "AWS Security Bulletins",
+      "source_id": "aws_security",
+      "source_group": "Official AWS",
+      "source_kind": "rss",
+      "vendor": "AWS",
+      "source_category": "Security Advisories",
+      "board_id": null,
+      "products": [
+        {
+          "id": "aws-security",
+          "name": "AWS Security",
+          "score": 9
+        }
+      ],
+      "tags": [
+        "AWS Security"
+      ],
+      "body": "Bulletin ID: 2026-230-AWS Publication Date: 12/17/2026 12:30 PM PST Description: We are aware of five issues in Loom for AWS. These issues involve access controls between users and resource groups, stored credential handling, and the OAuth sign-in flow. Version 1.10.6 or later resolves all five issues in this bulletin. We recommend you upgrade to the latest version. Refer to the article for the most up-to-date and complete information.",
+      "links": [
+        {
+          "label": "Refer to the article",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-230-aws/"
         }
       ]
     },
@@ -1380,6 +2015,87 @@
       ]
     },
     {
+      "title": "Ignite 2026: What’s new in endpoint security",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/ignite-2026-what-s-new-in-endpoint-security/ba-p/4573835",
+      "published": "2026-12-17T20:11:37+00:00",
+      "summary": "As more work happens in the browser, the browser has become a prime target for attackers. A fake CAPTCHA or a convincing error message persuades users to take an action that seems harmless, like running a command or approving a request. In these attacks, the user unknowingly carries the threat from...",
+      "author": "clairelevy",
+      "source": "Microsoft Defender XDR",
+      "source_id": "defender_xdr",
+      "source_group": "TechCommunity",
+      "source_kind": "techcommunity",
+      "vendor": "Microsoft",
+      "source_category": "XDR",
+      "board_id": "microsoftthreatprotectionblog",
+      "products": [
+        {
+          "id": "defender-xdr",
+          "name": "Microsoft Defender XDR",
+          "score": 11
+        },
+        {
+          "id": "threat-intelligence",
+          "name": "Threat Intelligence",
+          "score": 3
+        }
+      ],
+      "tags": [
+        "Microsoft Defender XDR",
+        "Threat Intelligence"
+      ],
+      "body": "As more work happens in the browser, the browser has become a prime target for attackers. A fake CAPTCHA or a convincing error message persuades users to take an action that seems harmless, like running a command or approving a request. In these attacks, the user unknowingly carries the threat from the browser to the operating system. Once that happens, the attacker can install malware, steal credentials, or establish a foothold on the device. This sequence creates a practical challenge for defenders. Preventing breach at the time of execution is key, and at the same time security teams need confidence that protection is deployed, communicating, current, and functioning across all endpoints in the environment. At Microsoft Ignite 2026, Microsoft Defender is introducing protection designed to block some of the most prevalent browser-based attacks, and new capabilities to better and more easily manage the endpoint estate itself. Together, these updates connect two responsibilities that security teams often manage separately: stopping an attack when it becomes executable and continuously verifying that the protection layer is ready to respond. Protect against browser-based ClickFix attacks Today’s attacks often begin with a lure in the browser that leads to an attack on the endpoint. These attacks, called ClickFix attacks, accounted for 12.8% of all intrusions observed by Microsoft Defender between June 2025 and June 2026, with a 23x growth in volume seen between December 2025 and May 2026. Figure 1. Chart shows steep increase in unique devices per week running ClickFix attacks (source: 2026 Microsoft Digital Defense Report) Today, ClickFix attacks attempt to evade protection by targeting many different execution surfaces (command terminals, Windows Run, Windows Explorer, Common File dialogs, etc), complicating detection and blocking of attacks. With the introduction of the new clipboard monitor (DefenderSessionHelper.exe) Microsoft Defender now detects malicious commands copied from web content before they can reach Windows execution surfaces. Remediation of detections (clearing the malicious content from the clipboard) will break the attack chain before the lure becomes execution. Remediation is currently rolling out to all devices running Defender Antivirus and is slated to complete by year’s end. Figure 2. Data copied by a malicious CAPTCHA is blocked by Defender For customers who have deployed Microsoft Defender, security teams will be able to see...",
+      "links": [
+        {
+          "label": "accounted for 12.8% of all intrusions",
+          "url": "https://www.microsoft.com/en-us/corporate-responsibility/topics/cybersecurity/reports/microsoft-digital-defense-report/"
+        },
+        {
+          "label": "Learn more about investigating alerts in the device timeline",
+          "url": "https://learn.microsoft.com/en-us/defender-endpoint/investigate-alerts"
+        },
+        {
+          "label": "Learn more about the new health dashboard",
+          "url": "https://learn.microsoft.com/en-us/defender-endpoint/health-dashboard"
+        },
+        {
+          "label": "Learn more about safe deployment controls.",
+          "url": "https://learn.microsoft.com/en-us/defender-endpoint/manage-preview-features"
+        },
+        {
+          "label": "Learn more about simplified offboarding.",
+          "url": "https://learn.microsoft.com/en-us/defender-endpoint/defender-deployment-tool-windows"
+        },
+        {
+          "label": "Learn more about Defender-supported platforms and devices.",
+          "url": "https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint"
+        },
+        {
+          "label": "Learn more about custom data collection.",
+          "url": "https://learn.microsoft.com/en-us/defender-endpoint/create-custom-data-collection-rules"
+        },
+        {
+          "label": "Microsoft Ignite opening keynote",
+          "url": "https://ignite.microsoft.com/en-US/sessions/1787856726055001EpP1-1789751960282001d6eI?source=/sessions/1787854985119001tn8f-1791588326483001Cne4"
+        },
+        {
+          "label": "The Alert Is Dead. The Blueprint for the Agentic SOC",
+          "url": "https://ignite.microsoft.com/en-US/sessions/1787856622349001EKGC-1791588130792001CK8Y?source=sessions"
+        },
+        {
+          "label": "How Threat Research Powers Attack Disruption in the AI Era",
+          "url": "https://ignite.microsoft.com/en-US/sessions/1787856623724001E2uS-1791814919196001Cabn?source=sessions"
+        },
+        {
+          "label": "Modern Phishing Doesn't End at the Click",
+          "url": "https://ignite.microsoft.com/en-US/sessions/1787856623881001E2PK-1791814922666001CoK5?source=sessions"
+        },
+        {
+          "label": "Agentic Security Unfiltered with Allie Mellen: Hype vs. Reality",
+          "url": "https://ignite.microsoft.com/en-US/sessions/1787856621701001E9Ma-1791588172987001CrWj?source=sessions"
+        }
+      ]
+    },
+    {
       "title": "CVE-2026-149929 - Unverified ownership of the default S3 bucket in the SageMaker Python SDK",
       "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/",
       "published": "2026-12-17T19:55:24+00:00",
@@ -1432,6 +2148,165 @@
       ],
       "tags": [
         "General Security"
+      ]
+    },
+    {
+      "title": "Addressing NemesIIS (CVE-2026-142748): upgrade guidance and Azure WAF mitigations",
+      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure/ba-p/4580359",
+      "published": "2026-12-17T19:34:15+00:00",
+      "summary": "Written in collaboration with yuvalpery​ Introduction On December 8, 2026, CVE-2026-142748, a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject...",
+      "author": "saikishor",
+      "source": "Azure Network Security",
+      "source_id": "network_security",
+      "source_group": "TechCommunity",
+      "source_kind": "techcommunity",
+      "vendor": "Microsoft",
+      "source_category": "Network Security",
+      "board_id": "azurenetworksecurityblog",
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ],
+      "body": "Written in collaboration with yuvalpery​ Introduction On December 8, 2026, CVE-2026-142748, a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject attacker-controlled code into the source that ASP.NET generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. We strongly recommend that customers apply the latest .NET Framework security update to the servers hosting their own ASP.NET applications and restart them or update third-party ASP.NET-based applications to a version that includes the security fix, as applicable. Applying the .NET Framework security update is the primary way to fully remediate this vulnerability. For further details, refer to Microsoft's official security advisory. Azure Web Application Firewall (WAF) has developed mitigations designed to detect and block known HTTP-based exploitation patterns associated with this vulnerability, providing an additional layer of protection while customers apply the necessary security updates. These mitigations are intended to complement patching, not replace it. About CVE-2026-142748 CVE-2026-142748 is a code-injection vulnerability in the ASP.NET dynamic compilation pipeline. When an affected ASP.NET application processes a request whose URL path contains specially crafted characters, such as encoded quotation marks or line separators, those characters can break out of compiler directives in the generated source code. This can potentially allow attacker-controlled code to be compiled and executed on the server. Recommended action: Apply the latest .NET Framework security updates and update third-party ASP.NET-based applications to versions containing the security fix as soon as possible, then restart affected servers. Treat Azure WAF mitigations as supplementary protection, not as a substitute for patching. Azure WAF protection If you are unable to upgrade your ASP.NET application to a patched version immediately, apply the following mitigations in the interim. Note: If you are configuring the custom rule through the Azure portal, use the JSON-decoded match values provided below. Enter each regular expression as a separate match value. If you are deploying the rule using JSON, use the original rule definition instead. Azure Front Door Azure Front Door Standard and Premium If you are using DRS 2.2,...",
+      "links": [
+        {
+          "label": "CVE-2026-142748",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+        },
+        {
+          "label": "Microsoft's official security advisory.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+        },
+        {
+          "label": "upgrade to Standard or Premium",
+          "url": "https://learn.microsoft.com/en-us/azure/frontdoor/migrate-tier"
+        },
+        {
+          "label": "upgrade to the latest ruleset version",
+          "url": "https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/upgrade-ruleset-version"
+        }
+      ]
+    },
+    {
+      "title": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations",
+      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-105519-upgrade-guidance-and-azure-waf/ba-p/4581166",
+      "published": "2026-12-17T19:33:36+00:00",
+      "summary": "Introduction On December 10, 2026, Microsoft released an out-of-band security update for CVE-2026-105519, a critical vulnerability affecting Internet Information Services (IIS) on supported versions of Windows and Windows Server. CVE-2026-105519 could allow an unauthenticated attacker to bypass...",
+      "author": "yuvalpery",
+      "source": "Azure Network Security",
+      "source_id": "network_security",
+      "source_group": "TechCommunity",
+      "source_kind": "techcommunity",
+      "vendor": "Microsoft",
+      "source_category": "Network Security",
+      "board_id": "azurenetworksecurityblog",
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ],
+      "body": "Introduction On December 10, 2026, Microsoft released an out-of-band security update for CVE-2026-105519, a critical vulnerability affecting Internet Information Services (IIS) on supported versions of Windows and Windows Server. CVE-2026-105519 could allow an unauthenticated attacker to bypass certain application access restrictions. We strongly recommend that customers install the latest Windows and .NET Framework security updates that apply to their configuration as soon as possible and complete any required restarts. Start with internet-facing IIS servers and systems that host sensitive or business-critical applications. Installing the security update is the primary way to fully remediate this vulnerability. For more details, see Microsoft's customer guidance About CVE-2026-105519 CVE-2026-105519 is a vulnerability in Internet Information Services (IIS) that could allow an unauthenticated attacker to bypass certain application access restrictions. Depending on how an application is configured, exploitation could expose sensitive information, allow access to protected functionality, cause a denial of service or lead to remote code execution. Recommended action: Install the applicable Windows and .NET Framework security updates as soon as possible, then complete any required restarts and confirm the updates were installed. Azure WAF protection To help mitigate CVE-2026-105519, customers should enable existing WAF managed rules 930100 and 930110 and configure the recommended custom rule on Azure Front Door, Azure Application Gateway, or Azure Application Gateway for Containers. These rules provide an additional layer of protection against known HTTP-based exploitation patterns but may not detect or block all exploitation attempts, including existing and future variants. WAF mitigations are not a substitute for patching, and customers should apply the security update as soon as possible. Azure Front Door If you are using DRS 2.2, 2.1, or 2.0, managed rule 99001023 is available. This rule is disabled by default, so ensure that it is explicitly enabled. If you are using an older ruleset version, we recommend upgrading to a newer version as soon as possible. If upgrading is not an option, apply the following custom rule: { \"name\": \"CVE2026105519\", \"priority\": 10, \"enabledState\": \"Enabled\", \"ruleType\": \"MatchRule\", \"action\": \"Block\", \"rateLimitThreshold\": 0, \"rateLimitDurationInMinutes\": 1, \"matchConditions\": [ { \"matchVariable\": \"RequestUri\", \"operator\":...",
+      "links": [
+        {
+          "label": "security update",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
+        },
+        {
+          "label": "CVE-2026-105519",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-105519"
+        },
+        {
+          "label": "Microsoft's customer guidance",
+          "url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519"
+        }
+      ]
+    },
+    {
+      "title": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-defender-blog/protect-against-agentic-offensive-frameworks-with-microsoft/ba-p/4583399",
+      "published": "2026-12-17T19:02:01+00:00",
+      "summary": "Agentic offensive frameworks (AOFs) are changing the speed and scale at which cyberattacks unfold. These frameworks use AI agents to autonomously identify vulnerabilities, exploit systems, steal credentials, and move laterally across environments, executing attack stages in minutes and operating...",
+      "author": "AlonRosental",
+      "source": "Microsoft Defender XDR",
+      "source_id": "defender_xdr",
+      "source_group": "TechCommunity",
+      "source_kind": "techcommunity",
+      "vendor": "Microsoft",
+      "source_category": "XDR",
+      "board_id": "microsoftthreatprotectionblog",
+      "products": [
+        {
+          "id": "defender-xdr",
+          "name": "Microsoft Defender XDR",
+          "score": 11
+        },
+        {
+          "id": "threat-intelligence",
+          "name": "Threat Intelligence",
+          "score": 10
+        }
+      ],
+      "tags": [
+        "Microsoft Defender XDR",
+        "Threat Intelligence"
+      ],
+      "body": "Agentic offensive frameworks (AOFs) are changing the speed and scale at which cyberattacks unfold. These frameworks use AI agents to autonomously identify vulnerabilities, exploit systems, steal credentials, and move laterally across environments, executing attack stages in minutes and operating around the clock. ARTEX, which originated as an open-source project and is now used in customized forms by nation-state and cybercriminal actors, is one example of this evolving threat landscape. An attack that moves at machine speed does not wait for an analyst to read an alert. Neither can the defense. In this blog, we use ARTEX as a real-world example to illustrate how AOFs operate in customer environments and how Microsoft Defender and Microsoft Perception help defend against them, from proactively shielding vulnerable assets against exploitation to automatically disrupting attacks in progress. How an ARTEX attack unfolds Across the customer environments we have investigated, ARTEX attacks reuse the same building blocks: Get initial access to the network, often through an internet-facing web server. Dump credentials on the compromised device. Try to steal more credentials remotely from other devices. Move laterally to critical assets. Cause impact. Figure 1. Each step of an ARTEX attacks takes minutes, and agents run continuously This is why blocking alone does not stop ARTEX. Block one tool or one command, and the agent steals another credential and moves to the next asset within minutes. Protection must contain what the attacker already has access to and close the paths the attacker will try next. Real outcomes: one ARTEX attack, minute by minute Earlier this month, an attacker used ARTEX against a large enterprise. The attacker came in through internet-facing web servers and dumped credentials from memory. This is what Defender did on premises, with no analyst in the loop: It contained the accounts the attacker used 32 seconds after high-confidence detection. It contained 20 exposed accounts within one minute of a credential dump on a web server 9minutes later, the attacker tried those accounts one after another to break out to another server. Every sign-in was blocked. Within 3 minutes of the start of credential theft, it shielded more than 10 devices that hold credentials of critical identities. In total, Defender contained more than 20 accounts, blocked more than 3,000 attempts to use them on over 80 devices, and kept the attacker off about 40 more...",
+      "links": [
+        {
+          "label": "Microsoft Perception",
+          "url": "https://www.bing.com/aclk?ld=e8sunp7Qajnw6uwAhmNnRkbTVUCUwakxV6byw77UB2NBd48r0ae-tQ5D2bn9n00q68OvdiRlOidclUe_7xrCDe1e2yr_wDF_NpyjykkUqZ4cgx_7vjSmnb-ztPRsN86_SjFkqEbS21FgMFUkc7xju0a7frIlE2zWM0_HTJ45AJBzQprnsbh1QYKzuLXZm50qzwluLbZX7J_c1kqVCnj7X4dgIJwNc&u=aHR0cHMlM2ElMmYlMmZ3d3cubWljcm9zb2Z0LmNvbSUyZmVuLXVzJTJmc2VjdXJpdHklMmZidXNpbmVzcyUyZm1pY3Jvc29mdC1wZXJjZXB0aW9uLWFnZW50aWMtc3lzdGVtJTNmT0NJRCUzZGNtbW50dGZ6d3JiX1NFTV9NSUNST1NPRlRfOTIyMTQwMzA0NV8yNDU5MzUyOTMwNl8yMDEzNjQwOTA1NDNfMjUwNjY4OTQ5ODY4OCUyNmdjbGlkJTNkOWY1YTI4OWI2ODJkMWI0ODJjZjc0M2I4OWE4NzMyMmYlMjZnY2xzcmMlM2QzcC5kcyUyNmdhZF9zb3VyY2UlM2Q3JTI2Z2FkX2NhbXBhaWduaWQlM2QyNDU5MzUyOTMwNiUyNm1zY2xraWQlM2Q5ZjVhMjg5YjY4MmQxYjQ4MmNmNzQzYjg5YTg3MzIyZg&rlid=9f5a289b682d1b482cf743b89a87322f"
+        },
+        {
+          "label": "Microsoft Defender",
+          "url": "https://www.microsoft.com/en-us/security/business/microsoft-defender"
+        },
+        {
+          "label": "attack disruption",
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption"
+        },
+        {
+          "label": "ISOC in Microsoft Defender",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/09/23/reimagining-the-soc-for-the-agentic-era-in-microsoft-defender/?msockid=0139329c3fb06e3a084e266d3e666fc6"
+        },
+        {
+          "label": "Vulnerability shielding",
+          "url": "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/vulnerability-shielding-protect-the-time-before-the-patch/4572135"
+        },
+        {
+          "label": "Risk Reduction Agent",
+          "url": "https://learn.microsoft.com/en-us/security/agentic-security/risk-reduction-agent"
+        },
+        {
+          "label": "EDR solution deployed",
+          "url": "https://learn.microsoft.com/en-us/defender-endpoint/onboarding"
+        },
+        {
+          "label": "on-premises",
+          "url": "https://learn.microsoft.com/en-us/defender-for-identity/deploy/deploy-defender-identity"
+        },
+        {
+          "label": "cloud identities",
+          "url": "https://learn.microsoft.com/en-us/entra/architecture/deployment-plans"
+        },
+        {
+          "label": "hunt for activities related to the ARTEX vulnerabilities",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+        },
+        {
+          "label": "excluded from automated response",
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption-exclusions"
+        }
       ]
     },
     {
@@ -2579,54 +3454,6 @@
       ]
     },
     {
-      "title": "Chromium CVE-2026-134401: Improper input validation",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
-      "published": "2026-12-16T16:00:00+00:00",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-126882: Information leak",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882",
-      "published": "2026-12-16T16:00:00+00:00",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
       "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
       "published": "2026-12-16T12:00:00+00:00",
@@ -2723,222 +3550,6 @@
       ],
       "tags": [
         "NCSC Guidance"
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-141875: Use after free",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141875",
-      "published": "2026-12-16T05:35:34+00:00",
-      "summary": "Information published.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-141830: Use after free",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141830",
-      "published": "2026-12-16T05:35:28+00:00",
-      "summary": "Information published.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-141770: Concurrent execution using shared resource with improper synchronization",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141770",
-      "published": "2026-12-16T05:35:23+00:00",
-      "summary": "Information published.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-141765: Use after free",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141765",
-      "published": "2026-12-16T05:35:15+00:00",
-      "summary": "Information published.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-141752: Use after free",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141752",
-      "published": "2026-12-16T05:35:09+00:00",
-      "summary": "Information published.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-141724: Use after free",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141724",
-      "published": "2026-12-16T05:35:02+00:00",
-      "summary": "Information published.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-141717: Use after free",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141717",
-      "published": "2026-12-16T05:34:54+00:00",
-      "summary": "Information published.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-141685: Use after free",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141685",
-      "published": "2026-12-16T05:34:48+00:00",
-      "summary": "Information published.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-141683: Use after free",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141683",
-      "published": "2026-12-16T05:34:43+00:00",
-      "summary": "Information published.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
       ]
     },
     {
@@ -3162,222 +3773,6 @@
           "label": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
           "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/"
         }
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-147965: Out of bounds write in Tint in Google Chrome on on Windows",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147965",
-      "published": "2026-12-15T16:00:00+00:00",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-147917: Confused deputy in Network in Google Chrome",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147917",
-      "published": "2026-12-15T16:00:00+00:00",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-147852: Improper input validation in FileSystem in Google Chrome",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147852",
-      "published": "2026-12-15T16:00:00+00:00",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-147988: Security issue in Desktop in Google Chrome",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147988",
-      "published": "2026-12-15T16:00:00+00:00",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-147918: UI misrepresentation in Browser in Google Chrome",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147918",
-      "published": "2026-12-15T16:00:00+00:00",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-147990: Missing authorization in Enterprise in Google Chrome",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147990",
-      "published": "2026-12-15T16:00:00+00:00",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-147853: Incorrect authorization in Paint in Google Chrome",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147853",
-      "published": "2026-12-15T16:00:00+00:00",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-148060: Type confusion in V8 in Google Chrome",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148060",
-      "published": "2026-12-15T16:00:00+00:00",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ]
-    },
-    {
-      "title": "Chromium CVE-2026-147991: Improper input validation in Sync in Google Chrome",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147991",
-      "published": "2026-12-15T16:00:00+00:00",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "author": "Microsoft",
-      "source": "Microsoft Security Response Center",
-      "source_id": "msrc",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
       ]
     },
     {
@@ -3979,49 +4374,6 @@
       ]
     },
     {
-      "title": "Addressing NemesIIS (CVE-2026-142748): upgrade guidance and Azure WAF mitigations",
-      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure/ba-p/4580359",
-      "published": "2026-12-13T19:57:16+00:00",
-      "summary": "Written in collaboration with yuvalpery​ Introduction On December 8, 2026, CVE-2026-142748, a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject...",
-      "author": "saikishor",
-      "source": "Azure Network Security",
-      "source_id": "network_security",
-      "source_group": "TechCommunity",
-      "source_kind": "techcommunity",
-      "vendor": "Microsoft",
-      "source_category": "Network Security",
-      "board_id": "azurenetworksecurityblog",
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ],
-      "body": "Written in collaboration with yuvalpery​ Introduction On December 8, 2026, CVE-2026-142748, a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject attacker-controlled code into the source that ASP.NET generates during dynamic compilation, potentially allowing unauthenticated attackers to execute arbitrary code. We strongly recommend that customers apply the latest .NET Framework security update to the servers hosting their own ASP.NET applications and restart them or update third-party ASP.NET-based applications to a version that includes the security fix, as applicable. Applying the .NET Framework security update is the primary way to fully remediate this vulnerability. For further details, refer to Microsoft's official security advisory. Azure Web Application Firewall (WAF) has developed mitigations designed to detect and block known HTTP-based exploitation patterns associated with this vulnerability, providing an additional layer of protection while customers apply the necessary security updates. These mitigations are intended to complement patching, not replace it. About CVE-2026-142748 CVE-2026-142748 is a code-injection vulnerability in the ASP.NET dynamic compilation pipeline. When an affected ASP.NET application processes a request whose URL path contains specially crafted characters, such as encoded quotation marks or line separators, those characters can break out of compiler directives in the generated source code. This can potentially allow attacker-controlled code to be compiled and executed on the server. Recommended action: Apply the latest .NET Framework security updates and update third-party ASP.NET-based applications to versions containing the security fix as soon as possible, then restart affected servers. Treat Azure WAF mitigations as supplementary protection, not as a substitute for patching. Azure WAF protection If you are unable to upgrade your ASP.NET application to a patched version immediately, apply the following mitigations in the interim. Note: If you are configuring the custom rule through the Azure portal, use the JSON-decoded match values provided below. Enter each regular expression as a separate match value. If you are deploying the rule using JSON, use the original rule definition instead. Azure Front Door Azure Front Door Standard and Premium { \"name\": \"CVE2028142748\",...",
-      "links": [
-        {
-          "label": "CVE-2026-142748",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
-        },
-        {
-          "label": "Microsoft's official security advisory.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
-        },
-        {
-          "label": "upgrade to Standard or Premium",
-          "url": "https://learn.microsoft.com/en-us/azure/frontdoor/migrate-tier"
-        },
-        {
-          "label": "upgrade to the latest ruleset version",
-          "url": "https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/upgrade-ruleset-version"
-        }
-      ]
-    },
-    {
       "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
       "published": "2026-12-12T03:20:24+00:00",
@@ -4436,45 +4788,6 @@
         {
           "label": "FrostyMorph deobfuscator",
           "url": "https://github.com/microsoft/MIRAGE/tree/main/projects/FrostyMorph/FrostyMorphDeobfuscator"
-        }
-      ]
-    },
-    {
-      "title": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations",
-      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-105519-upgrade-guidance-and-azure-waf/ba-p/4581166",
-      "published": "2026-12-11T00:24:48+00:00",
-      "summary": "Introduction On December 10, 2026, Microsoft released an out-of-band security update for CVE-2026-105519, a critical vulnerability affecting Internet Information Services (IIS) on supported versions of Windows and Windows Server. CVE-2026-105519 could allow an unauthenticated attacker to bypass...",
-      "author": "yuvalpery",
-      "source": "Azure Network Security",
-      "source_id": "network_security",
-      "source_group": "TechCommunity",
-      "source_kind": "techcommunity",
-      "vendor": "Microsoft",
-      "source_category": "Network Security",
-      "board_id": "azurenetworksecurityblog",
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ],
-      "body": "Introduction On December 10, 2026, Microsoft released an out-of-band security update for CVE-2026-105519, a critical vulnerability affecting Internet Information Services (IIS) on supported versions of Windows and Windows Server. CVE-2026-105519 could allow an unauthenticated attacker to bypass certain application access restrictions. We strongly recommend that customers install the latest Windows and .NET Framework security updates that apply to their configuration as soon as possible and complete any required restarts. Start with internet-facing IIS servers and systems that host sensitive or business-critical applications. Installing the security update is the primary way to fully remediate this vulnerability. For more details, see Microsoft's customer guidance About CVE-2026-105519 CVE-2026-105519 is a vulnerability in Internet Information Services (IIS) that could allow an unauthenticated attacker to bypass certain application access restrictions. Depending on how an application is configured, exploitation could expose sensitive information, allow access to protected functionality, cause a denial of service or lead to remote code execution. Recommended action: Install the applicable Windows and .NET Framework security updates as soon as possible, then complete any required restarts and confirm the updates were installed. Azure WAF protection To help mitigate CVE-2026-105519, customers should enable existing WAF managed rules 930100 and 930110 and configure the recommended custom rule on Azure Front Door, Azure Application Gateway, or Azure Application Gateway for Containers. These rules provide an additional layer of protection against known HTTP-based exploitation patterns but may not detect or block all exploitation attempts, including existing and future variants. WAF mitigations are not a substitute for patching, and customers should apply the security update as soon as possible. Azure Front Door Apply the following custom rule: { \"name\": \"CVE2026105519\", \"priority\": 10, \"enabledState\": \"Enabled\", \"ruleType\": \"MatchRule\", \"action\": \"Block\", \"rateLimitThreshold\": 0, \"rateLimitDurationInMinutes\": 1, \"matchConditions\": [ { \"matchVariable\": \"RequestUri\", \"operator\": \"RegEx\", \"negateCondition\": false, \"matchValue\": [ \"^[^?]*[/\\\\\\\\][(][a-z][(][^?]*[/\\\\\\\\][.][.][?]\" ], \"transforms\": [ \"UrlDecode\", \"Lowercase\" ] } ] } Azure Application Gateway and Application Gateway for Containers Apply the following custom rule: { \"name\": \"CVE2026105519\", \"priority\":...",
-      "links": [
-        {
-          "label": "security update",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
-        },
-        {
-          "label": "CVE-2026-105519",
-          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-105519"
-        },
-        {
-          "label": "Microsoft's customer guidance",
-          "url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519"
         }
       ]
     },
@@ -5277,37 +5590,6 @@
       ]
     },
     {
-      "title": "CORRECTION: CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-207-1-aws/",
-      "published": "2026-12-03T19:20:07+00:00",
-      "summary": "Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Box's check that refuses filesystem grants overlapping its own private state compared paths as text, so a grant that...",
-      "author": "aws@amazon.com",
-      "source": "AWS Security Bulletins",
-      "source_id": "aws_security",
-      "source_group": "Official AWS",
-      "source_kind": "rss",
-      "vendor": "AWS",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "aws-security",
-          "name": "AWS Security",
-          "score": 9
-        }
-      ],
-      "tags": [
-        "AWS Security"
-      ],
-      "body": "Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Box's check that refuses filesystem grants overlapping its own private state compared paths as text, so a grant that reaches that state through an alternate path spelling was accepted. Combined with replacement of the containment helper when a later launch rebuilds it, this might allow a local actor who controls a sandboxed workload to run code as the invoking user outside the sandbox. Impacted versions: < 0.2.0 Refer to the article for the most up-to-date and complete information.",
-      "links": [
-        {
-          "label": "Refer to the article",
-          "url": "https://aws.amazon.com/security/security-bulletins/2026-207-aws/"
-        }
-      ]
-    },
-    {
       "title": "Cryptographic agility: part of your PQC migration",
       "link": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
       "published": "2026-12-03T12:00:00+00:00",
@@ -5403,68 +5685,6 @@
         {
           "label": "“Software Supply Chain Attack via the Official SoftwareOK Website.”",
           "url": "https://asec.ahnlab.com/en/96827/"
-        }
-      ]
-    },
-    {
-      "title": "CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/",
-      "published": "2026-12-02T21:36:14+00:00",
-      "summary": "Bulletin ID: 2026-208-AWS Publication Date: 12/02/2026 12:00 PM PST Description: We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter....",
-      "author": "aws@amazon.com",
-      "source": "AWS Security Bulletins",
-      "source_id": "aws_security",
-      "source_group": "Official AWS",
-      "source_kind": "rss",
-      "vendor": "AWS",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "aws-security",
-          "name": "AWS Security",
-          "score": 9
-        }
-      ],
-      "tags": [
-        "AWS Security"
-      ],
-      "body": "Bulletin ID: 2026-208-AWS Publication Date: 12/02/2026 12:00 PM PST Description: We identified CVE-2026-142134, an issue in the workflow linting tools in AWS HealthOmics MCP Server. When linting a workflow, the server could load a Python file from the linted workflow bundle in place of the linter. This might allow an actor who supplies a crafted workflow bundle to run arbitrary code as the user running the MCP server. Impacted versions: >= 0.0.9 AND < 0.1.10 Refer to the article for the most up-to-date and complete information.",
-      "links": [
-        {
-          "label": "Refer to the article",
-          "url": "https://aws.amazon.com/security/security-bulletins/2026-208-aws/"
-        }
-      ]
-    },
-    {
-      "title": "CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-207-aws/",
-      "published": "2026-12-02T20:15:37+00:00",
-      "summary": "Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Box's check that refuses filesystem grants overlapping its own private state compared paths as text, so a grant that...",
-      "author": "aws@amazon.com",
-      "source": "AWS Security Bulletins",
-      "source_id": "aws_security",
-      "source_group": "Official AWS",
-      "source_kind": "rss",
-      "vendor": "AWS",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "aws-security",
-          "name": "AWS Security",
-          "score": 9
-        }
-      ],
-      "tags": [
-        "AWS Security"
-      ],
-      "body": "Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Box's check that refuses filesystem grants overlapping its own private state compared paths as text, so a grant that reaches that state through an alternate path spelling was accepted. Combined with replacement of the containment helper when a later launch rebuilds it, this might allow a local actor who controls a sandboxed workload to run code as the invoking user outside the sandbox. Impacted versions: < 0.2.0 Refer to the article for the most up-to-date and complete information.",
-      "links": [
-        {
-          "label": "Refer to the article",
-          "url": "https://aws.amazon.com/security/security-bulletins/2026-207-aws/"
         }
       ]
     },
@@ -5803,68 +6023,6 @@
         {
           "label": "Threat actors use agentic AI tooling to find and abuse exposed secrets",
           "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/"
-        }
-      ]
-    },
-    {
-      "title": "Issue with Language Servers for AWS - MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/",
-      "published": "2026-12-01T21:12:05+00:00",
-      "summary": "Bulletin ID: 2026-206-AWS Publication Date: 12/01/2026 12:00 PM PST Description: AWS identified five issues in Language Servers for AWS, the runtime behind the AI coding help in its IDE plugins (npm: @aws/lsp-codewhisperer) for Amazon Q Developer. Two affect the MCP server consent check, one...",
-      "author": "aws@amazon.com",
-      "source": "AWS Security Bulletins",
-      "source_id": "aws_security",
-      "source_group": "Official AWS",
-      "source_kind": "rss",
-      "vendor": "AWS",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "aws-security",
-          "name": "AWS Security",
-          "score": 9
-        }
-      ],
-      "tags": [
-        "AWS Security"
-      ],
-      "body": "Bulletin ID: 2026-206-AWS Publication Date: 12/01/2026 12:00 PM PST Description: AWS identified five issues in Language Servers for AWS, the runtime behind the AI coding help in its IDE plugins (npm: @aws/lsp-codewhisperer) for Amazon Q Developer. Two affect the MCP server consent check, one affects the code review tool, and two affect workspace boundary checks for symbolic links. All five are fixed in Language Servers for AWS 1.81.0 (npm @aws/lsp-codewhisperer 0.0.130). We recommend you upgrade to the latest version, keep your Amazon Q Developer IDE plugin up to date, and restart your IDE. If an installation has no network access or uses a pinned or fallback runtime, it might not update on its own. No workarounds are available. Refer to the article for the most up-to-date and complete information.",
-      "links": [
-        {
-          "label": "Refer to the article",
-          "url": "https://aws.amazon.com/security/security-bulletins/2026-206-aws/"
-        }
-      ]
-    },
-    {
-      "title": "CVE-2026-139820 - Relative path traversal in AWS postgresql-logfdw",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-205-aws/",
-      "published": "2026-12-01T19:45:30+00:00",
-      "summary": "Bulletin ID: 2026-205-AWS Publication Date: 12/01/2026 11:30 AM PST Description: postgresql-logfdw (log_fdw) is an open source PostgreSQL foreign data wrapper extension that exposes PostgreSQL log files as foreign tables that can be queried with SQL. We identified CVE-2026-139820, an issue in the...",
-      "author": "aws@amazon.com",
-      "source": "AWS Security Bulletins",
-      "source_id": "aws_security",
-      "source_group": "Official AWS",
-      "source_kind": "rss",
-      "vendor": "AWS",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "aws-security",
-          "name": "AWS Security",
-          "score": 9
-        }
-      ],
-      "tags": [
-        "AWS Security"
-      ],
-      "body": "Bulletin ID: 2026-205-AWS Publication Date: 12/01/2026 11:30 AM PST Description: postgresql-logfdw (log_fdw) is an open source PostgreSQL foreign data wrapper extension that exposes PostgreSQL log files as foreign tables that can be queried with SQL. We identified CVE-2026-139820, an issue in the foreign table file name validation in postgresql-logfdw (log_fdw) before version 1.5. A non-superuser role that has been granted log_fdw privileges might be able to read files outside the configured log directory that are readable by the database server process by supplying a crafted foreign table file name. Impacted versions: < 1.5 Refer to the article for the most up-to-date and complete information.",
-      "links": [
-        {
-          "label": "Refer to the article",
-          "url": "https://aws.amazon.com/security/security-bulletins/2026-205-aws/"
         }
       ]
     },
@@ -6386,30 +6544,6 @@
       ],
       "tags": [
         "Microsoft Message Center"
-      ]
-    },
-    {
-      "title": "SVD-2026-1112: Vulnerabilities in NGINX affecting Splunk Products - November 2026",
-      "link": "https://advisory.splunk.com/advisories/SVD-2026-1112",
-      "published": "2026-11-19T00:00:00+00:00",
-      "summary": "Splunk has completed its investigation and identified the products affected by the NGINX vulnerabilities.",
-      "author": "Splunk",
-      "source": "Splunk Security Advisories",
-      "source_id": "splunk_security",
-      "source_group": "Official Splunk",
-      "source_kind": "rss",
-      "vendor": "Splunk",
-      "source_category": "Security Advisories",
-      "board_id": null,
-      "products": [
-        {
-          "id": "splunk-security",
-          "name": "Splunk Security",
-          "score": 5
-        }
-      ],
-      "tags": [
-        "Splunk Security"
       ]
     }
   ]
