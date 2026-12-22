@@ -1,8 +1,83 @@
 {
   "site": "Security News",
-  "lastUpdated": "2026-12-22T00:12:55.446377+00:00",
+  "lastUpdated": "2026-12-22T13:42:37.757582+00:00",
   "totalArticles": 148,
   "articles": [
+    {
+      "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+      "published": "2026-12-22T02:00:00+00:00",
+      "summary": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation. The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog.",
+      "author": "Ron Pessner",
+      "source": "Microsoft Security Blog",
+      "source_id": "mssecurity",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Security Blog",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ],
+      "body": "Agentic offensive frameworks (AOFs) such as ARTEX are changing the speed, scale, and sophistication of cyberattacks. By using AI agents to automate portions of complex attack workflows and adapt their approaches, these frameworks can lower the technical barriers to executing attacks and help threat actors pursue multiple objectives simultaneously at unprecedented pace. Last week we shared insight into a specific ARTEX attack pattern and guidance for customers. This week, we share new insights into ARTEX-related activity and highlight how new capabilities in Microsoft Perception, alongside existing protections in Microsoft Defender, can help security teams identify exploitable weaknesses, uncover evidence of compromise, and take targeted action to address attacker persistence at machine speed. What we’re seeing Microsoft Threat Intelligence continues to observe both nation-state actors and cybercriminals using ARTEX and other AOFs to accelerate malicious activity. While these actors vary in technical sophistication, AOFs enable attackers to operate at greater scale, and can lower the barrier to entry for less-sophisticated threat actors. Between October 1, 2026, and December 21, 2026, analysis of internet-facing infrastructure identified 12,551 publicly accessible hosts potentially associated with ARTEX and its variants across 71 countries. These observations reflect the geographic distribution of potentially ARTEX-related hosting infrastructure, not the number of attacks, affected organizations, or the geographic origin of threat actors. Figure 1. Geographic distribution of observed ARTEX-related hosting infrastructure, October 1, 2026 through December 21, 2026. Source: Microsoft Threat Intelligence. Microsoft has also observed threat actors using AOFs to rapidly adapt their operations. In a software supply chain attack investigated in early December, Microsoft observed actors repeatedly revise and redistribute credential-collection scripts over a short period. The attack affected a large number of devices across many organizations. Microsoft assesses that an AOF may have been used in the operation, possibly a derivative of ARTEX. While these frameworks can enable more complex attacks, the underlying techniques are often familiar to defenders. Repeated execution and adaptation can generate observable patterns of activity that help security teams detect and investigate potential compromise, even as individual indicators of compromise (IOCs) change....",
+      "links": [
+        {
+          "label": "specific ARTEX attack pattern and guidance for customers",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/?utm_source=chatgpt.com"
+        },
+        {
+          "label": "Microsoft Perception",
+          "url": "https://www.microsoft.com/en-us/security/business/microsoft-perception-agentic-system"
+        },
+        {
+          "label": "Microsoft Defender",
+          "url": "https://www.microsoft.com/en-us/security/business/microsoft-defender"
+        },
+        {
+          "label": "software supply chain attack investigated in early December",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/?utm_source=chatgpt.com"
+        },
+        {
+          "label": "can help customers respond",
+          "url": "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/protect-against-agentic-offensive-frameworks-with-microsoft-defender-and-microso/4583399"
+        },
+        {
+          "label": "Perception trial",
+          "url": "https://security.microsoft.com/perception"
+        },
+        {
+          "label": "The Triage Agent",
+          "url": "https://learn.microsoft.com/en-us/security/agentic-security/triage-agent?tabs=email-alerts"
+        },
+        {
+          "label": "Attack Investigation Agent",
+          "url": "https://learn.microsoft.com/en-us/security/agentic-security/attack-investigation-agent"
+        },
+        {
+          "label": "our December 11, 2026 blog",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+        },
+        {
+          "label": "Protect against a threat",
+          "url": "https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-playbooks"
+        },
+        {
+          "label": "Identify attack paths and Assess identity risks",
+          "url": "https://learn.microsoft.com/en-us/security/agentic-security/operations/exposure-led#recon-agent-operating-card"
+        },
+        {
+          "label": "Investigate risky identities",
+          "url": "https://learn.microsoft.com/entra/id-protection/howto-identity-protection-investigate-risk"
+        }
+      ]
+    },
     {
       "title": "GCP-2026-101",
       "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-101",
@@ -1032,7 +1107,7 @@
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
       "published": "2026-12-21T16:48:41+00:00",
       "summary": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks appeared first on Microsoft...",
-      "author": "Microsoft Security Research",
+      "author": "Andres Ramos",
       "source": "Microsoft Security Blog",
       "source_id": "mssecurity",
       "source_group": "Official Microsoft",
@@ -4605,7 +4680,7 @@
       "tags": [
         "General Security"
       ],
-      "body": "In this article What's happeningARTEXASP.NET and IISWhat to do nowProtect against ASP.NET and IIS vulnerabilitiesScale protection against AI-powered attacks with agentic securitySecure your foundation to help prevent and mitigate AI-enabled attacks like ARTEXWhat to do if you've been compromisedAct now Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention. They work around the clock and pursue multiple paths of attack simultaneously. We’re now seeing that trend aimed at a specific, urgent target. Microsoft has directly observed attackers using ARTEX and other similar agentic frameworks to exploit NemesIIS, a critical vulnerability in ASP.NET, and we are tracking active exploitation of a separate critical vulnerability in Internet Information Services (IIS). Security updates are available for both vulnerabilities, but patching alone may not be enough. Attackers who obtain security keys and credentials could retain access even after updates are applied. Below we explain what is happening and three priorities to help protect your organization. What’s happening ARTEX ARTEX automates an attack from finding a weakness to gaining and expanding access. In one campaign, attackers went from initial targeting to highly privileged cloud access in less than three hours. The techniques are familiar, but the speed, scale and persistence are not. An AI agent can probe thousands of systems, retry as soon as something fails, and move to the next target before a security team has triaged the first alert. For more information, see our research and guidance on ARTEX and the FBI PSA and flash update. ASP.NET and IIS Microsoft is tracking active exploitation of two critical vulnerabilities affecting ASP.NET and IIS. We have observed ARTEX in many of the ASP.NET attacks we reviewed. Attackers adapt quickly to each environment, targeting sensitive data, application secrets, and credentials. If attackers obtain security keys, they could regain access even after the vulnerability is patched. You need to close both the vulnerability and any access an attacker has already gained. For detailed security and recovery guidance, see the Microsoft Threat Intelligence blog and the Microsoft Security Update...",
+      "body": "In this article What's happeningARTEXASP.NET and IISWhat to do nowProtect against ASP.NET and IIS vulnerabilitiesScale protection against AI-powered attacks with agentic securitySecure your foundation to help prevent and mitigate AI-enabled attacks like ARTEXWhat to do if you've been compromisedAct now Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention. They work around the clock and pursue multiple paths of attack simultaneously. We’re now seeing that trend aimed at a specific, urgent target. Microsoft has directly observed attackers using ARTEX and other similar agentic frameworks to exploit NemesIIS, a critical vulnerability in ASP.NET, and we are tracking active exploitation of a separate critical vulnerability in Internet Information Services (IIS). Security updates are available for both vulnerabilities, but patching alone may not be enough. Attackers who obtain security keys and credentials could retain access even after updates are applied. Below we explain what is happening and three priorities to help protect your organization. Updated December 21, 2026: Microsoft Threat Intelligence continues to observe threat actors using ARTEX and other agentic offensive frameworks to accelerate and adapt their attacks. In response, Microsoft is accelerating the introduction of new agentic security capabilities to help organizations validate exploitable weaknesses, hunt for evidence of compromise, accelerate investigations, and address persistent attacker access. Read more about our latest threat intelligence findings and new agentic defenses against ARTEX. What’s happening ARTEX ARTEX automates an attack from finding a weakness to gaining and expanding access. In one campaign, attackers went from initial targeting to highly privileged cloud access in less than three hours. The techniques are familiar, but the speed, scale and persistence are not. An AI agent can probe thousands of systems, retry as soon as something fails, and move to the next target before a security team has triaged the first alert. For more information, see our research and guidance on ARTEX and the FBI PSA and flash update. ASP.NET and IIS Microsoft is tracking active exploitation of two critical...",
       "links": [
         {
           "label": "What's happening",
@@ -4644,16 +4719,16 @@
           "url": "https://www.microsoft.com/en-us/security/blog/feed/#act-now"
         },
         {
+          "label": "latest threat intelligence findings and new agentic defenses against ARTEX",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/?utm_source=chatgpt.com"
+        },
+        {
           "label": "ARTEX",
           "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
         },
         {
           "label": "FBI PSA",
           "url": "https://www.ic3.gov/PSA/2026/PSA261205"
-        },
-        {
-          "label": "flash update",
-          "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
         }
       ]
     },
@@ -5025,81 +5100,6 @@
       ],
       "body": "Published: 2026-12-11Description Description Severity Notes It was possible for an authenticated attacker with permissions in their own Google Cloud project to send a malformed request to modify GitHub Enterprise/GitHub installation resources in another project without having the required Identity and Access Management permissions on the target project. What should I do? This issue has been patched and no action is needed. High CVE-2026-126056",
       "links": []
-    },
-    {
-      "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
-      "link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
-      "published": "2026-12-10T20:37:18+00:00",
-      "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on Microsoft Security...",
-      "author": "Microsoft Security Team",
-      "source": "Microsoft Security Blog",
-      "source_id": "mssecurity",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Security Blog",
-      "board_id": null,
-      "products": [
-        {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
-        }
-      ],
-      "tags": [
-        "General Security"
-      ],
-      "body": "Microsoft Perception is our multi-agent security system that coordinates red, blue, and green team agents to help detect, investigate, and remediate threats at machine speed while keeping humans in control. In a matter of weeks, ARTEX went from an open-source GitHub project to a working attack tool used by cybercriminals. In our recent ARTEX analysis, Perception turned a single threat report into exposure checks, detections, and prioritized fixes. As attackers accelerate, security teams need to keep pace. But adopting agentic security is about more than turning on new technology. It means finding where agents add the most value, building them into everyday operations, and measuring the impact. Microsoft Perception changes how that work gets done. Instead of coordinating individual tasks across agents and tools, your team sets the security objective. Specialized agents and ready-to-use playbooks then help discover, understand, and mitigate threats and exposure. Your team keeps control of critical decisions. Figure 1. Your team sets the objective and approves actions. Specialized agents share context and build on each other’s findings. Today, we’re introducing the Microsoft Perception Operations Guide, a practical framework to help security teams move from initial adoption to measurable security outcomes. In this blog, we’ll walk through five key steps for putting Perception to work: Establish operational readiness. Start with high-value SOC scenarios. Expand into proactive protection. Validate adoption in the first week. Measure impact and scale adoption. Step 1: Establish operational readiness Before you run your first playbook, complete the following readiness checks and assign a clear owner to each: Availability, licensing, and data: Platform administrators confirm the getting-started requirements and agent prerequisites outlined in the Microsoft Perception documentation. Permissions and access: Administrators configure agent access and ensure analysts have the required permissions to run playbooks and review sessions. Next, establish clear ownership for reviewing findings, approving actions, executing changes, and verifying outcomes. Align on how your team will measure success as you bring Perception into everyday security operations. Step 2: Start with high-value SOC scenarios Start in your SOC with alert triage and attack investigation. Figure 2 shows the playbooks for each starting point and the teams that use them. Figure 2. Three starting points...",
-      "links": [
-        {
-          "label": "recent ARTEX analysis",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/"
-        },
-        {
-          "label": "Microsoft Perception Operations Guide",
-          "url": "https://aka.ms/perceptionOpsGuide"
-        },
-        {
-          "label": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-micr...",
-          "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424#community-4580424-toc-hId-1367953341"
-        },
-        {
-          "label": "Microsoft Perception documentation",
-          "url": "https://learn.microsoft.com/security/agentic-security/agentic-security-get-started"
-        },
-        {
-          "label": "required permissions",
-          "url": "https://learn.microsoft.com/security/agentic-security/agentic-security-permissions"
-        },
-        {
-          "label": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-micr...",
-          "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424#community-4580424-toc-hId--439501122"
-        },
-        {
-          "label": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-micr...",
-          "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424#community-4580424-toc-hId-2048011711"
-        },
-        {
-          "label": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-micr...",
-          "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424#community-4580424-toc-hId-240557248"
-        },
-        {
-          "label": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-micr...",
-          "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424#community-4580424-toc-hId--1566897215"
-        },
-        {
-          "label": "cost management",
-          "url": "https://learn.microsoft.com/security/agentic-security/agentic-security-manage-costs"
-        },
-        {
-          "label": "Perception cost estimator",
-          "url": "https://aka.ms/perceptioncostestimator"
-        },
-        {
-          "label": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-micr...",
-          "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424#community-4580424-toc-hId-920615618"
-        }
-      ]
     },
     {
       "title": "Isolating AI agent code execution with Azure Container Apps sandboxes and Azure Kubernetes Service",
