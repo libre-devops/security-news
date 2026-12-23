@@ -1,8 +1,214 @@
 {
   "site": "Security News",
-  "lastUpdated": "2026-12-22T22:50:47.775210+00:00",
-  "totalArticles": 150,
+  "lastUpdated": "2026-12-23T05:23:11.336616+00:00",
+  "totalArticles": 153,
   "articles": [
+    {
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "published": "2026-12-23T03:35:12+00:00",
+      "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first...",
+      "author": "Vaibhav Krishna",
+      "source": "Microsoft Security Blog",
+      "source_id": "mssecurity",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Security Blog",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ],
+      "body": "In this article Attack chain overviewCampaign timelineMicrosoft Perception: protect against AI-powered attacks with agentic securityMitigation and protection guidance Since December 18, 2026, Microsoft Defender Experts investigated a campaign targeting Ivanti’s service principals and application integrations normally created under Microsoft Entra ID tenants. Ivanti has confirmed that a database storing credentials that customers shared with Ivanti IT Service Management (ITSM) was accessed, and it has suspended its ITSM cloud environments while it investigates. Microsoft tracks this activity as Storm-3429, a designation for the threat actor responsible for this emerging cluster of activity and we assess that the actor used an agentic offensive framework (AOF) to automate it. During this campaign, Defender Experts observed Storm-3429 sign in to the Entra ID tenants and, in many cases, map users, roles, and applications through Microsoft Graph, along with managed devices where the application’s permissions allowed it. Additionally, the threat actor searched mailboxes for passwords and secrets and retrieved selected messages. In some tenants, it also added client secrets and certificates to other applications and later signed in with them, and where the compromised applications had access to Azure resources, it retrieved storage account keys and Azure Kubernetes Service (AKS) cluster credentials. Organizations should investigate and remove any unauthorized access because the affected applications are registered in their own Microsoft Entra ID tenants and cannot be disabled or have their credentials rotated by Ivanti. Microsoft Perception, our multi-agent security system, coordinates specialized security agents through ready-to-use playbooks to help defenders assess and reduce exposure to AOF-driven attacks, accelerate investigation and response, and prioritize remediation while keeping humans in control. The hunting queries, response guidance, and Microsoft Defender XDR alerts in this blog can help identify and remediate this activity. Attack chain overview Figure 1: Storm-3429 attack chain: Compromised Ivanti credentials enabled reconnaissance, persistence, Azure credential access, and email collection. Credential exposure: Ivanti reports that a database containing credentials that customers shared with Ivanti ITSM was accessed. Initial access: The actor signs in to Microsoft Entra ID as organizations’ Ivanti integrations by using their client secrets, from...",
+      "links": [
+        {
+          "label": "Attack chain overview",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#attack-chain-overview"
+        },
+        {
+          "label": "Campaign timeline",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#campaign-timeline"
+        },
+        {
+          "label": "Microsoft Perception: protect against AI-powered attacks with agentic security",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#microsoft-perception-protect-against-ai-powered-attacks-with-agentic-security"
+        },
+        {
+          "label": "Mitigation and protection guidance",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#mitigation-and-protection-guidance"
+        },
+        {
+          "label": "Ivanti has confirmed",
+          "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+        },
+        {
+          "label": "formerly Ivanti Neurons for ITSM",
+          "url": "https://hub.ivanti.com/s/article/Ivanti-ITSM?language=en_US"
+        },
+        {
+          "label": "stores the application’s client ID, tenant ID, and secret in Ivanti ITSM",
+          "url": "https://docs.ivanti.com/neurons-for-itsm/admin-user-help/enu/latest/working-with-email-servers"
+        },
+        {
+          "label": "Perception",
+          "url": "https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-overview"
+        },
+        {
+          "label": "Defending against ARTEX with Microsoft Perception",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/"
+        },
+        {
+          "label": "Work with playbooks in Perception",
+          "url": "https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-playbooks"
+        },
+        {
+          "label": "Perception Operations Guide",
+          "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424"
+        },
+        {
+          "label": "enterprise applications",
+          "url": "https://learn.microsoft.com/entra/identity/enterprise-apps/view-applications-portal"
+        }
+      ]
+    },
+    {
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "published": "2026-12-23T02:43:08+00:00",
+      "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog.",
+      "author": "Himanshu Singh",
+      "source": "Microsoft Security Blog",
+      "source_id": "mssecurity",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Security Blog",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ],
+      "body": "In this article How the exploit worksWhat we're seeingPotential attack pathMitigation and protection guidanceReferences On December 17, 2026, the Node.js project disclosed CVE-2026-143945, a critical memory corruption vulnerability affecting the JSON.parse() function in Node.js 26. The vulnerability allows unauthenticated attackers to crash affected applications and, under specific conditions, execute code on the server. Attackers need only the ability to send JSON to an affected application to trigger the vulnerability. The OpenJS Foundation, which assigned the CVE, rates it 9.8 (Critical) under CVSS 3.0. Exploitation requires neither privileges nor user interaction. Microsoft has not observed exploitation of this vulnerability or any related compromise in customer environments, and the Node.js project has not reported exploitation in the wild. Public proof-of-concept code demonstrates that attackers can crash a vulnerable application with a single request. The Node.js security team also reproduced a privately reported remote code execution (RCE) exploit that requires specific application and deployment conditions. Attackers would need to modify that exploit to target other Node.js builds. Given the public availability of denial-of-service exploit code and the more restrictive requirements of the demonstrated RCE exploit, we assess that denial-of-service attacks likely present a more immediate threat. The threat of RCE could increase if attackers develop more reliable exploits that work across different Node.js builds and application configurations. Organizations should prioritize internet-facing Node.js applications that accept JSON from unauthenticated users, particularly those supporting business-critical services. Upgrading is the only fix. Upgrade Node.js 26 to version 26.15.1 or later and Node.js 27 alpha builds to 27.0.0-alpha.0.4.0 or later, restart every Node.js process, and rebuild containers that use a vulnerable base image. Until every process runs a fixed version, Microsoft Defender helps you find vulnerable runtimes, prioritize internet-facing workloads, and detect attack activity. Customers who use Microsoft Perception can run the Protect against a threat playbook on the threat analytics report for this vulnerability to check their exposure and detection coverage and get a prioritized list of fixes. In this blog, we explain how the vulnerability works, what we’re seeing, and what an attack could look like. We also share protection,...",
+      "links": [
+        {
+          "label": "How the exploit works",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#how-the-exploit-works"
+        },
+        {
+          "label": "What we're seeing",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#what-we-re-seeing"
+        },
+        {
+          "label": "Potential attack path",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#potential-attack-path"
+        },
+        {
+          "label": "Mitigation and protection guidance",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#mitigation-and-protection-guidance"
+        },
+        {
+          "label": "References",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#references"
+        },
+        {
+          "label": "CVE-2026-143945",
+          "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+        },
+        {
+          "label": "Microsoft Perception",
+          "url": "https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-overview"
+        },
+        {
+          "label": "Protect against a threat playbook",
+          "url": "https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-playbooks"
+        },
+        {
+          "label": "Microsoft Security Copilot in Microsoft Defender",
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/security-copilot-in-microsoft-365-defender"
+        },
+        {
+          "label": "Vulnerability Profile: CVE-2026-143945 – Critical Node.js memory corruption vulnerability",
+          "url": "https://security.microsoft.com/threatanalytics3/d77e597f-eb4b-473c-a39e-400472f6b000/analystreport"
+        },
+        {
+          "label": "T1190 Exploit Public-Facing Application",
+          "url": "https://attack.mitre.org/techniques/T1190/"
+        },
+        {
+          "label": "T1499.004 Endpoint Denial of Service: Application or System Exploitation",
+          "url": "https://attack.mitre.org/techniques/T1499/004/"
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Purview: Data Loss Prevention for Microsoft Cowork",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=583635",
+      "published": "2026-12-23T00:15:15+00:00",
+      "summary": "Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork, allowing data security admins to use a single policy across Microsoft 365 Copilot and Cowork. This integration helps protect sensitive AI interactions by: Preventing the use of labeled knowledge sources Blocking prompts...",
+      "author": "Microsoft",
+      "source": "Microsoft 365 Roadmap",
+      "source_id": "m365_roadmap",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Roadmap",
+      "board_id": null,
+      "products": [
+        {
+          "id": "purview",
+          "name": "Microsoft Purview",
+          "score": 11
+        }
+      ],
+      "tags": [
+        "Microsoft Purview"
+      ],
+      "body": "Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork, allowing data security admins to use a single policy across Microsoft 365 Copilot and Cowork. This integration helps protect sensitive AI interactions by: Preventing the use of labeled knowledge sources Blocking prompts that contain supported sensitive information types Restricting sensitive prompts from being sent to Bing for web search GA date: January CY2027",
+      "links": []
+    },
+    {
+      "title": "Microsoft Purview: Data Loss Prevention-Data Security for non-Microsoft connected apps",
+      "link": "https://www.microsoft.com/microsoft-365/roadmap?id=575286",
+      "published": "2026-12-23T00:13:34+00:00",
+      "summary": "Microsoft Purview Data Loss Prevention and Auto-labeling capabilities extend to non-Microsoft connected app ie Google Workspace, Box, Dropbox, Salesforce, ServiceNow, AWS, Cisco Webex. The conditions and applications supported for each of these applications vary.GA date: March CY2027",
+      "author": "Microsoft",
+      "source": "Microsoft 365 Roadmap",
+      "source_id": "m365_roadmap",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Roadmap",
+      "board_id": null,
+      "products": [
+        {
+          "id": "purview",
+          "name": "Microsoft Purview",
+          "score": 11
+        },
+        {
+          "id": "aws-security",
+          "name": "AWS Security",
+          "score": 4
+        }
+      ],
+      "tags": [
+        "Microsoft Purview",
+        "AWS Security"
+      ]
+    },
     {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
@@ -4980,44 +5186,44 @@
       "published": "2026-12-11T21:40:18+00:00",
       "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and...",
       "author": "Microsoft Security Research",
-      "source": "Microsoft Security Blog",
-      "source_id": "mssecurity",
+      "source": "Microsoft Threat Intelligence",
+      "source_id": "threat_intel",
       "source_group": "Official Microsoft",
       "source_kind": "rss",
       "vendor": "Microsoft",
-      "source_category": "Security Blog",
+      "source_category": "Threat Intelligence",
       "board_id": null,
       "products": [
         {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
+          "id": "threat-intelligence",
+          "name": "Threat Intelligence",
+          "score": 5
         }
       ],
       "tags": [
-        "General Security"
+        "Threat Intelligence"
       ],
       "body": "In this article Immediate actionsObserved activityProtection and Mitigation GuidanceScale protection against AI-powered attacks with agentic securityReferences December 15, 2026, update: Microsoft threat intelligence has observed a self-propagating worm exploiting NemesIIS (CVE-2026-142748) to target vulnerable, internet-facing IIS servers running ASP.NET on .NET Framework. After successfully exploiting a server, the worm establishes persistence, scans for additional vulnerable IIS servers, and attempts to exploit them to continue the propagation cycle. The newly observed activity expands the threat posed by NemesIIS by enabling automated propagation from compromised servers. The campaign uses a loader to install the worm and establish persistence, while the worm identifies additional targets, exploits vulnerable servers, and deploys the malicious payload to continue spreading. We are updating this blog to provide details on this self-propagating activity, along with new Microsoft Defender detections, indicators of compromise, advanced hunting guidance, and updated recommendations to help organizations identify, contain, and remediate affected systems. Microsoft is tracking active exploitation of CVE-2026-142748, a critical vulnerability affecting ASP.NET on Microsoft .NET Framework, and CVE-2026-105519, a separate critical vulnerability affecting Internet Information Services (IIS). CVE-2026-142748, tracked as NemesIIS, is a remote code execution (RCE) vulnerability in the ASP.NET runtime compilation pipeline of .NET Framework. Microsoft released the patch for the vulnerability in its December 8, 2026 security updates. CVE-2026-105519 is a vulnerability in Internet Information Service (IIS) that can allow an unauthenticated attacker to bypass application access restrictions and, in some configurations, achieve RCE. Microsoft released the patch in an out-of-band (OOB) update on December 10, 2026. Microsoft Threat Intelligence analysts directly observed the use of ARTEX, an agentic offensive framework (AOF), in many of the attacks exploiting CVE-2026-142748, alongside other unidentified frameworks. AOFs combine vulnerability scanning, exploitation, and post-breach activity into fast, repeatable workflows that can adapt when initial attempts fail. Given the growing use of AOFs and their capacity to conduct mass exploitation quickly, we assess that threat actors are highly likely to use AOFs to similarly accelerate exploitation of CVE-2026-105519. In this...",
       "links": [
         {
           "label": "Immediate actions",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#immediate-actions"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#immediate-actions"
         },
         {
           "label": "Observed activity",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#observed-activity"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#observed-activity"
         },
         {
           "label": "Protection and Mitigation Guidance",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#protection-and-mitigation-guidance"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#protection-and-mitigation-guidance"
         },
         {
           "label": "Scale protection against AI-powered attacks with agentic security",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#scale-protection-against-ai-powered-attacks-with-agentic-security"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#scale-protection-against-ai-powered-attacks-with-agentic-security"
         },
         {
           "label": "References",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#references"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#references"
         },
         {
           "label": "CVE-2026-142748",
@@ -5086,52 +5292,52 @@
       "published": "2026-12-11T17:00:00+00:00",
       "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to...",
       "author": "Microsoft Threat Intelligence",
-      "source": "Microsoft Security Blog",
-      "source_id": "mssecurity",
+      "source": "Microsoft Threat Intelligence",
+      "source_id": "threat_intel",
       "source_group": "Official Microsoft",
       "source_kind": "rss",
       "vendor": "Microsoft",
-      "source_category": "Security Blog",
+      "source_category": "Threat Intelligence",
       "board_id": null,
       "products": [
         {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
+          "id": "threat-intelligence",
+          "name": "Threat Intelligence",
+          "score": 5
         }
       ],
       "tags": [
-        "General Security"
+        "Threat Intelligence"
       ],
       "body": "In this article ShadowWraith backdoorFrostyStashObfuscation through FrostyMorphWho is Secret Blizzard?Mitigation and protection guidanceMicrosoft Defender detectionsIndicators of compromise To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection. We have previously published a breakdown of Secret Blizzard’s .NET malware family Kazuar, a highly modular peer-to-peer (P2P) botnet ecosystem designed to enable persistent, covert access to target environments. In this blog, we provide an in-depth analysis of another set of the threat actor’s .NET malware tooling, including the backdoor ShadowWraith, the multi-component framework FrostyStash (also known as STOCKSTAY), and a custom obfuscator we dubbed FrostyMorph (also known as K1MORPHER). ShadowWraith is used by Storm-2453, who Microsoft assesses with moderate confidence is a sub-cluster of Secret Blizzard that mainly focuses on networks in Asia and the Middle East. FrostyStash, meanwhile, is used by Secret Blizzard’s Kazuar sub-cluster, which primarily targets networks in Europe, Asia and South America. Both sub-clusters actively target networks in Ukraine, where a significant portion of Secret Blizzard’s current operations are concentrated. By providing this analysis, Microsoft Threat Intelligence aims to help defenders and researchers understand the relationships between these tools, recognize their behavior, and investigate related activity. We also provide protection guidance to mitigate the impact of these threats, as well as detection and hunting guidance to help organizations identify and respond to attacks. ShadowWraith backdoor ShadowWraith is a 64-bit Windows executable written in .NET designed for flexibility and stealth. This multi-stage backdoor is capable of dynamically compiling and executing .NET source code, making it a highly adaptable tool for espionage and command-and-control (C2) operations. The backdoor stands out from other .NET malware through its emphasis on building a robust, highly secure communication channel and its flexibility to either execute code on demand or persist modules in-memory for reusability. For the following technical deep dive, we are focusing on the...",
       "links": [
         {
           "label": "ShadowWraith backdoor",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#shadowwraith-backdoor"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#shadowwraith-backdoor"
         },
         {
           "label": "FrostyStash",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#frostystash"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#frostystash"
         },
         {
           "label": "Obfuscation through FrostyMorph",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#obfuscation-through-frostymorph"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#obfuscation-through-frostymorph"
         },
         {
           "label": "Who is Secret Blizzard?",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#who-is-secret-blizzard"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#who-is-secret-blizzard"
         },
         {
           "label": "Mitigation and protection guidance",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#mitigation-and-protection-guidance"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#mitigation-and-protection-guidance"
         },
         {
           "label": "Microsoft Defender detections",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#microsoft-defender-detections"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#microsoft-defender-detections"
         },
         {
           "label": "Indicators of compromise",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#indicators-of-compromise"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#indicators-of-compromise"
         },
         {
           "label": "Secret Blizzard",
@@ -6419,81 +6625,6 @@
         {
           "label": "Cato Networks for Microsoft Sentinel",
           "url": "https://securitystore.microsoft.com/solutions/catonetworks.cato-networks-sentinel-ccf-push"
-        }
-      ]
-    },
-    {
-      "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-      "published": "2026-11-25T18:09:06+00:00",
-      "summary": "The agentic offensive framework (AOF) ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation. The...",
-      "author": "Microsoft Threat Intelligence",
-      "source": "Microsoft Threat Intelligence",
-      "source_id": "threat_intel",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Threat Intelligence",
-      "board_id": null,
-      "products": [
-        {
-          "id": "threat-intelligence",
-          "name": "Threat Intelligence",
-          "score": 5
-        }
-      ],
-      "tags": [
-        "Threat Intelligence"
-      ],
-      "body": "In this article ARTEX: Publicly available AOFAI agent architectureCapabilitiesIdentifying ARTEX network activityIdentifying ARTEX system activityMitigation and protection guidanceMicrosoft Defender detectionsHuntingMITRE ATT&CK techniques Since its release in July 2026, the agentic offensive framework (AOF) ARTEX has been abused by many threat actors to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation. As of November 2026, Microsoft Threat Intelligence has observed both state-sponsored and financially motivated threat actors such as Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon integrating ARTEX into their tooling. In the past few weeks, we’ve reported several distinct campaigns that abused ARTEX to search public repositories for exposed secrets, enable supply chain compromise, and scan internet-facing systems for exploitation. These campaigns illustrate how threat actors use ARTEX to automate various stages of the attack chain. Threat actors define scope and targets for ARTEX, which then uses AI agents to set verifiable goals, define tactical steps for each stage of the operation, use tools to attack targets, create graphs to track discovered systems and results of actions, and report back to the threat actor. Depending on the threat actor’s configuration and the target’s defenses, ARTEX can advance from reconnaissance to persistent, privileged access to a target organization in a matter of minutes. ARTEX does not introduce new attack techniques; it uses common, pre-existing penetration testing tools and techniques. ARTEX does sometimes transmit distinctive characteristics associated with its integrated penetration testing tools. However, threat actors using ARTEX can and do vary network indicators like source IP address or user agent string, especially to bypass static or simple signature-based detection and blocking. The most reliable and durable signal of ARTEX activity is behavioral: ARTEX sends a wide variety of requests in a brief time and retries variations on the same technique or moves on to next-stage actions at machine speed. In this blog, we’re sharing a detailed breakdown of ARTEX, including its architecture and capabilities, as well as guidance for identifying related network and system activity. Microsoft disrupts and contains threats posed by ARTEX-enabled attacks across the Microsoft Defender suite of products. Defenders can...",
-      "links": [
-        {
-          "label": "ARTEX: Publicly available AOF",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#artex-publicly-available-aof"
-        },
-        {
-          "label": "AI agent architecture",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#ai-agent-architecture"
-        },
-        {
-          "label": "Capabilities",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#capabilities"
-        },
-        {
-          "label": "Identifying ARTEX network activity",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#identifying-artex-network-activity"
-        },
-        {
-          "label": "Identifying ARTEX system activity",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#identifying-artex-system-activity"
-        },
-        {
-          "label": "Mitigation and protection guidance",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#mitigation-and-protection-guidance"
-        },
-        {
-          "label": "Microsoft Defender detections",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#microsoft-defender-detections"
-        },
-        {
-          "label": "Hunting",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#hunting"
-        },
-        {
-          "label": "MITRE ATT&CK techniques",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#mitre-att-ck-techniques"
-        },
-        {
-          "label": "Storm-0940",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
-        },
-        {
-          "label": "Storm-3358",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/"
-        },
-        {
-          "label": "Onyx Sleet",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/"
         }
       ]
     },
