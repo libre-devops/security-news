@@ -1,8 +1,50 @@
 {
   "site": "Security News",
-  "lastUpdated": "2026-12-24T13:30:42.047233+00:00",
+  "lastUpdated": "2026-12-24T22:36:20.263842+00:00",
   "totalArticles": 147,
   "articles": [
+    {
+      "title": "iOS 27: Blocked websites may remain accessible in Microsoft Defender for Endpoint",
+      "link": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1603750",
+      "published": "2026-12-24T19:36:55.893000+00:00",
+      "summary": "[What and Why:]On iOS 27, websites blocked by Microsoft Defender for Endpoint Web Protection may still open in the browser.This behavior is associated with Apple's new Connectivity Assist feature, which can switch website requests from Wi-Fi to cellular data, and open a website blocked by Web...",
+      "author": "Microsoft",
+      "source": "Microsoft 365 Message Center",
+      "source_id": "message_center",
+      "source_group": "Official Microsoft",
+      "source_kind": "graph",
+      "vendor": "Microsoft",
+      "source_category": "Service Announcements",
+      "board_id": null,
+      "message_id": "MC1603750",
+      "services": [
+        "Microsoft Defender XDR"
+      ],
+      "body": "[What and Why:]On iOS 27, websites blocked by Microsoft Defender for Endpoint Web Protection may still open in the browser.This behavior is associated with Apple's new Connectivity Assist feature, which can switch website requests from Wi-Fi to cellular data, and open a website blocked by Web Protection.[Rollout Schedule:]This is an ongoing issue affecting devices running iOS 27 with Connectivity Assist enabled. There is currently no established fix timeline. This advisory will remain active while the issue is ongoing.[Impact on Your Organization:]This issue will happen when:Device is running iOS 27+ version.Web protection is enabled.Both Wi-Fi and mobile data are turned on.Connectivity Assist is enabled.Under these conditions, phishing, malicious, or organization-blocked websites may remain accessible despite Defender reporting them as blocked.[Action Required/Recommendations:]Keep Defender Web Protection enabled and ask end users to turn off Connectivity Assist by following these steps:Open Settings on their devices.Tap Wi-Fi.Turn off Connectivity Assist for the device-level setting on this page.Then tap the ⓘ next to each connected Wi-Fi network.Turn off Connectivity Assist for each Wi-Fi network.This is a device-level setting that end users will need to change on their own devices; admins should communicate this guidance to affected end users.[Compliance considerations:]This is a security behavior advisory about an Apple iOS 27 platform feature (Connectivity Assist) that can bypass Microsoft Defender for Endpoint Web Protection blocks. No new customer data is stored or processed by Microsoft as part of this change; the recommended mitigation (disabling Connectivity Assist) is a device-level configuration performed by end users/admins outside Microsoft 365 services.",
+      "links": [],
+      "products": [
+        {
+          "id": "message-center",
+          "name": "Microsoft Message Center",
+          "score": 10
+        },
+        {
+          "id": "defender-xdr",
+          "name": "Microsoft Defender XDR",
+          "score": 11
+        },
+        {
+          "id": "defender-endpoint",
+          "name": "Microsoft Defender for Endpoint",
+          "score": 11
+        }
+      ],
+      "tags": [
+        "Microsoft Message Center",
+        "Microsoft Defender XDR",
+        "Microsoft Defender for Endpoint"
+      ]
+    },
     {
       "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
@@ -1159,48 +1201,6 @@
           "label": "Microsoft's customer guidance",
           "url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519"
         }
-      ]
-    },
-    {
-      "title": "iOS 27: Blocked websites may remain accessible in Microsoft Defender for Endpoint",
-      "link": "https://admin.microsoft.com/#/MessageCenter/:/messages/MC1603750",
-      "published": "2026-12-23T04:48:33.363000+00:00",
-      "summary": "[Introduction]On iOS 27, websites blocked by Microsoft Defender for Endpoint Web Protection may still open in the browser.This behavior is associated with Apple's new Connectivity Assist feature, which can switch website requests from Wi-Fi to cellular data, and open a website blocked by Web...",
-      "author": "Microsoft",
-      "source": "Microsoft 365 Message Center",
-      "source_id": "message_center",
-      "source_group": "Official Microsoft",
-      "source_kind": "graph",
-      "vendor": "Microsoft",
-      "source_category": "Service Announcements",
-      "board_id": null,
-      "message_id": "MC1603750",
-      "services": [
-        "Microsoft Defender XDR"
-      ],
-      "body": "[Introduction]On iOS 27, websites blocked by Microsoft Defender for Endpoint Web Protection may still open in the browser.This behavior is associated with Apple's new Connectivity Assist feature, which can switch website requests from Wi-Fi to cellular data, and open a website blocked by Web Protection.[When this will happen:]This is an ongoing issue affecting devices running iOS 27 with Connectivity Assist enabled. Apple has confirmed they are working on a fix, but no fix timeline has been established yet. This advisory will remain active while the issue is ongoing.[How this will affect your organization:]This issue will happen when:Device is running iOS 27+ version.Web protection is enabled.Both Wi-Fi and mobile data are turned on.Connectivity Assist is enabled.Under these conditions, phishing, malicious, or organization-blocked websites may remain accessible despite Defender reporting them as blocked.[What you need to do to prepare:]Keep Defender Web Protection enabled and ask end users to turn off Connectivity Assist by following these steps:Open Settings on their devices.Tap Wi-Fi.Turn off Connectivity Assist for the device-level setting on this page.Then tap the ⓘ next to each connected Wi-Fi network.Turn off Connectivity Assist for each Wi-Fi network.This is a device-level setting that end users will need to change on their own devices; admins should communicate this guidance to affected end users.[Compliance considerations:]This is a security behavior advisory about an Apple iOS 27 platform feature (Connectivity Assist) that can bypass Microsoft Defender for Endpoint Web Protection blocks. No new customer data is stored or processed by Microsoft as part of this change; the recommended mitigation (disabling Connectivity Assist) is a device-level configuration performed by end users/admins outside Microsoft 365 services.",
-      "links": [],
-      "products": [
-        {
-          "id": "message-center",
-          "name": "Microsoft Message Center",
-          "score": 10
-        },
-        {
-          "id": "defender-xdr",
-          "name": "Microsoft Defender XDR",
-          "score": 11
-        },
-        {
-          "id": "defender-endpoint",
-          "name": "Microsoft Defender for Endpoint",
-          "score": 11
-        }
-      ],
-      "tags": [
-        "Microsoft Message Center",
-        "Microsoft Defender XDR",
-        "Microsoft Defender for Endpoint"
       ]
     },
     {
