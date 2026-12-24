@@ -1,8 +1,83 @@
 {
   "site": "Security News",
-  "lastUpdated": "2026-12-23T22:41:25.577221+00:00",
+  "lastUpdated": "2026-12-24T05:28:31.339452+00:00",
   "totalArticles": 149,
   "articles": [
+    {
+      "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "published": "2026-12-23T22:22:29+00:00",
+      "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared first on Microsoft...",
+      "author": "Microsoft Threat Intelligence",
+      "source": "Microsoft Security Blog",
+      "source_id": "mssecurity",
+      "source_group": "Official Microsoft",
+      "source_kind": "rss",
+      "vendor": "Microsoft",
+      "source_category": "Security Blog",
+      "board_id": null,
+      "products": [
+        {
+          "id": "general-security",
+          "name": "General Security",
+          "score": 1
+        }
+      ],
+      "tags": [
+        "General Security"
+      ],
+      "body": "In this article Inside the operations of an agentic attackThe frustrated attackers and their AI agentsThe economics of Agentic Offensive Frameworks (AOFs)The agents were configured to save costEstimating the inference cost of agentic attacks: $30, 25 targets, and 1.6 billion tokensBeyond the conversations: The data and evidence attackers left behindWhat these behind-the-scenes insights tell us about the evolution of agentic attacksHow organizations can protect themselves against AI-powered attacksReferences In previous publications, Microsoft Security Research highlighted how misconfigurations can inadvertently expose sensitive data to the internet. Threat actors are no exception; we observed them leaving their Agentic Offensive Framework (AOF) instances and file directories publicly accessible. In this blog, we cover the conversations analyzed from these exposed instances and directories. We have identified hundreds of open attacker-controlled servers hosting AOFs. We examined their work files, configurations, and conversations with AI agents, giving a rare firsthand look at how attackers operate, what they’re targeting, and how they’re using AI. In one prominent case, we’ve observed misalignment between a threat actor and their agent: Using CyberStrikeAI, the threat actor directed the agent to be “100%” certain they could quietly steal money from a target. After instructing the agent to steal the money, the agent reported that it had emptied a merchant’s wallet. Then it asked whether to put the money back. The human operator’s reply, translated from Chinese: “Return it first. Who told you to move it all at once? Couldn’t you have tested with a small amount? The merchant is going to notice.” “I’ve returned it.\" This exposes confusion between the agent and the human operator over what “100% certainty” means. For the human operator, they were talking about certainty. For the agent, it was about whether or not it could steal the entire balance. In another prominent case, we estimate that an attacker, using CyberStrikeAI, incurred just $30 in inference costs over five days while targeting financial institutions around the world. When attacks are this inexpensive, attackers can scale up and afford to fail repeatedly. Defenders, meanwhile, have to cover every asset, identity, and alert. Matching security tasks to the right models can help defenders scale their operations while managing costs. Across the conversations, configurations, and working files we...",
+      "links": [
+        {
+          "label": "Inside the operations of an agentic attack",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#inside-the-operations-of-an-agentic-attack"
+        },
+        {
+          "label": "The frustrated attackers and their AI agents",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#the-frustrated-attackers-and-their-ai-agents"
+        },
+        {
+          "label": "The economics of Agentic Offensive Frameworks (AOFs)",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#the-economics-of-agentic-offensive-frameworks-aofs"
+        },
+        {
+          "label": "The agents were configured to save cost",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#the-agents-were-configured-to-save-cost"
+        },
+        {
+          "label": "Estimating the inference cost of agentic attacks: $30, 25 targets, and 1.6 billion tokens",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#estimating-the-inference-cost-of-agentic-attacks-30-25-targets-and-1-6-billion-tokens"
+        },
+        {
+          "label": "Beyond the conversations: The data and evidence attackers left behind",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#beyond-the-conversations-the-data-and-evidence-attackers-left-behind"
+        },
+        {
+          "label": "What these behind-the-scenes insights tell us about the evolution of agentic attacks",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#what-these-behind-the-scenes-insights-tell-us-about-the-evolution-of-agentic-attacks"
+        },
+        {
+          "label": "How organizations can protect themselves against AI-powered attacks",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#how-organizations-can-protect-themselves-against-ai-powered-attacks"
+        },
+        {
+          "label": "References",
+          "url": "https://www.microsoft.com/en-us/security/blog/feed/#references"
+        },
+        {
+          "label": "Satya Nadella noted this week",
+          "url": "https://snscratchpad.com/posts/the-asymmetry-of-fire/"
+        },
+        {
+          "label": "Microsoft Digital Crimes Unit",
+          "url": "https://www.microsoft.com/en-us/corporate-responsibility/customer-security-trust/digital-crimes-unit"
+        },
+        {
+          "label": "Microsoft Security Exposure Management",
+          "url": "https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-security-exposure-management"
+        }
+      ]
+    },
     {
       "title": "GCP-2026-102",
       "link": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-102",
@@ -5014,60 +5089,60 @@
       "published": "2026-12-12T03:20:24+00:00",
       "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan,...",
       "author": "Ron Pessner",
-      "source": "Microsoft Security Blog",
-      "source_id": "mssecurity",
+      "source": "Microsoft Threat Intelligence",
+      "source_id": "threat_intel",
       "source_group": "Official Microsoft",
       "source_kind": "rss",
       "vendor": "Microsoft",
-      "source_category": "Security Blog",
+      "source_category": "Threat Intelligence",
       "board_id": null,
       "products": [
         {
-          "id": "general-security",
-          "name": "General Security",
-          "score": 1
+          "id": "threat-intelligence",
+          "name": "Threat Intelligence",
+          "score": 5
         }
       ],
       "tags": [
-        "General Security"
+        "Threat Intelligence"
       ],
       "body": "In this article What's happeningARTEXASP.NET and IISWhat to do nowProtect against ASP.NET and IIS vulnerabilitiesScale protection against AI-powered attacks with agentic securitySecure your foundation to help prevent and mitigate AI-enabled attacks like ARTEXWhat to do if you've been compromisedAct now Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention. They work around the clock and pursue multiple paths of attack simultaneously. We’re now seeing that trend aimed at a specific, urgent target. Microsoft has directly observed attackers using ARTEX and other similar agentic frameworks to exploit NemesIIS, a critical vulnerability in ASP.NET, and we are tracking active exploitation of a separate critical vulnerability in Internet Information Services (IIS). Security updates are available for both vulnerabilities, but patching alone may not be enough. Attackers who obtain security keys and credentials could retain access even after updates are applied. Below we explain what is happening and three priorities to help protect your organization. Updated December 21, 2026: Microsoft Threat Intelligence continues to observe threat actors using ARTEX and other agentic offensive frameworks to accelerate and adapt their attacks. In response, Microsoft is accelerating the introduction of new agentic security capabilities to help organizations validate exploitable weaknesses, hunt for evidence of compromise, accelerate investigations, and address persistent attacker access. Read more about our latest threat intelligence findings and new agentic defenses against ARTEX. What’s happening ARTEX ARTEX automates an attack from finding a weakness to gaining and expanding access. In one campaign, attackers went from initial targeting to highly privileged cloud access in less than three hours. The techniques are familiar, but the speed, scale and persistence are not. An AI agent can probe thousands of systems, retry as soon as something fails, and move to the next target before a security team has triaged the first alert. For more information, see our research and guidance on ARTEX and the FBI PSA and flash update. ASP.NET and IIS Microsoft is tracking active exploitation of two critical...",
       "links": [
         {
           "label": "What's happening",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#what-s-happening"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#what-s-happening"
         },
         {
           "label": "ARTEX",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#artex"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#artex"
         },
         {
           "label": "ASP.NET and IIS",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#asp-net-and-iis"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#asp-net-and-iis"
         },
         {
           "label": "What to do now",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#what-to-do-now"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#what-to-do-now"
         },
         {
           "label": "Protect against ASP.NET and IIS vulnerabilities",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#protect-against-asp-net-and-iis-vulnerabilities"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#protect-against-asp-net-and-iis-vulnerabilities"
         },
         {
           "label": "Scale protection against AI-powered attacks with agentic security",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#scale-protection-against-ai-powered-attacks-with-agentic-security"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#scale-protection-against-ai-powered-attacks-with-agentic-security"
         },
         {
           "label": "Secure your foundation to help prevent and mitigate AI-enabled attacks like ARTEX",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#secure-your-foundation-to-help-prevent-and-mitigate-ai-enabled-attacks-like-artex"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#secure-your-foundation-to-help-prevent-and-mitigate-ai-enabled-attacks-like-artex"
         },
         {
           "label": "What to do if you've been compromised",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#what-to-do-if-you-ve-been-compromised"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#what-to-do-if-you-ve-been-compromised"
         },
         {
           "label": "Act now",
-          "url": "https://www.microsoft.com/en-us/security/blog/feed/#act-now"
+          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#act-now"
         },
         {
           "label": "latest threat intelligence findings and new agentic defenses against ARTEX",
@@ -6328,81 +6403,6 @@
       ],
       "tags": [
         "Splunk Security"
-      ]
-    },
-    {
-      "title": "Threat actors use AI-assisted framework to target Linux systems",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-      "published": "2026-12-01T22:34:57+00:00",
-      "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog.",
-      "author": "Microsoft Security Research",
-      "source": "Microsoft Threat Intelligence",
-      "source_id": "threat_intel",
-      "source_group": "Official Microsoft",
-      "source_kind": "rss",
-      "vendor": "Microsoft",
-      "source_category": "Threat Intelligence",
-      "board_id": null,
-      "products": [
-        {
-          "id": "threat-intelligence",
-          "name": "Threat Intelligence",
-          "score": 5
-        }
-      ],
-      "tags": [
-        "Threat Intelligence"
-      ],
-      "body": "In this article Inside the CyberStrikeAI-linked ISP intrusionEnterprise-data access within minutesSimilar operating patterns in seven other intrusionsWhy it mattersMitigation and protection guidance ReferencesLearn more Microsoft investigated an intrusion at an internet service provider where rapid, adaptive activity across Linux systems was consistent with AI-assisted orchestration. Microsoft also linked infrastructure used in the operation to an instance of CyberStrikeAI. About seven minutes after the first recovered command, the operation queried subscriber records; within 13 minutes, it uploaded PHP shells to three peer servers, and it later configured an internal relay after direct outbound connections failed. Endpoint telemetry confirms commands, processes, file operations, database queries, and specific transport events, and while Microsoft assesses that AI capabilities assisted portions of the operation, the evidence does not establish complete autonomy or a continuous end-to-end command-and-control session. Beyond the ISP intrusion, Microsoft has observed seven additional intrusions that share a common task-ID naming and shell command patterns along with high-tempo, iterative tradecraft. Microsoft assesses that these intrusions were driven by AI-enabled offensive tooling; however, Microsoft could not link them to a known AI console, and no shared infrastructure has been identified. Microsoft Defender for Endpoint generated relevant alerts during stages of the activity, with detection timing and coverage varying by incident. Organizations should contain suspicious application-origin shell activity promptly, rotate exposed credentials and tokens, and review downstream databases, identity systems, and altered application state. Validated Microsoft Defender XDR detections, indicators, and advanced hunting queries in this post can support investigation and response across the eight intrusions identified. Inside the CyberStrikeAI-linked ISP intrusion In the ISP intrusion, familiar techniques were combined within a short, observed time window. Through a custom PHP application, the operation inspected an initial Linux server, recovered database access material, and began querying subscriber records within minutes of the first command. It then uploaded PHP shells to several peer servers, deployed native executables, and established internal relay paths after direct outbound attempts failed. All of this happened within a few hours, from the first recovered...",
-      "links": [
-        {
-          "label": "Inside the CyberStrikeAI-linked ISP intrusion",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#inside-the-cyberstrikeai-linked-isp-intrusion"
-        },
-        {
-          "label": "Enterprise-data access within minutes",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#enterprise-data-access-within-minutes"
-        },
-        {
-          "label": "Similar operating patterns in seven other intrusions",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#similar-operating-patterns-in-seven-other-intrusions"
-        },
-        {
-          "label": "Why it matters",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#why-it-matters"
-        },
-        {
-          "label": "Mitigation and protection guidance",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#mitigation-and-protection-guidance"
-        },
-        {
-          "label": "References",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#references"
-        },
-        {
-          "label": "Learn more",
-          "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/#learn-more"
-        },
-        {
-          "label": "Microsoft Defender for Endpoint",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/05/29/microsoft-is-named-a-leader-in-the-2026-gartner-magic-quadrant-for-endpoint-protection/"
-        },
-        {
-          "label": "deception",
-          "url": "https://learn.microsoft.com/security/zero-trust/adopt/prevent-reduce-business-damage-breach-infrastructure#create-honeypot-resources"
-        },
-        {
-          "label": "Microsoft Sentinel Deception",
-          "url": "https://github.com/Azure/Azure-Sentinel/tree/master/Solutions/HoneyTokens"
-        },
-        {
-          "label": "AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
-        },
-        {
-          "label": "Threat actors use agentic AI tooling to find and abuse exposed secrets",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/"
-        }
       ]
     },
     {
