@@ -20,6 +20,20 @@ It is a static page on GitHub Pages. There is no backend, no account, no cookie 
 
 Every CVE id an item names is looked up in the KEV catalogue and in that day's EPSS scores.
 
+## The page
+
+* **Filters:** kind, publisher, product and a range of 24 hours to 90 days. Each choice shows how many items it gives. The address holds the view, so you can bookmark it or send it to someone.
+* **Search:** titles, sources, the stored text and CVE ids.
+* **New:** items that arrived since your last visit are marked, and counted in the tab's title.
+* **Exploited and EPSS:** an item is marked when a CVE it names is in the CISA Known Exploited Vulnerabilities (KEV) catalogue, or has an EPSS score of 0.1 or more.
+* **Details:** the text, the links and a table of the CVEs, with CISA's due dates and the other items that name them. **Copy hunting query** gives a Defender XDR advanced hunting query for those CVEs.
+* **Known exploited:** what CISA added to the catalogue, by day.
+* **Digest:** the items in view grouped by kind, to print or to copy as Markdown.
+* **Feeds:** an RSS feed for everything, and one for each kind, publisher and product.
+* **Saved items:** kept in your browser, also after they have left the list.
+* **Keys:** press `?` for the list. They can be switched off.
+* **Offline:** after one visit the page opens without a connection and gives the date of its copy.
+
 ## Sources
 
 `At most` is how many items a source can have on the page, and `Days` is how long one stays.

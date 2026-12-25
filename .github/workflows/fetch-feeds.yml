@@ -164,7 +164,7 @@ jobs:
           # product. The page lists them from index.json, so a site without it is not deployed.
           rm -rf _site
           mkdir -p _site
-          cp index.html sw.js manifest.json favicon.ico security-libre-devops-white.png _site/
+          cp index.html sw.js manifest.json favicon.ico _site/
           cp -r css js data icons _site/
           test -s _site/data/feeds/index.json
 
