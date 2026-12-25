@@ -93,7 +93,7 @@ HashiCorp's bulletins and SpecterOps are not on the list. HashiCorp's forum tell
 
 ## How it works
 
-`.github/workflows/fetch-feeds.yml` runs at 00:00, 06:00, 12:00 and 18:00 UTC. It tests the pipeline, runs it, commits `data/feeds.json` and `data/feed.xml` to `master` and deploys the site. Nothing deploys on a push.
+`.github/workflows/fetch-feeds.yml` is set for 00:37, 06:37, 12:37 and 18:37 UTC, and GitHub can start it late. It tests the pipeline, runs it, commits `data/feeds.json` and `data/feed.xml` to `master` and deploys the site. Nothing deploys on a push.
 
 The pipeline is Python 3.14, and feedparser is the only package it imports. The code is in `scripts/newsfeed/`.
 
