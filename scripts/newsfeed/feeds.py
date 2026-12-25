@@ -274,7 +274,11 @@ def build_article(
         "link": link.strip(),
         "published": _stamp(published),
         "kind": kind or source.kind,
-        "summary": truncate(opening(text) if summary is None else clean_html(summary)),
+        "summary": (
+            truncate(opening(text) if summary is None else clean_html(summary))
+            if source.excerpt
+            else ""
+        ),
         "author": author,
         "source": source.name,
         "source_id": source.id,

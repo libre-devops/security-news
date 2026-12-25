@@ -170,6 +170,14 @@ class SourceList(unittest.TestCase):
                     re.compile(pattern)
 
 
+class Terms(unittest.TestCase):
+    def test_the_page_shows_the_name_of_the_terms_and_no_notes(self):
+        for source in SOURCES:
+            with self.subTest(source.id):
+                self.assertLessEqual(len(source.terms), 40)
+                self.assertNotRegex(source.terms, r"no re|personal|feed|robots|: ")
+
+
 class ReadmeTable(unittest.TestCase):
     def test_the_table_has_a_row_for_every_source(self):
         table = list_sources().splitlines()

@@ -54,9 +54,10 @@ _MARKDOWN_LINK = re.compile(r"\[([^\[\]]+)\]\(https?://[^)\s\[]+\)")
 _EMOJI = re.compile(
     r"[\U0001f000-\U0001faff\U000e0020-\U000e007f\u2600-\u27bf\u2b00-\u2bff\u200d\u20e3\ufe0e\ufe0f]+"
 )
-_CVE_ID = re.compile(r"\bCVE-\d{4}-\d{4,}\b", re.IGNORECASE)
+# The CVE record format allows 19 digits. A longer run is not an id, and would not fit on a phone.
+_CVE_ID = re.compile(r"\bCVE-\d{4}-\d{4,19}\b", re.IGNORECASE)
 # Blog software sets the hyphens of an id as typeset dashes. Nobody finds the id by searching then.
-_CVE_DASHES = re.compile(r"\bCVE[-\u2010-\u2015](\d{4})[-\u2010-\u2015](\d{4,})\b")
+_CVE_DASHES = re.compile(r"\bCVE[-\u2010-\u2015](\d{4})[-\u2010-\u2015](\d{4,19})\b")
 
 
 # A feed can hold 10 MB of anything, so each of these reads a text once. A pattern that looks for an

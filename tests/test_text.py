@@ -250,6 +250,8 @@ class CveIds(unittest.TestCase):
 
     def test_a_number_that_is_too_short_is_not_an_id(self):
         self.assertEqual(cve_ids("CVE-2026-123", "XCVE-2026-1234"), [])
+        longest = "CVE-2026-" + "1" * 19
+        self.assertEqual(cve_ids(longest, longest + "1"), [longest])
 
 
 class LogText(unittest.TestCase):

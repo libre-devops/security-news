@@ -491,7 +491,8 @@ SOURCES = (
         max_entries=30,
         drop_titles=(r"\bAdvance Notice of Publication\b",),
         home="https://advisory.splunk.com/",
-        terms="Splunk website terms: no robots. Its FAQ invites RSS readers",
+        # No robots, but its advisory FAQ invites RSS readers.
+        terms="Splunk website terms",
         terms_url="https://www.splunk.com/en_us/legal/terms/terms-of-use.html",
         handler=splunk_advisories,
     ),
