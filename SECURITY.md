@@ -29,7 +29,7 @@ In scope:
 Out of scope:
 
 - The content of aggregated articles and the upstream vendor feeds themselves.
-  Report those to the originating vendor — this project only republishes them.
+  Report those to the originating vendor: this project only republishes them.
 - Inaccurate, missing, stale or miscategorised articles. These are correctness
   bugs, not vulnerabilities; raise a normal issue.
 - Vulnerabilities in third-party dependencies that already carry a public
@@ -37,7 +37,7 @@ Out of scope:
 
 Because this project aggregates security content, a plausible finding is one
 where hostile upstream feed content reaches a viewer's browser or influences the
-build — stored XSS through an article title or summary, HTML or XML injection
+build: stored XSS through an article title or summary, HTML or XML injection
 into `feed.xml`, service worker cache poisoning, or a workflow that can be
 steered by feed data.
 
@@ -63,8 +63,8 @@ Please include:
 
 If the report is accepted, we will develop a fix and coordinate disclosure
 timing with you once a patch or mitigation is deployed. If it is declined, we
-will tell you why — for example not reproducible, out of scope as described
-above, or already publicly known.
+will tell you why (for example not reproducible, out of scope as described
+above, or already publicly known).
 
 Please hold off on public disclosure until remediation is complete. This is a
 volunteer-maintained project, so please be reasonable about timelines.

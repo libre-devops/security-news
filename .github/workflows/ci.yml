@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+    # The feed job commits to master every 6 hours. Those commits only ever
+    # touch data/, which no test reads, so skip them here.
+    paths-ignore:
+      - 'data/**'
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      # Node 24 is in the runner image's tool cache, so nothing is downloaded.
+      # The tests have no dependencies: there is no npm install and no cache.
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Run the Node tests
+        run: node --test "scripts/tests/*.test.mjs"

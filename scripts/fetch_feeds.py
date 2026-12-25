@@ -32,7 +32,7 @@ MAX_RSS_ITEMS = 100
 DATA_FILE = "data/feeds.json"
 
 # Per-request socket timeout (seconds). feedparser uses urllib under the hood,
-# which has no default timeout — without this a single hung feed would stall
+# which has no default timeout. Without this a single hung feed would stall
 # the whole run until the CI job-level timeout kills it.
 FEED_TIMEOUT_SECONDS = 20
 

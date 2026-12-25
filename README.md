@@ -239,6 +239,10 @@ Browse to:
 http://localhost:8000
 ```
 
+### House style
+
+[AI.md](AI.md) has the rules for wording, sources, the page's security and pull requests, for people as much as for assistants. `just prose` lists every break of the wording rules and `just test` fails on the hard ones (an em or en dash, a curly quote, an attribution such as `Microsoft says`). Without `just`: `node scripts/check-prose.mjs` and `node --test "scripts/tests/*.test.mjs"`. Both need Node and nothing else.
+
 ---
 
 ## Deployment
@@ -358,7 +362,7 @@ Potential future support for authenticated feeds:
 
 ## Inspiration / Attribution
 
-Inspired by Ricardo Martins’ excellent Azure feed aggregator:
+Inspired by Ricardo Martins' excellent Azure feed aggregator:
 
 https://azurefeed.news
 

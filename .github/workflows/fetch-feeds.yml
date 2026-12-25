@@ -94,7 +94,7 @@ jobs:
           if grep -q "\"${CACHE_VERSION}\"" sw.js; then
             echo "✅ sw.js cache version patched to: ${CACHE_VERSION}"
           else
-            echo "❌ sw.js cache version patch failed — aborting deployment"
+            echo "❌ sw.js cache version patch failed, aborting deployment"
             exit 1
           fi
 
@@ -109,7 +109,7 @@ jobs:
           if grep -q "integrity=\"${SRI}\"" index.html; then
             echo "✅ SRI hash successfully patched into index.html"
           else
-            echo "❌ SRI patch failed — aborting deployment"
+            echo "❌ SRI patch failed, aborting deployment"
             exit 1
           fi
 
@@ -121,7 +121,7 @@ jobs:
           SCRIPT_BODY=$(grep -oP '(?<=<script>).*?(?=</script>)' index.html | head -1)
 
           if [ -z "${SCRIPT_BODY}" ]; then
-            echo "❌ Could not extract inline theme script body — aborting deployment"
+            echo "❌ Could not extract inline theme script body, aborting deployment"
             exit 1
           fi
 
@@ -134,7 +134,7 @@ jobs:
           if grep -q "'${CSP_HASH}'" index.html; then
             echo "✅ CSP script hash successfully patched into index.html"
           else
-            echo "❌ CSP hash patch failed — aborting deployment"
+            echo "❌ CSP hash patch failed, aborting deployment"
             exit 1
           fi
 
