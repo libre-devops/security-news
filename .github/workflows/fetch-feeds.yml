@@ -2,8 +2,8 @@ name: Update Security News Feed
 
 on:
   schedule:
-    # Every 6 hours UTC
-    - cron: "0 */6 * * *"
+    # Every 6 hours UTC, away from the start of the hour: GitHub delays and drops jobs then.
+    - cron: "37 */6 * * *"
 
   workflow_dispatch:
 
