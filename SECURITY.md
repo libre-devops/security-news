@@ -17,10 +17,10 @@ result is published to GitHub Pages.
 
 In scope:
 
-- The feed ingestion script (`scripts/fetch_feeds.py`) and its dependencies
+- The feed pipeline (`scripts/fetch_feeds.py`, `scripts/newsfeed/`) and its dependencies
   (`scripts/requirements.txt`).
 - The front end: `index.html`, `js/`, `css/`, and the service worker (`sw.js`).
-- The generated artefacts in `data/` (`feeds.json`, `feed.xml`), including
+- The generated files in `data/` (`feeds.json`, `feed.xml`, `feeds/`), including
   injection or escaping issues arising from untrusted upstream feed content.
 - The workflows in `.github/workflows/`, including their permissions and any
   path allowing an untrusted input to influence a commit or deployment.

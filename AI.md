@@ -7,9 +7,14 @@ this repository. `CLAUDE.md` imports it.
 
 The source of [security.libredevops.org](https://security.libredevops.org): Craig Thacker's
 security news page, published as Libre DevOps. One static page (`index.html`, `js/app.js`,
-`css/styles.css`, a service worker in `sw.js`) over `data/feeds.json`, which
-`scripts/fetch_feeds.py` builds from public vendor and government feeds and, for the Microsoft
-365 Message Center, from Microsoft Graph. No framework, no build step, no npm packages.
+`css/styles.css`, a service worker in `sw.js`) over `data/feeds.json`, which a Python pipeline
+builds from public vendor and government feeds and, for the Microsoft 365 Message Center, from
+Microsoft Graph. No framework, no build step, no npm packages.
+
+The pipeline is `scripts/newsfeed/`, started by `scripts/fetch_feeds.py`. A module does one job:
+`sources/` has the source list and any code one family of sources needs, `feeds.py` reads RSS and
+Atom, `classify.py` gives product tags, `enrich.py` adds CVE ids, the KEV and EPSS tables and
+`first_seen`, `outputs.py` writes the files, and `pipeline.py` runs it all.
 
 `.github/workflows/fetch-feeds.yml` runs every six hours and on manual dispatch. It rebuilds
 the data, commits it to `master` and deploys to GitHub Pages. Nothing deploys on push: a
@@ -17,40 +22,58 @@ merged change goes live at the next run of that workflow.
 
 ## Working here
 
-- `just test` runs the tests (`node --test "scripts/tests/*.test.mjs"`). `just prose` prints
-  every break of the wording rules below (`node scripts/check-prose.mjs`). Both need Node and
-  nothing else. CI runs the tests on every pull request.
-- The justfile needs PowerShell (`pwsh`), and `uv` for the Python. `just py-check` checks
-  the feed script, `just serve` serves the page at `http://localhost:8000`.
-- To run the feed script, use `just feeds-dry`: it writes into a scratch folder and deletes
-  it. `just feeds` rewrites `data/` in place. Leave `data/feeds.json` and `data/feed.xml` out
-  of a pull request, the workflow commits them.
-- The script takes a Graph token from `MESSAGE_CENTER_ACCESS_TOKEN`, then from GitHub's OIDC
-  token in Actions, then from the Azure CLI. To run it without touching a tenant, leave that
-  variable unset and set `AZURE_CONFIG_DIR` to an empty folder
-  (`AZURE_CONFIG_DIR="$(mktemp -d)" just feeds-dry`). The Azure CLI then finds no login, and
-  the script skips the Message Center and builds from the public feeds.
+- `just test` runs the page's tests (`node --test "scripts/tests/*.test.mjs"`). `just prose`
+  prints every break of the wording rules below (`node scripts/check-prose.mjs`). Both need Node
+  and nothing else. `just test-py` runs the pipeline's tests. CI runs both sets on every pull
+  request, and the feed job runs the pipeline's before each run.
+- The justfile needs PowerShell (`pwsh`), and `uv` for the Python. `just py-fmt` formats the
+  Python, `just py-check` checks that it is formatted, `just serve` serves the page at
+  `http://localhost:8000`. The README has the commands without `just`.
+- To run the pipeline, use `just feeds-local`: it reads the public feeds, prints every item and
+  writes nothing. It takes the script's options, such as `--only msrc --dry-run` or
+  `--out <folder>`. It cannot reach a tenant.
+- `just feeds` and `just feeds-dry` can. The script takes a Graph token from
+  `MESSAGE_CENTER_ACCESS_TOKEN`, then from GitHub's OIDC token in Actions, then from the Azure
+  CLI, and reads the Message Center of whatever tenant it gets. Do not run them unless the person
+  asks. To run the script by hand, unset that variable and set `AZURE_CONFIG_DIR` to an empty
+  folder: the Message Center is then skipped.
+- `just feeds` rewrites `data/` in place. Leave `data/feeds.json` and `data/feed.xml` out of a
+  pull request, the workflow commits them. `data/feeds/` has a feed for each kind, publisher and
+  product: it is made and deployed by every run, and never committed.
 
 ## Adding or changing a source
 
-- A source is a `Source(...)` entry in `SOURCES` in `scripts/fetch_feeds.py`. List it under
-  "Current Source Coverage" in the README in the same pull request.
+- A source is one `Source(...)` entry in a file in `scripts/newsfeed/sources/`. `model.py` says
+  what each field means. Then put the output of `scripts/fetch_feeds.py --list-sources` in the
+  README's table: a test fails when they differ.
 - Add one only after you have fetched its feed today and seen items come back, and read its
-  licence or terms of use: the page republishes titles, summaries and post bodies. Link both
-  in the pull request.
-- A dead feed does not fail the run. A retired Tech Community board answers HTTP 200 with a
-  channel named "Resource Not Found" and no items. So a source that prints
-  `Feed contains 0 raw entries` in the run summary is a fault to look into.
-- The category buttons come from `PRODUCTS` in the script. A new product id also needs a
-  colour in `productColors` in `js/app.js`: the page drops an id it does not know.
+  terms and its `robots.txt`: the page republishes titles and summaries. Link them in the pull
+  request. `body=True` stores the text of a post, so it needs a licence that allows that.
+- An id is never used again for another feed. Saved data still holds items under it.
+- A feed that needs more than the default gets a handler,
+  `handler(source, fetched, ctx) -> list[Article]`, in the same file. Download only with
+  `ctx.fetch`. Never invent a date: drop the entry and count it with `ctx.drop`.
+- Test it on a feed you wrote yourself, in `tests/fixtures/`. Never commit a copy of a vendor's.
+- Every run prints a table of the sources. `empty` and `error` are faults to look into. `empty` is
+  how a retired Tech Community board shows: it answers HTTP 200 with a channel named "Resource
+  Not Found". A source that is `ok` with 0 items is only quiet.
+- `feeds.json` is what every visit downloads. `MAX_WIRE_BYTES` in `outputs.py` is its budget,
+  and the stored texts are cut until it fits. The run prints the size.
+- Product tags come from `PRODUCTS` in `classify.py`. A new product id also needs a place in
+  `js/app.js`: the page drops an id it does not know.
 - The Message Center is the only source that needs credentials. Its identity is the Terraform
-  in `terraform/`, and that folder's README explains it.
+  in `terraform/`, and that folder's README explains it. `splunk_escu` reads GitHub's API, and
+  `GITHUB_TOKEN` only raises its limit.
+- A feed is text from a stranger, up to 10 MB of it, and Python cannot stop a regular expression
+  once it runs. Never write one that looks for an end from every start: use `cut_elements`, or
+  search a part of fixed length, and time it on 200,000 characters of its opening mark, as
+  the `Speed` tests do. A run that is stuck stops itself after ten minutes and prints where.
 
 ## The page's security rules
 
 The page shows text that other people wrote. These rules keep that text from running as code.
 
-- The script stores feed text as plain text (`clean_html` strips the markup), and the page
+- The pipeline stores feed text as plain text (`clean_html` strips the markup), and the page
   writes it only through `textContent`. Never put HTML in `feeds.json`.
 - Every URL from the feed goes through `isSafeUrl` (http and https only) before it becomes a
   link, and an article whose link fails is dropped. A kind, a publisher or a product counts only
@@ -109,8 +132,8 @@ what to do. No conversational filler, and no explaining the obvious.
 - A source, a product name or a feed address is checked at the vendor's own site on the day
   it is written. Your training data is older than the product: it is not a source. Link what
   you checked.
-- What the README says about the site is read from the code: `SOURCES`, the `cron` line,
-  `MAX_ARTICLE_AGE_DAYS`.
+- What the README says about the site is read from the code: `--list-sources`, the `cron` line,
+  the budget in `outputs.py`.
 - The Message Center source publishes one tenant's service announcements. Nothing else from a
   tenant, a subscription or an employer goes in a page, a test, a log or a picture, and test
   data is made up.
@@ -134,6 +157,8 @@ what to do. No conversational filler, and no explaining the obvious.
   `openssl dgst -sha384 -binary js/app.js | openssl base64 -A`.
 - `node --test scripts/tests/` fails on Node 24 with "Cannot find module": it takes a folder
   for a file. Pass the glob, in quotes.
+- `python -m unittest tests.test_feeds` fails with "No module named 'support'". To run one file
+  of tests, add `-p`: `python -m unittest discover -s tests -p "test_feeds.py"`.
 - `sw.js` has two caches. The name of the page's cache keeps the form `securitynews-v...`: the
   deploy replaces it with the commit hash and stops if it cannot find it. `securitynews-data`
   holds the last list and stays through a deploy, or a reader offline would lose it.

@@ -3,8 +3,8 @@
 Terraform for the one Entra ID application that lets the feed job read the Microsoft 365 Message
 Center.
 
-Every other source in `scripts/fetch_feeds.py` is a public RSS or Atom feed and needs no
-credentials. Message Center is the exception: it has no feed at all, only Microsoft Graph at
+Every other source of the page is a public feed, file or page and needs no credentials. Message
+Center is the exception: it has no feed at all, only Microsoft Graph at
 `/admin/serviceAnnouncement/messages`, and that endpoint is tenant scoped and requires an
 authenticated caller holding `ServiceMessage.Read.All`.
 
