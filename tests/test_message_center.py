@@ -2,10 +2,9 @@
 
 import contextlib
 import io
-import unittest
 import urllib.error
 from datetime import UTC, datetime
-from unittest import mock
+from unittest import main, TestCase, mock
 
 import support
 from newsfeed import message_center, pipeline
@@ -24,7 +23,7 @@ def message(number, **changes):
     } | changes
 
 
-class MessageCenter(unittest.TestCase):
+class MessageCenter(TestCase):
     def read(self, graph, token="made-up"):
         ctx = support.make_ctx({}, now=datetime(2026, 12, 22, 6, 0, tzinfo=UTC))
         graph = graph if isinstance(graph, Exception) else [{"value": graph}]
@@ -102,4 +101,4 @@ class MessageCenter(unittest.TestCase):
 
 
 if __name__ == "__main__":
-    unittest.main()
+    main()

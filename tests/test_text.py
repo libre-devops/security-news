@@ -28,6 +28,10 @@ class CleanHtml(unittest.TestCase):
             with self.subTest(html=html):
                 self.assertEqual(clean_html(html), "One. Two.")
 
+    def test_a_comment_may_end_with_an_exclamation_mark(self):
+        text = "Before <!-- hidden --!> between <!-- hidden --> after"
+        self.assertEqual(clean_html(text), "Before between after")
+
     def test_scripts_styles_and_comments_go_with_their_contents(self):
         html = "<style>p { color: red }</style>One<!-- <b>not</b> this --><script>two()</script>"
         self.assertEqual(clean_html(html), "One")

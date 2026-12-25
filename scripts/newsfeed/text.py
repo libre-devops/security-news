@@ -41,7 +41,7 @@ _ANCHOR_END = re.compile(r"</a\s*>", re.IGNORECASE)
 # Characters nobody sees, and characters XML 1.0 cannot carry: one of those in a title makes the
 # whole of feed.xml unreadable for every feed reader.
 _UNWANTED = re.compile(
-    "[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f\u00ad\u200b-\u200f\u2060\ufeff\ufffe\uffff\ud800-\udfff]"
+    r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f\u00ad\u200b-\u200f\u2060\ufeff\ufffe\uffff\ud800-\udfff]"
 )
 
 # What feed software wraps round a post: WordPress's closing line and its cut-off mark.
@@ -52,7 +52,7 @@ _DEBRIS = (
 _MARKDOWN_LINK = re.compile(r"\[([^\[\]]+)\]\(https?://[^)\s\[]+\)")
 
 _EMOJI = re.compile(
-    "[\U0001f000-\U0001faff\U000e0020-\U000e007f\u2600-\u27bf\u2b00-\u2bff\u200d\u20e3\ufe0e\ufe0f]+"
+    r"[\U0001f000-\U0001faff\U000e0020-\U000e007f\u2600-\u27bf\u2b00-\u2bff\u200d\u20e3\ufe0e\ufe0f]+"
 )
 _CVE_ID = re.compile(r"\bCVE-\d{4}-\d{4,}\b", re.IGNORECASE)
 # Blog software sets the hyphens of an id as typeset dashes. Nobody finds the id by searching then.
@@ -75,7 +75,7 @@ def cut_elements(
         name = (start[1] or "").lower()
         if start.start() < at or name in never_closed:
             continue
-        closing = re.compile(rf"</{name}\s*>" if name else "-->", re.IGNORECASE)
+        closing = re.compile(rf"</{name}\s*>" if name else "--!?>", re.IGNORECASE)
         end = closing.search(text, start.end())
         if not end:
             never_closed.add(name)

@@ -35,8 +35,10 @@ class Advisories(unittest.TestCase):
         self.assertEqual(
             titles(self.articles),
             [
-                "SVD-2026-9301: Vulnerability in Teapot (CVE-2026-900001) on Splunk Products"
-                " - December 2026",
+                (
+                    "SVD-2026-9301: Vulnerability in Teapot (CVE-2026-900001) on Splunk Products"
+                    " - December 2026"
+                ),
                 "Splunk security advisories: 7 published on 18 November 2026",
                 "Splunk security advisories: 2 published on 14 October 2026",
             ],
@@ -403,11 +405,15 @@ class Enterprise(unittest.TestCase):
             [article["summary"] for article in self.articles],
             [
                 "Support ends on 30 September 2028 for 20.9.",
-                "Support ends on 18 May 2028 for 20.4. Support ended on 16 December 2026"
-                " for 19.4.",
+                (
+                    "Support ends on 18 May 2028 for 20.4. Support ended on 16 December 2026"
+                    " for 19.4."
+                ),
                 "20.10 is a new release line. Support ends on 18 December 2028 for 20.10.",
-                "19.4.12 is the newest version of 19.4. Still supported: 20.10, 20.9 and"
-                " 20.4.",
+                (
+                    "19.4.12 is the newest version of 19.4. Still supported: 20.10, 20.9 and"
+                    " 20.4."
+                ),
             ],
         )
 

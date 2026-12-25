@@ -5,12 +5,11 @@ import json
 import os
 import threading
 import time
-import unittest
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from email.message import Message
-from unittest import mock
+from unittest import main, TestCase, mock
 from urllib.response import addinfourl
 
 import support
@@ -48,7 +47,7 @@ def fetch(pages, url="https://example.com/feed", **options):
         return http.fetch(url, **options), stand_in.requests
 
 
-class Fetch(unittest.TestCase):
+class Fetch(TestCase):
     def test_a_good_answer(self):
         page = (200, {"Content-Type": "application/xml"}, b"<rss/>")
         fetched, requests = fetch({"https://example.com/feed": page}, accept="text/xml")
@@ -185,7 +184,7 @@ class Fetch(unittest.TestCase):
         self.assertNotIn("@", http.USER_AGENT)
 
 
-class Json(unittest.TestCase):
+class Json(TestCase):
     def test_json_is_read_with_or_without_a_byte_order_mark(self):
         for body in (b'{"a": 1}', b'\xef\xbb\xbf{"a": 1}'):
             self.assertEqual(
@@ -206,7 +205,7 @@ class Json(unittest.TestCase):
             support.answer("https://example.com/x", deep).json()
 
 
-class OncePerRun(unittest.TestCase):
+class OncePerRun(TestCase):
     def test_two_readers_of_one_address_share_a_download(self):
         ctx = support.make_ctx({model.KEV_URL: b"{}"})
         first, second = ctx.fetch(model.KEV_URL), ctx.fetch(model.KEV_URL)
@@ -240,11 +239,11 @@ class OncePerRun(unittest.TestCase):
         self.assertEqual([answer.url for answer in answers], urls)
 
 
-class Counting(unittest.TestCase):
+class Counting(TestCase):
     def test_a_drop_reason_the_report_does_not_know_is_refused(self):
         with self.assertRaises(ValueError):
             support.make_ctx({}).drop(support.make_source(), "typo")
 
 
 if __name__ == "__main__":
-    unittest.main()
+    main()

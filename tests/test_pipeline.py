@@ -7,10 +7,9 @@ import json
 import os
 import runpy
 import tempfile
-import unittest
 from datetime import timedelta
 from pathlib import Path
-from unittest import mock
+from unittest import main, TestCase, mock
 
 import support
 from newsfeed import feeds, pipeline
@@ -42,7 +41,7 @@ def feed(number, *more):
     )
 
 
-class Runs(unittest.TestCase):
+class Runs(TestCase):
     def setUp(self):
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
@@ -442,7 +441,7 @@ class Report(Runs):
             self.assertNotIn(mark, self.printed)
 
 
-class Watchdog(unittest.TestCase):
+class Watchdog(TestCase):
     def test_a_stuck_run_ends_itself_and_says_where(self):
         # Before the job's own limit of 15 minutes, which leaves nothing in the log.
         script = support.ROOT / "scripts" / "fetch_feeds.py"
@@ -457,7 +456,7 @@ class Watchdog(unittest.TestCase):
         self.assertEqual(stop.exception.code, 0)
 
 
-class CommandLine(unittest.TestCase):
+class CommandLine(TestCase):
     def call(self, *arguments):
         with (
             contextlib.redirect_stdout(io.StringIO()) as printed,
@@ -523,7 +522,7 @@ class CommandLine(unittest.TestCase):
         run.assert_not_called()
 
 
-class Previous(unittest.TestCase):
+class Previous(TestCase):
     def test_a_broken_or_missing_file_is_no_previous_run(self):
         with tempfile.TemporaryDirectory() as folder, contextlib.chdir(folder):
             out = Path(folder) / "out"
@@ -544,4 +543,4 @@ class Previous(unittest.TestCase):
 
 
 if __name__ == "__main__":
-    unittest.main()
+    main()

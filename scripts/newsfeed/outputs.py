@@ -69,7 +69,7 @@ ATOM = "http://www.w3.org/2005/Atom"
 register_namespace("atom", ATOM)
 
 # What XML 1.0 has no way to carry. One of these in one title makes the whole file unreadable.
-_NOT_XML = re.compile("[^\t\n\r\x20-\ud7ff\ue000-\ufffd\U00010000-\U0010ffff]")
+_NOT_XML = re.compile(r"[^\t\n\r\x20-\ud7ff\ue000-\ufffd\U00010000-\U0010ffff]")
 
 
 def _compact(value: object) -> str:

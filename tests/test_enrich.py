@@ -5,9 +5,8 @@ import gzip
 import io
 import json
 import os
-import unittest
 from datetime import timedelta
-from unittest import mock
+from unittest import main, TestCase, mock
 
 import support
 from newsfeed import enrich
@@ -36,7 +35,7 @@ def run(articles, pages=None, **options):
     return blocks, printed.getvalue(), ctx
 
 
-class CveIds(unittest.TestCase):
+class CveIds(TestCase):
     def test_every_place_an_article_can_name_one(self):
         item = article(
             title="cve-2026-0001 in a title",
@@ -79,7 +78,7 @@ class CveIds(unittest.TestCase):
         self.assertNotIn("CVE-2024-9000", item["cves"])
 
 
-class Tables(unittest.TestCase):
+class Tables(TestCase):
     def setUp(self):
         self.blocks, self.printed, self.ctx = run(
             [
@@ -168,7 +167,7 @@ class Tables(unittest.TestCase):
                 self.assertEqual("CVE-2026-90002" in ids, there)
 
 
-class OneBadRow(unittest.TestCase):
+class OneBadRow(TestCase):
     def catalogue(self, **row):
         listed = json.loads(KEV)
         listed["vulnerabilities"].append(row)
@@ -195,7 +194,7 @@ class OneBadRow(unittest.TestCase):
         self.assertNotIn("::", printed)
 
 
-class Failures(unittest.TestCase):
+class Failures(TestCase):
     def setUp(self):
         first = [article(1, title="CVE-2019-0003")]
         blocks, _, _ = run(first)
@@ -303,7 +302,7 @@ class Failures(unittest.TestCase):
                     self.assertEqual(blocks["cves"], self.previous["cves"])
 
 
-class EpssSize(unittest.TestCase):
+class EpssSize(TestCase):
     def test_the_download_is_asked_for_with_a_cap(self):
         asked = {}
 
@@ -331,4 +330,4 @@ class EpssSize(unittest.TestCase):
 
 
 if __name__ == "__main__":
-    unittest.main()
+    main()
