@@ -21,7 +21,7 @@ test("the integrity in index.html is the hash of js/app.js", () => {
 });
 
 test("the policy allows the one inline script by its hash", () => {
-  const inline = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+  const inline = [...html.matchAll(/<script>([\s\S]*?)<\/script>/gi)].map((m) => m[1]);
   assert.equal(inline.length, 1);
   assert.doesNotMatch(inline[0], /\n/, "the deploy reads it with a grep, a line at a time");
   assert.deepEqual(html.match(/'sha256-[^']*'/g), [`'${hash("sha256", inline[0])}'`]);
