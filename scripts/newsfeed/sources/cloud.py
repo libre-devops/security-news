@@ -187,7 +187,8 @@ SOURCES = (
         default_author="Amazon Web Services",
         handler=aws_security,
         home="https://aws.amazon.com/security/security-bulletins/",
-        terms="AWS Site Terms: personal use, no robots. AWS links this feed",
+        # Personal use and no robots, but AWS links this feed for readers.
+        terms="AWS site terms",
         terms_url="https://aws.amazon.com/terms/",
     ),
     Source(

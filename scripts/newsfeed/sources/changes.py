@@ -139,7 +139,8 @@ def _learn(name: str, page: str, product: str) -> Source:
         max_entries=NEWEST_MONTHS,
         source_kind="page",
         home=home,
-        terms="Microsoft Learn terms of use: a count and a link, no text",
+        # A count and a link, and none of the text.
+        terms="Microsoft Learn terms of use",
         terms_url="https://learn.microsoft.com/en-us/legal/termsofuse",
         handler=learn_whats_new,
     )
@@ -365,7 +366,8 @@ SOURCES: tuple[Source, ...] = (
         product="defender-xdr",
         home=XDR_CHANGES_PAGE,
         # The licence on GitHub covers a PowerShell module of the same name, and not this file.
-        terms="Offered for download by the site, no licence given",
+        # The site offers the file for download.
+        terms="No licence stated",
         terms_url="https://xdrinternals.com/sources/",
         source_kind="json",
         handler=xdr_schema_changes,
