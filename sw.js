@@ -1,161 +1,114 @@
 "use strict";
 
-// ---------------------------------------------------------------------------
-// Cache config
-// ---------------------------------------------------------------------------
-const CACHE_NAME = "securitynews-v6";
-
-// Maximum age to retain a cached feed response (24 hours).
-// Feed entries older than this are evicted on activate.
-const FEED_MAX_AGE_MS = 86_400_000;
+// The page works offline from two caches. The first holds the page itself and is replaced by each
+// deploy, which writes the commit hash into its name. The second holds the lists and is kept, so
+// a deploy between two visits does not take the last list away.
+const CACHE_NAME = "securitynews-v7";
+const DATA_CACHE = "securitynews-data";
 
 const STATIC_ASSETS = [
   "/",
-  "/index.html",
   "/css/styles.css",
   "/js/app.js",
-  "/sw.js",
   "/manifest.json",
   "/favicon.ico",
-  "/security-libre-devops-white.png",
-  "/icons/icon-192.png",
-  "/icons/icon-512.png",
+  "/icons/logo-mark.png",
 ];
 
-const FEED_PATHS = new Set(["/data/feeds.json", "/data/feed.xml"]);
+// A connection that is there and answers nothing would keep the reader waiting for a list that
+// is in the cache.
+const PATIENCE_MS = 5000;
 
-// ---------------------------------------------------------------------------
-// Install: pre-cache static assets, then activate immediately
-// ---------------------------------------------------------------------------
 self.addEventListener("install", (event) => {
-  event.waitUntil(
-    caches
-      .open(CACHE_NAME)
-      .then((cache) =>
-        Promise.allSettled(STATIC_ASSETS.map((asset) => cache.add(asset)))
-      )
-      .then(() => self.skipWaiting())
-  );
+  event.waitUntil(install());
 });
 
-// ---------------------------------------------------------------------------
-// Activate: evict old caches and stale feed entries
-// ---------------------------------------------------------------------------
 self.addEventListener("activate", (event) => {
-  event.waitUntil(
-    Promise.all([
-      // Delete any cache belonging to a previous version of this SW.
-      caches
-        .keys()
-        .then((keys) =>
-          Promise.all(
-            keys
-              .filter((key) => key !== CACHE_NAME)
-              .map((key) => caches.delete(key))
-          )
-        ),
-
-      caches.open(CACHE_NAME).then(async (cache) => {
-        const requests = await cache.keys();
-        const cutoff   = Date.now() - FEED_MAX_AGE_MS;
-
-        await Promise.all(
-          requests
-            .filter((req) => {
-              const path = new URL(req.url).pathname;
-              return FEED_PATHS.has(path);
-            })
-            .map(async (req) => {
-              const res  = await cache.match(req);
-              const date = new Date(res?.headers.get("date") || 0).getTime();
-              if (date < cutoff) {
-                return cache.delete(req);
-              }
-            })
-        );
-      }),
-    ]).then(() => self.clients.claim())
-  );
+  event.waitUntil(activate());
 });
 
-// ---------------------------------------------------------------------------
-// Fetch: route requests to the appropriate strategy
-// ---------------------------------------------------------------------------
 self.addEventListener("fetch", (event) => {
-  // Only handle GET: let everything else pass through untouched.
-  if (event.request.method !== "GET") {
-    return;
-  }
+  const { request } = event;
+  const url = new URL(request.url);
+  if (request.method !== "GET" || url.origin !== self.location.origin) return;
 
-  const url = new URL(event.request.url);
-
-  // Only intercept same-origin requests.
-  if (url.origin !== self.location.origin) {
-    return;
-  }
-
-  if (FEED_PATHS.has(url.pathname)) {
-    event.respondWith(fetchFeed(url));
-  } else {
-    event.respondWith(fetchStatic(event.request, url));
-  }
+  const path = url.pathname === "/index.html" ? "/" : url.pathname; // one page, so one copy
+  if (path.startsWith("/data/")) event.respondWith(networkFirst(event, path));
+  else if (STATIC_ASSETS.includes(path)) event.respondWith(cacheFirst(event, path));
 });
 
-// ---------------------------------------------------------------------------
-// Strategy: network-first for feed data
-// ---------------------------------------------------------------------------
-async function fetchFeed(url) {
+async function install() {
+  const cache = await caches.open(CACHE_NAME);
+  // All or nothing. "no-cache" asks the server, because GitHub Pages lets a browser keep a file 10
+  // minutes.
+  await cache.addAll(STATIC_ASSETS.map((path) => new Request(path, { cache: "no-cache" })));
+  // For a while after a deploy a server can still have a file of the last one. Kept, such a pair is
+  // a page that refuses its own script on every visit. The browser tries again later.
+  if (!(await isOneDeploy(cache))) {
+    await caches.delete(CACHE_NAME);
+    throw new Error("index.html and js/app.js are from different deploys");
+  }
   try {
-    const response = await fetch(url.pathname, { cache: "no-store" });
-
-    if (response && response.ok) {
-      const contentType = response.headers.get("content-type") || "";
-      const isExpectedType =
-        (url.pathname.endsWith(".json") && contentType.includes("application/json")) ||
-        (url.pathname.endsWith(".xml")  && (contentType.includes("xml") || contentType.includes("text/plain")));
-
-      if (isExpectedType) {
-        const clone = response.clone();
-        caches
-          .open(CACHE_NAME)
-          .then((cache) => cache.put(url.pathname, clone))
-          .catch((err) => console.warn("[SW] Feed cache write failed:", err));
-      } else {
-        console.warn("[SW] Feed response had unexpected Content-Type, not caching:", contentType);
-      }
-    }
-
-    return response;
+    // The first visit has read the list already. This keeps a copy for the second one.
+    await (await caches.open(DATA_CACHE)).add("/data/feeds.json");
   } catch {
-    // Network failed: serve stale cached copy if available.
-    const cached = await caches.match(url.pathname);
-    return cached || Response.error();
+    // The page is what has to be complete. The list comes with the next visit.
+  }
+  await self.skipWaiting();
+}
+
+/** True when the page names the hash of the script beside it. */
+async function isOneDeploy(cache) {
+  const script = await (await cache.match("/js/app.js")).arrayBuffer();
+  const hash = new Uint8Array(await crypto.subtle.digest("SHA-384", script));
+  const page = await (await cache.match("/")).text();
+  return page.includes(`sha384-${btoa(String.fromCharCode(...hash))}`);
+}
+
+async function activate() {
+  const names = await caches.keys();
+  await Promise.all(names.filter((name) => name !== CACHE_NAME && name !== DATA_CACHE).map((name) => caches.delete(name)));
+  await self.clients.claim();
+}
+
+/** The page's own files, from the cache. The query string is the reader's view and stays out of it. */
+async function cacheFirst(event, path) {
+  return (await caches.match(path, { cacheName: CACHE_NAME })) || fetch(event.request);
+}
+
+/** The lists, from the network. The saved copy goes out when that fails, takes too long or sends something else. */
+async function networkFirst(event, path) {
+  const cache = await caches.open(DATA_CACHE);
+  const cached = await cache.match(path);
+  const network = fetch(path, { cache: "no-cache" });
+  // The whole body, because a phone that loses its signal can have the headers and half a list.
+  const list = network.then(async (response) => {
+    const copy = response.clone();
+    return isList(path, response, await response.clone().text()) ? { response, copy } : null;
+  });
+  event.waitUntil(list.then((good) => good && cache.put(path, good.copy)).catch(() => {}));
+  if (!cached) return network;
+
+  const patience = new Promise((resolve) => setTimeout(resolve, PATIENCE_MS));
+  const good = await Promise.race([list, patience]).catch(() => null);
+  return good ? good.response : marked(cached);
+}
+
+/** False for an error, an empty or cut answer, and the page that a captive portal answers with. */
+function isList(path, response, text) {
+  if (!response.ok) return false;
+  if (!path.endsWith(".json")) return /^\s*<(\?xml|rss)/.test(text);
+  try {
+    const file = JSON.parse(text);
+    return path !== "/data/feeds.json" || file.articles.length > 0;
+  } catch {
+    return false;
   }
 }
 
-// ---------------------------------------------------------------------------
-// Strategy: cache-first for static assets
-// ---------------------------------------------------------------------------
-async function fetchStatic(request, url) {
-  const cached = await caches.match(url.pathname);
-  if (cached) {
-    return cached;
-  }
-
-  try {
-    const response = await fetch(request);
-
-    if (response && response.ok) {
-      const clone = response.clone();
-      caches
-        .open(CACHE_NAME)
-        .then((cache) => cache.put(url.pathname, clone))
-        .catch((err) => console.warn("[SW] Static cache write failed:", err));
-    }
-
-    return response;
-  } catch {
-    const fallback = await caches.match("/index.html");
-    return fallback || Response.error();
-  }
+/** The saved copy with a header that app.js reads, so the page can say what it is. */
+function marked(response) {
+  const headers = new Headers(response.headers);
+  headers.set("X-Saved-Copy", "1");
+  return new Response(response.body, { status: response.status, headers });
 }

@@ -1,231 +1,235 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en-GB">
 <head>
-    <meta charset="UTF-8"/>
-    <meta http-equiv="Content-Security-Policy"
-          content="
-      default-src 'self';
-      script-src  'self' 'sha256-8hoMaND3srk56hM6g9HjgkBSQddZJXI46A8OoRoJJpA=';
-      style-src   'self';
-      img-src     'self' data:;
-      connect-src 'self';
-      object-src  'none';
-      base-uri    'self';
-      form-action 'self';
-      frame-ancestors 'none';
-    "
-    />
+  <meta charset="UTF-8"/>
+  <!-- A meta tag, because GitHub Pages cannot send headers. Browsers ignore frame-ancestors here. -->
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self';
+    script-src 'self' 'sha256-bPSI5TS7zSoDrqTNi5GUc1l8Uiw0k6bW4By0rqSQXio=';
+    style-src 'self';
+    img-src 'self';
+    connect-src 'self';
+    object-src 'none';
+    base-uri 'none';
+    form-action 'none';
+    require-trusted-types-for 'script';
+    trusted-types securitynews"/>
 
+  <meta name="referrer" content="no-referrer"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
 
-    <meta name="referrer" content="no-referrer"/>
+  <title>Security News</title>
+  <meta name="description" content="Security advisories, threat research, detections and product changes from Microsoft, Splunk, AWS, Google Cloud, CISA and the NCSC on one page."/>
+  <meta name="theme-color" content="#2b0a3d"/>
+  <link rel="canonical" href="https://security.libredevops.org/"/>
 
-    <meta
-            name="viewport"
-            content="width=device-width, initial-scale=1.0, viewport-fit=cover"
-    />
+  <meta property="og:type" content="website"/>
+  <meta property="og:site_name" content="Security News"/>
+  <meta property="og:title" content="Security News"/>
+  <meta property="og:description" content="Security advisories, threat research, detections and product changes from Microsoft, Splunk, AWS, Google Cloud, CISA and the NCSC on one page."/>
+  <meta property="og:url" content="https://security.libredevops.org/"/>
+  <meta property="og:locale" content="en_GB"/>
+  <meta property="og:image" content="https://security.libredevops.org/icons/social-card.png"/>
+  <meta property="og:image:type" content="image/png"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:image:alt" content="The Libre DevOps logo in white on purple, with the address security.libredevops.org"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:site" content="@LibreDevOps"/>
 
-    <title>Security News</title>
+  <link rel="alternate" type="application/rss+xml" title="Security News" href="data/feed.xml"/>
+  <link rel="alternate" type="application/rss+xml" title="Security News: advisories" href="data/feeds/kind-advisory.xml"/>
+  <link rel="alternate" type="application/rss+xml" title="Security News: threat research" href="data/feeds/kind-research.xml"/>
+  <link rel="alternate" type="application/rss+xml" title="Security News: detections" href="data/feeds/kind-detection.xml"/>
+  <link rel="alternate" type="application/rss+xml" title="Security News: product changes" href="data/feeds/kind-change.xml"/>
+  <link rel="alternate" type="application/rss+xml" title="Security News: posts" href="data/feeds/kind-post.xml"/>
+  <link rel="manifest" href="manifest.json"/>
+  <link rel="icon" href="favicon.ico"/>
 
-    <meta
-            name="description"
-            content="Daily aggregated public security news, advisories, threat intelligence, cloud security bulletins, and security product updates."
-    />
-
-    <meta
-            name="keywords"
-            content="security news, cybersecurity news, threat intelligence, microsoft security, aws security, google cloud security, splunk security, cisa advisories, ncsc, security bulletins"
-    />
-
-    <meta name="theme-color" content="#2b0a3d"/>
-
-    <link rel="canonical" href="https://security.libredevops.org"/>
-
-    <!-- Open Graph -->
-    <meta property="og:type" content="website"/>
-    <meta property="og:site_name" content="Security News"/>
-    <meta property="og:title" content="Security News"/>
-    <meta property="og:description"
-          content="Daily aggregated public security news, advisories, threat intelligence, cloud security bulletins, and security product updates."/>
-    <meta property="og:url" content="https://security.libredevops.org"/>
-
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image"/>
-    <meta name="twitter:title" content="Security News"/>
-    <meta name="twitter:site" content="@LibreDevOps"/>
-    <meta name="twitter:description"
-          content="Daily aggregated public security news, advisories, threat intelligence, cloud security bulletins, and security product updates."/>
-
-    <link rel="manifest" href="manifest.json"/>
-    <link rel="icon" href="favicon.ico"/>
-    <link rel="stylesheet" href="css/styles.css"/>
-
-    <!-- Inline theme bootstrap: applies the saved theme before first paint to
-         avoid a flash. Whitelisted in the CSP above by its sha256 hash, so it
-         must stay byte-identical to that hash: regenerate the hash if edited. -->
-    <script>(function(){var s=localStorage.getItem("securitynews-theme");document.documentElement.setAttribute("data-theme",s==="light"?"light":"dark");})();</script>
+  <!-- The one inline script: it sets the theme before the first paint and starts the download of
+    the list. After the stylesheet it would wait for it. The policy allows it by its hash, and the
+    deploy step reads it with a grep, so it stays on one line. -->
+  <script>(function(){var t=null;try{t=localStorage.getItem("securitynews-theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"}document.documentElement.setAttribute("data-theme",t);window.feedRequest=fetch("data/feeds.json",{cache:"no-cache"});window.feedRequest.catch(function(){})})();</script>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <script src="js/app.js" defer integrity="sha384-zrF8fmyb7oSi5s5ea96lrwT3WDW4By1awGKjQwE/u0LsUJI8BXWQU8ycLpQNRoNB" crossorigin="anonymous"></script>
 </head>
 
 <body>
-<header>
-    <div class="header-content">
-        <div class="logo">
-            <a
-                    href="https://libredevops.org"
-                    class="logo-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Libre DevOps home"
-            >
-                <img
-                        src="security-libre-devops-white.png"
-                        alt="Libre DevOps Security"
-                        class="site-logo"
-                />
-            </a>
+<a class="skip-link" href="#list">Skip to the list</a>
 
-            <div class="logo-text">
-                <h1>Security News</h1>
-                <p class="subtitle">
-                    Daily security intelligence, advisories, threat research, and vendor security updates
-                </p>
-            </div>
-
-            <div class="logo-spacer"></div>
-        </div>
-
-        <div class="header-actions">
-            <div class="search-box">
-                <span class="search-icon">🔍</span>
-                <input
-                        id="search-input"
-                        type="text"
-                        placeholder="Search articles, vendors, products, advisories..."
-                        autocomplete="off"
-                        aria-label="Search security articles"
-                />
-            </div>
-
-            <button
-                    id="bookmarks-toggle"
-                    type="button"
-                    aria-label="Toggle bookmarked articles"
-                    aria-pressed="false"
-            >
-                ⭐ Bookmarks
-            </button>
-
-            <a
-                    href="data/feed.xml"
-                    class="rss-button"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Open RSS feed"
-            >
-                📡 RSS
-            </a>
-
-            <button
-                    id="theme-toggle"
-                    type="button"
-                    aria-label="Toggle theme"
-            >
-                ☀️
-            </button>
-
-            <!--
-              Inline SVG rather than a remote or file-based icon: the CSP is
-              default-src 'self' with img-src 'self' data:, and inlining keeps
-              it to zero extra requests. currentColor makes it follow the same
-              colour as the neighbouring controls in both themes.
-
-              The path is the official GitHub mark, copied verbatim from
-              primer/octicons icons/mark-github-16.svg rather than hand drawn.
-            -->
-            <a
-                    id="github-link"
-                    href="https://github.com/libre-devops/security-news"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="View this project on GitHub"
-                    title="View this project on GitHub"
-            >
-                <svg viewBox="0 0 16 16" width="22" height="22" aria-hidden="true" focusable="false" fill="currentColor">
-                    <path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"/>
-                </svg>
-            </a>
-        </div>
-
-        <div class="stats-bar">
-            <span id="total-count">0 articles</span>
-            <span id="showing-count">Showing 0 articles</span>
-            <span id="last-updated">Last updated: --</span>
-        </div>
+<header class="site-header">
+  <h1 class="sr-only">Security News</h1>
+  <div class="bar" id="bar">
+    <div class="brand">
+      <a href="https://libredevops.org"><img src="icons/logo-mark.png" alt="Libre DevOps" width="36" height="36"/></a>
+      <a class="site-title" href="./">Security News</a>
     </div>
+
+    <form class="search" id="search" role="search">
+      <label class="sr-only" for="search-input">Search the list</label>
+      <input id="search-input" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" maxlength="200" placeholder="Search titles, text and CVE ids"/>
+      <button class="bar-button narrow-only" type="button" data-action="search-close">Close</button>
+    </form>
+
+    <button class="bar-button narrow-only" id="search-open" type="button" data-action="search-open" aria-label="Search">
+      <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="9" cy="9" r="5.5"/><path d="M13.2 13.2 17 17"/></svg>
+    </button>
+    <button class="bar-button narrow-only" id="filters-open" type="button" data-action="open-dialog" data-dialog="filter-sheet">
+      <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 5.5h14M5.5 10h9M8 14.5h4"/></svg>
+      <span class="filters-word">Filters</span><span class="badge" id="filters-badge" hidden></span>
+    </button>
+    <button class="bar-button narrow-only" id="menu-open" type="button" popovertarget="site-nav" aria-label="Menu">
+      <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path stroke-width="3" d="M10 4.5h.01M10 10h.01M10 15.5h.01"/></svg>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Site" popover>
+      <a id="digest-link" href="?view=digest" data-action="digest">Digest</a>
+      <button type="button" data-action="open-dialog" data-dialog="feeds-dialog">Feeds</button>
+      <button type="button" id="sources-open" data-action="open-dialog" data-dialog="sources-dialog" disabled>Sources</button>
+      <button type="button" class="keys-open" data-action="open-dialog" data-dialog="keys-dialog">Shortcuts</button>
+      <button type="button" class="narrow-only" data-action="copy-link">Copy link</button>
+      <button type="button" id="theme-toggle" data-action="theme">Light theme</button>
+      <a href="https://github.com/libre-devops/security-news">GitHub</a>
+    </nav>
+  </div>
 </header>
 
-<section class="filters">
-    <div class="filter-section-title">Categories</div>
-
-    <div class="filter-scroll">
-        <div id="filter-pills" class="filter-pills">
-            <button class="pill active">Loading categories...</button>
-        </div>
+<div class="layout">
+  <aside class="rail" id="rail" aria-label="Filters">
+    <div class="rail-head">
+      <h2>Filters</h2>
+      <button class="text-button" id="rail-clear" type="button" data-action="clear-filters" hidden>Clear filters</button>
     </div>
-</section>
+    <form id="filters" hidden>
+      <fieldset id="kind-group"><legend>Kind</legend><div class="options" id="kind-options"></div></fieldset>
+      <fieldset id="range-group"><legend>Range</legend><div class="options" id="range-options"></div></fieldset>
+      <fieldset id="only-group"><legend class="sr-only">Show only</legend><div class="options" id="only-options"></div></fieldset>
+      <fieldset id="publisher-group"><legend>Publisher</legend><div class="options" id="publisher-options"></div></fieldset>
+      <fieldset id="product-group"><legend>Product</legend><div class="options" id="product-options"></div>
+        <button class="text-button" id="products-more" type="button" data-action="more-products" aria-expanded="false" hidden></button></fieldset>
+      <fieldset id="display-group" class="wide-only"><legend>Display</legend><div class="options" id="display-options"></div></fieldset>
+    </form>
+  </aside>
 
-<main>
-    <div class="controls">
-        <div></div>
-
-        <div class="controls-right">
-            <select id="date-filter" aria-label="Filter by date">
-                <option value="all">All Time</option>
-                <option value="today">Today</option>
-                <option value="week">Last 7 Days</option>
-                <option value="month">Last 30 Days</option>
-            </select>
-
-            <select id="sort-by" aria-label="Sort articles">
-                <option value="date-desc">Newest First</option>
-                <option value="date-asc">Oldest First</option>
-                <option value="source">Source A to Z</option>
-                <option value="vendor">Vendor A to Z</option>
-            </select>
-        </div>
-    </div>
-
-    <div id="loading" class="loading visible">
-        <div class="loading-spinner"></div>
-        <p>Loading security intelligence feeds...</p>
+  <main>
+    <div class="status">
+      <div class="status-line">
+        <p id="status" role="status">Loading the list</p>
+        <p id="new-status" hidden><button class="text-button" id="new-count" type="button" data-action="show-new"></button> <span id="new-since"></span></p>
+        <button class="text-button" id="mark-seen" type="button" data-action="mark-seen" hidden>Mark all as seen</button>
+        <button class="text-button wide-only" type="button" data-action="copy-link">Copy link</button>
+      </div>
+      <div class="status-line">
+        <p id="updated"></p>
+        <button class="text-button" id="sources-status" type="button" data-action="open-dialog" data-dialog="sources-dialog" hidden></button>
+        <button class="text-button" id="kev-status" type="button" data-action="show-kev" hidden></button>
+      </div>
+      <ul class="chips narrow-only" id="chips" aria-label="Active filters"></ul>
     </div>
 
-    <div id="no-results" class="no-results">
-        <p>🔍 No articles found matching your criteria.</p>
-        <p>Try adjusting your filters, search terms, or broadening the date range.</p>
+    <div id="list" tabindex="-1">
+      <noscript><p class="empty">This page needs JavaScript to show the list. The <a href="data/feed.xml">RSS feed</a> has the newest 100 items.</p></noscript>
+      <ul class="skeleton" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ul>
     </div>
+    <p class="more" id="more" hidden></p>
+  </main>
+</div>
 
-    <section id="articles-grid" class="articles-grid"></section>
-</main>
+<footer class="site-footer">
+  <p>No accounts, no cookies and no tracking. Saved items, the theme and the time of your last visit stay in this browser.</p>
+  <p>Rebuilt several times a day from public sources. <span id="credits" hidden>Exploited marks: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalogue</a> (CC0 1.0). EPSS scores: <a href="https://www.first.org/epss/">FIRST</a><span id="epss-date"></span>. <button class="text-button" type="button" data-action="open-dialog" data-dialog="sources-dialog">Sources and licences</button></span></p>
+  <p>One engineer's open source work, <a href="https://github.com/libre-devops/security-news/blob/master/LICENSE">MIT licence</a>.</p>
+</footer>
 
-<div id="toast" class="toast"></div>
-
-<!--
-  Full post viewer. Native <dialog> so focus trapping, Escape to close and the
-  backdrop come from the platform rather than hand-rolled JS. The content is
-  built entirely by app.js with DOM methods, so nothing from the feed is ever
-  parsed as markup.
--->
-<dialog id="article-dialog" class="article-dialog" aria-labelledby="dialog-body">
-    <div class="dialog-panel">
-        <button id="dialog-close" class="dialog-close" type="button" aria-label="Close">×</button>
-        <div id="dialog-body" class="dialog-body"></div>
-    </div>
+<dialog class="dialog sheet" id="filter-sheet" aria-labelledby="filter-sheet-title">
+  <div class="dialog-head">
+    <h2 id="filter-sheet-title">Filters</h2>
+    <button class="button" type="button" data-action="close-dialog">Close</button>
+  </div>
+  <div class="dialog-body" id="sheet-body"></div>
+  <div class="dialog-foot">
+    <p class="sr-only" id="sheet-status" role="status"></p>
+    <button class="button" id="sheet-clear" type="button" data-action="clear-filters">Clear filters</button>
+    <button class="button primary" id="sheet-done" type="button" data-action="close-dialog">Show the list</button>
+  </div>
 </dialog>
-<script
-        src="js/app.js"
-        defer
-        integrity="sha384-FHmVFta4SqpKkHPohMLRTFQjmeURqRbFM96FaG9v7x8s5Scs9ZpRJsbLpLIIfb8d"
-        crossorigin="anonymous"
-></script>
+
+<dialog class="dialog" id="feeds-dialog" aria-labelledby="feeds-title">
+  <div class="dialog-head">
+    <h2 id="feeds-title">Feeds</h2>
+    <button class="button" type="button" data-action="close-dialog">Close</button>
+  </div>
+  <div class="dialog-body">
+    <p>RSS feeds for a feed reader or a chat channel. There is no feed for a search or a mix of filters: use the closest one.</p>
+    <div id="feeds-list"></div>
+  </div>
+</dialog>
+
+<dialog class="dialog wide" id="sources-dialog" aria-labelledby="sources-title">
+  <div class="dialog-head">
+    <h2 id="sources-title">Sources</h2>
+    <button class="button" type="button" data-action="close-dialog">Close</button>
+  </div>
+  <div class="dialog-body">
+    <p id="sources-summary"></p>
+    <table class="table stack">
+      <caption class="sr-only">Every source, its state in the last build and its terms</caption>
+      <thead><tr><th scope="col">Source</th><th scope="col">State</th><th scope="col" class="number">Items</th><th scope="col">Newest item</th><th scope="col">Terms</th></tr></thead>
+      <tbody id="sources-body"></tbody>
+    </table>
+    <h3>Credits</h3>
+    <ul class="credits">
+      <li><strong>NCSC</strong>: Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</li>
+      <li><strong>Exploited marks</strong>: CISA <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">Known Exploited Vulnerabilities catalogue</a>, <a href="https://www.cisa.gov/sites/default/files/licenses/kev/license.txt">CC0 1.0</a>. CISA does not endorse this site.</li>
+      <li><strong>EPSS scores</strong>: the <a href="https://www.first.org/epss/">Exploit Prediction Scoring System</a> of FIRST, generated by Empirical Security.</li>
+      <li><strong>Google Cloud security bulletins</strong>: portions of this page are modifications based on work <a href="https://docs.cloud.google.com/support/bulletins">created and shared by Google</a> and used according to terms described in the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons 4.0 Attribution License</a>. Titles and texts are shortened.</li>
+      <li><strong>Splunk analytic stories and content releases</strong>: <a href="https://github.com/splunk/security_content">splunk/security_content</a>, <a href="https://github.com/splunk/security_content/blob/develop/LICENSE">Apache 2.0</a>, shortened.</li>
+      <li><strong>dirkjanm.io</strong>: Dirk-jan Mollema, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, shortened.</li>
+      <li><strong>Splunk Enterprise releases</strong>: <a href="https://endoflife.date/splunk">endoflife.date</a>, <a href="https://github.com/endoflife-date/endoflife.date/blob/master/LICENSE">MIT</a>.</li>
+      <li><strong>Advanced hunting schema changes</strong>: <a href="https://github.com/MSCloudInternals/XDRInternals">XDRInternals</a>, <a href="https://github.com/MSCloudInternals/XDRInternals/blob/main/LICENSE">MIT</a>.</li>
+    </ul>
+    <p>Titles, summaries and trademarks belong to their publishers.</p>
+  </div>
+</dialog>
+
+<dialog class="dialog" id="keys-dialog" aria-labelledby="keys-title">
+  <div class="dialog-head">
+    <h2 id="keys-title">Shortcuts</h2>
+    <button class="button" type="button" data-action="close-dialog">Close</button>
+  </div>
+  <div class="dialog-body">
+    <table class="table">
+      <caption class="sr-only">Keys and what each one does</caption>
+      <thead><tr><th scope="col">Key</th><th scope="col">Action</th></tr></thead>
+      <tbody>
+        <tr><td><kbd>j</kbd> <kbd>k</kbd></td><td>Next item, previous item</td></tr>
+        <tr><td><kbd>Enter</kbd></td><td>Open the item in a new tab</td></tr>
+        <tr><td><kbd>o</kbd></td><td>Open or close its details</td></tr>
+        <tr><td><kbd>s</kbd></td><td>Save it, or remove it from the saved items</td></tr>
+        <tr><td><kbd>/</kbd></td><td>Search</td></tr>
+        <tr><td><kbd>?</kbd></td><td>This list</td></tr>
+        <tr><td><kbd>Esc</kbd></td><td>Close a dialog, or clear the search</td></tr>
+      </tbody>
+    </table>
+    <label class="option keys-switch"><input type="checkbox" id="keys-enabled" checked/><span class="option-mark" aria-hidden="true"></span><span class="option-text">Single-key shortcuts</span></label>
+  </div>
+</dialog>
+
+<p class="toast" id="toast" role="status"></p>
+
+<!-- app.js copies these for each row and each filter. -->
+<template id="row-template">
+  <li class="row">
+    <h3 class="row-title"><a class="item-link" target="_blank" rel="noopener noreferrer"></a></h3>
+    <div class="row-info"><span class="row-meta"></span></div>
+    <div class="row-actions">
+      <button class="row-button row-toggle" type="button" data-action="details" aria-expanded="false"><span class="row-word">Details</span><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button>
+      <button class="row-button row-save" type="button" data-action="save" aria-pressed="false"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 2.5h8v11L8 10.4l-4 3.1z"/></svg></button>
+    </div>
+  </li>
+</template>
+<template id="option-template">
+  <label class="option"><input/><span class="option-mark" aria-hidden="true"></span><span class="option-text"></span><span class="count"></span></label>
+</template>
 </body>
 </html>

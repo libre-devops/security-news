@@ -116,7 +116,9 @@ export const VENDOR_TERMS = [
 
 // A flagged word a file has a real reason to use (a quotation, a tool's own output), as
 // 'path/from/root' -> exact phrases.
-export const ALLOWED = {};
+export const ALLOWED = {
+    'js/app.js': ['summarize Devices'], // a KQL operator, in the hunting query
+};
 
 const FENCE = /^\s*(`{3,}|~{3,})/;
 

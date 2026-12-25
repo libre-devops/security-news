@@ -51,22 +51,23 @@ merged change goes live at the next run of that workflow.
 The page shows text that other people wrote. These rules keep that text from running as code.
 
 - The script stores feed text as plain text (`clean_html` strips the markup), and the page
-  writes it only through `textContent`. `innerHTML` is only ever set to an empty string, to
-  clear a container. Never put HTML in `feeds.json`.
+  writes it only through `textContent`. Never put HTML in `feeds.json`.
 - Every URL from the feed goes through `isSafeUrl` (http and https only) before it becomes a
-  link, and an article whose link fails is dropped. Product ids are checked against a fixed
-  list.
+  link, and an article whose link fails is dropped. A kind, a publisher or a product counts only
+  when it is in `LABELS` in `js/app.js`, because it reaches an attribute and the address.
 - The Content Security Policy is a `<meta>` tag in `index.html`, because GitHub Pages sends
   no custom headers. It allows same-origin requests only (`default-src 'self'`,
   `connect-src 'self'`): no CDN, no remote script, font, image or analytics. With
   `style-src 'self'` there is no `style` attribute and no `<style>` block in the HTML.
-- One inline script (the theme bootstrap) is allowed by its sha256 hash, and `js/app.js`
-  loads with subresource integrity. The deploy step "Patch sw.js cache version, index.html
-  SRI and CSP hashes" rewrites every `integrity` attribute with the hash of `js/app.js`, and
-  every `'sha256-...'` with the hash of the first inline `<script>`. A second inline script,
-  or a second script with SRI, gets the wrong hash and breaks the deployed page unless that
-  step changes in the same pull request. The inline script stays on one line: the step reads
-  it with a line-based `grep`.
+- The policy also turns on trusted types, so the browser refuses any string given to
+  `innerHTML`, an empty one included. `replaceChildren()` clears a container.
+- One inline script is allowed by its sha256 hash. It sets the theme before the first paint and
+  starts the download of the data. `js/app.js` loads with subresource integrity. The deploy step
+  "Patch sw.js cache version, index.html SRI and CSP hashes" rewrites every `integrity`
+  attribute with the hash of `js/app.js`, and every `'sha256-...'` with the hash of the first
+  inline `<script>`. A second inline script, or a second script with SRI, gets the wrong hash
+  and breaks the deployed page unless that step changes in the same pull request. The inline
+  script stays on one line: the step reads it with a line-based `grep`.
 - A new static file goes in `STATIC_ASSETS` in `sw.js` (the worker's precache list) and in
   the "Stage site for deploy" step of the workflow. That step copies the files it names and
   the `css`, `js`, `data` and `icons` folders. Anything else is not published.
@@ -99,8 +100,8 @@ this applies to the README, comments, messages and pull requests.
 ## Words on screen
 
 Buttons, labels, filters, empty states and messages are written as an engineering team writes
-them. A label is a short noun in sentence case (Categories, Date, Sort order). A button is a
-verb (Search, Close, Copy). Use the vendor's own terms. A message says what happened and then
+them. A label is a short noun in sentence case (Kind, Range, Publisher). A button is a verb
+(Print, Close, Copy link). Use the vendor's own terms. A message says what happened and then
 what to do. No conversational filler, and no explaining the obvious.
 
 ## Facts
@@ -128,15 +129,13 @@ what to do. No conversational filler, and no explaining the obvious.
 
 ## Pitfalls already met
 
-- The `integrity` hash committed in `index.html` goes stale with any edit to `js/app.js`.
-  The deploy patches its own copy, so the live site is right, but on `just serve` the browser
-  refuses the script and the page stays on "Loading categories...". To test locally, put in
-  the new hash: `openssl dgst -sha384 -binary js/app.js | openssl base64 -A`.
+- The `integrity` hash in `index.html` goes stale with any edit to `js/app.js`. The browser then
+  refuses the script and the page stays on its grey rows. A test fails until the new hash is in:
+  `openssl dgst -sha384 -binary js/app.js | openssl base64 -A`.
 - `node --test scripts/tests/` fails on Node 24 with "Cannot find module": it takes a folder
   for a file. Pass the glob, in quotes.
-- `js/app.js` is stored with CRLF line endings. An editor that changes them turns the diff
-  into the whole file.
-- The cache name in `sw.js` keeps the form `securitynews-v...`. The deploy replaces it with
-  the commit hash and stops if it cannot find it.
+- `sw.js` has two caches. The name of the page's cache keeps the form `securitynews-v...`: the
+  deploy replaces it with the commit hash and stops if it cannot find it. `securitynews-data`
+  holds the last list and stays through a deploy, or a reader offline would lose it.
 - `frame-ancestors` does nothing in a `<meta>` policy. Browsers ignore it there and log an
   error.

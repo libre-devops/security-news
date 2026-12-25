@@ -145,7 +145,7 @@ jobs:
           # Runs after the patch step so the patched sw.js/index.html are staged.
           rm -rf _site
           mkdir -p _site
-          cp index.html sw.js manifest.json favicon.ico security-libre-devops-white.png _site/
+          cp index.html sw.js manifest.json favicon.ico _site/
           cp -r css js data icons _site/
 
       - name: Configure GitHub Pages

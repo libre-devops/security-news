@@ -9,69 +9,21 @@ Built for security engineers, defenders, cloud architects, SOC analysts, inciden
 
 ---
 
-## Features
+## The page
 
-* 📰 **Multi-vendor security aggregation**
-  Collects public cybersecurity content from major security vendors, advisory feeds, threat intelligence sources, and public security authorities.
+* **Filters:** kind, publisher, product and a range of 24 hours to 90 days. Each choice shows how many items it gives. The address holds the view, so you can bookmark it or send it to someone.
+* **Search:** titles, sources, the stored text and CVE ids.
+* **New:** items that arrived since your last visit are marked, and counted in the tab's title.
+* **Exploited and EPSS:** an item is marked when a CVE it names is in the CISA Known Exploited Vulnerabilities (KEV) catalogue, or has an EPSS score of 0.1 or more.
+* **Details:** the text, the links and a table of the CVEs, with CISA's due dates and the other items that name them. **Copy hunting query** gives a Defender XDR advanced hunting query for those CVEs.
+* **Known exploited:** what CISA added to the catalogue, by day.
+* **Digest:** the items in view grouped by kind, to print or to copy as Markdown.
+* **Feeds:** an RSS feed for everything, and one for each kind, publisher and product.
+* **Saved items:** kept in your browser, also after they have left the list.
+* **Keys:** press `?` for the list. They can be switched off.
+* **Offline:** after one visit the page opens without a connection and gives the date of its copy.
 
-* 🔍 **Fast full-text search**
-  Search across:
-
-  * article titles
-  * summaries
-  * vendors
-  * sources
-  * categories
-  * threat intelligence content
-
-* 🏷️ **Automatic categorisation**
-  Dynamically classifies content into security product and intelligence categories.
-
-* ⭐ **Bookmarks**
-  Save articles locally in browser storage for later review.
-
-* 🌙 **Theme support**
-  Dark and light mode support.
-
-* 📱 **Responsive UI**
-  Optimised for desktop, tablet, and mobile.
-
-* 📡 **RSS output**
-  Consume the aggregated feed externally:
-
-```text
-https://security.libredevops.org/data/feed.xml
-```
-
-* ⚡ **Progressive Web App (PWA)**
-  Installable with offline caching support.
-
-* 🤖 **Automated updates**
-  Feed ingestion and deployment runs every 6 hours.
-
-* 📊 **Pipeline observability**
-  Tracks:
-
-  * newly added articles
-  * removed articles
-  * duplicate article removal
-  * stale content expiry
-  * feed diff summaries
-
-* 🔐 **Security-hardened frontend**
-  Includes:
-
-  * strict Content Security Policy (CSP)
-  * Referrer Policy
-  * DOM-safe rendering
-  * URL protocol allowlisting
-  * service worker validation
-  * feed sanitisation
-  * defensive localStorage handling
-  * same-origin cache enforcement
-
-* 🌍 **Static hosting**
-  No backend. No accounts. No cookies. No tracking.
+It is plain HTML, CSS and JavaScript on GitHub Pages: no framework, no build step, no backend, no accounts, no cookies and no tracking. The feed job runs every six hours.
 
 ---
 
