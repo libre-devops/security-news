@@ -12,9 +12,11 @@ permissions:
   pages: write
   id-token: write
 
+# A second run waits for the first. Cancelled between its push and its deploy, a run would leave
+# new data in the repository and the old site on the web.
 concurrency:
-  group: microsoft-security-news-feed
-  cancel-in-progress: true
+  group: security-news-feed
+  cancel-in-progress: false
 
 jobs:
   build-and-deploy:
@@ -45,7 +47,14 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r scripts/requirements.txt
 
-      - name: Fetch Microsoft security feeds
+      # Before the fetch, so a pipeline that is broken never publishes. No test uses the network.
+      - name: Run the Python tests
+        run: python -m unittest discover -s tests
+
+      - name: Fetch security feeds
+        # With shell: bash the step runs with pipefail. Without it the exit code is tee's, and a
+        # run that refused to publish would go on to deploy.
+        shell: bash
         env:
           # Message Center is the one source that needs credentials. These are identifiers, not
           # secrets, so they are Actions variables. They are deliberately not AZURE_CLIENT_ID or
@@ -56,12 +65,18 @@ jobs:
           # that one source, so the site still builds from the public feeds.
           MESSAGE_CENTER_CLIENT_ID: ${{ vars.MESSAGE_CENTER_CLIENT_ID }}
           MESSAGE_CENTER_TENANT_ID: ${{ vars.MESSAGE_CENTER_TENANT_ID }}
+          # For the list of Splunk's content releases, from GitHub's API. Without a token the
+          # limit is 60 requests an hour for everyone on the runner's address. http.py sends it
+          # to api.github.com only.
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           python scripts/fetch_feeds.py | tee feed-output.log
 
+      # Also when the fetch fails: the table of sources says why.
       - name: Publish pipeline summary
+        if: ${{ !cancelled() && hashFiles('feed-output.log') != '' }}
         run: |
-          echo "# 🛡️ Microsoft Security Feed Update" >> $GITHUB_STEP_SUMMARY
+          echo "# Security feed update" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
           echo '```' >> $GITHUB_STEP_SUMMARY
           cat feed-output.log >> $GITHUB_STEP_SUMMARY
@@ -72,12 +87,14 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+          # These two only. data/feeds/ is rebuilt by every run, so it is deployed and never
+          # committed.
           git add data/feeds.json data/feed.xml
 
           if git diff --staged --quiet; then
             echo "No feed changes detected."
           else
-            git commit -m "🛡️ Update Microsoft security feeds - $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git commit -m "🛡️ Update security feeds - $(date -u '+%Y-%m-%d %H:%M UTC')"
             git push
           fi
 
@@ -143,10 +160,13 @@ jobs:
           # Publish only what the live site serves. This keeps .git/, scripts/,
           # .github/, docs and the unused source logos out of the Pages artifact.
           # Runs after the patch step so the patched sw.js/index.html are staged.
+          # data/ includes data/feeds/, the feeds this run made for each kind, publisher and
+          # product. The page lists them from index.json, so a site without it is not deployed.
           rm -rf _site
           mkdir -p _site
           cp index.html sw.js manifest.json favicon.ico security-libre-devops-white.png _site/
           cp -r css js data icons _site/
+          test -s _site/data/feeds/index.json
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v6
