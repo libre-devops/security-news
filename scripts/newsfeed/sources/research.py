@@ -98,16 +98,19 @@ SOURCES: tuple[Source, ...] = (
         # The weekly newsletter and the staff interviews.
         exclude_categories=("Threat Source newsletter", "Humans of Talos"),
         home="https://blog.talosintelligence.com/",
-        terms="Copyright Cisco, no terms for the feed",
+        # No terms are given for the feed.
+        terms="Copyright Cisco",
         terms_url="https://blog.talosintelligence.com/",
     ),
     _blog(
         id="unit42",
+        excerpt=False,
         name="Unit 42",
         url="https://unit42.paloaltonetworks.com/feed/",
         include_categories=("Threat Research",),
         home="https://unit42.paloaltonetworks.com/",
-        terms="Palo Alto Networks Terms of Use: personal use, no republishing, feeds not mentioned",
+        # Personal use and no republishing, and feeds are not mentioned: so a title and a link only.
+        terms="Palo Alto Networks terms of use",
         terms_url="https://www.paloaltonetworks.com/legal-notices/terms-of-use",
     ),
     _blog(
@@ -116,7 +119,8 @@ SOURCES: tuple[Source, ...] = (
         # The address the blog links as its RSS feed. Each description is a whole post.
         url="https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
         home="https://cloud.google.com/blog/topics/threat-intelligence",
-        terms="Google Terms of Service, automated reading as robots.txt allows",
+        # They allow automated reading as far as robots.txt does.
+        terms="Google terms of service",
         terms_url="https://policies.google.com/terms",
     ),
     _blog(
@@ -124,7 +128,8 @@ SOURCES: tuple[Source, ...] = (
         name="The DFIR Report",
         url="https://thedfirreport.com/feed/",
         home="https://thedfirreport.com/",
-        terms="Copyright The DFIR Report, no terms for the feed",
+        # No terms are given for the feed.
+        terms="Copyright The DFIR Report",
         terms_url="https://thedfirreport.com/",
     ),
     _blog(
@@ -132,7 +137,8 @@ SOURCES: tuple[Source, ...] = (
         name="Volexity",
         url="https://www.volexity.com/feed/",
         home="https://www.volexity.com/blog/",
-        terms="Copyright Volexity, no terms for the feed",
+        # No terms are given for the feed.
+        terms="Copyright Volexity",
         terms_url="https://www.volexity.com/",
     ),
     _blog(
@@ -140,7 +146,8 @@ SOURCES: tuple[Source, ...] = (
         name="watchTowr Labs",
         url="https://labs.watchtowr.com/rss/",
         home="https://labs.watchtowr.com/",
-        terms="Copyright watchTowr, open to automated reading and published to be cited",
+        # robots.txt invites automated reading, and to be cited.
+        terms="Copyright watchTowr",
         terms_url="https://labs.watchtowr.com/robots.txt",
     ),
     _blog(
@@ -154,11 +161,13 @@ SOURCES: tuple[Source, ...] = (
     ),
     _blog(
         id="cloudbrothers",
+        excerpt=False,
         name="Cloudbrothers",
         url="https://cloudbrothers.info/en/index.xml",  # the other one links the German pages
         default_author="Fabian Bader",
         home="https://cloudbrothers.info/en/",
-        terms="Copyright Fabian Bader, copies for private use only, feeds not mentioned",
+        # Copies for private use only, and feeds are not mentioned: so a title and a link only.
+        terms="Copyright Fabian Bader",
         terms_url="https://cloudbrothers.info/en/impressum/",
     ),
     _blog(
@@ -168,8 +177,9 @@ SOURCES: tuple[Source, ...] = (
         url="https://doublepulsar.com/feed",
         default_author="Kevin Beaumont",
         home="https://doublepulsar.com/",
-        # That file also names Medium's licence, which answers HTTP 403 to anything but a browser.
-        terms="Hosted on Medium: robots.txt leaves the feed open, Medium's licence not read",
-        terms_url="https://doublepulsar.com/robots.txt",
+        # robots.txt leaves the feed open. It also names Medium's licence, which answers HTTP 403 to
+        # anything but a browser, so its terms are not known here.
+        terms="Copyright Kevin Beaumont",
+        terms_url="https://doublepulsar.com/",
     ),
 )

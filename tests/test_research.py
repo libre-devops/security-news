@@ -101,13 +101,33 @@ class SummaryOnly(unittest.TestCase):
                 articles, _ = support.read(source, feed)
                 article = articles[0]
                 self.assertLessEqual(len(article["summary"]), 300)
-                self.assertTrue(article["summary"].endswith("..."))
+                self.assertEqual(
+                    article["summary"][-3:], "..." if source.excerpt else ""
+                )
                 self.assertNotIn("body", article)
                 self.assertNotIn("links", article)
                 # Only what is written counts: the private keys go before that.
                 written = {k: v for k, v in article.items() if not k.startswith("_")}
                 self.assertLess(len(json.dumps(written)), 1500)
                 self.assertNotIn("The last line", json.dumps(written))
+
+    def test_terms_that_allow_no_copying_leave_a_title_and_a_link(self):
+        silent = [source for source in SOURCES if not source.excerpt]
+        self.assertEqual([source.id for source in silent], ["unit42", "cloudbrothers"])
+        for source in silent:
+            with self.subTest(source.id):
+                feed = post(f"{SENTENCE}It used CVE-2026-100001 in Microsoft Sentinel.")
+                feed = feed.replace(
+                    b"<title>A made",
+                    b"<category>Threat Research</category><title>A made",
+                )
+                [article], _ = support.read(source, feed)
+                self.assertEqual(article["summary"], "")
+                written = {k: v for k, v in article.items() if not k.startswith("_")}
+                self.assertNotIn("intruder", json.dumps(written))
+                # The text still says what the post is about.
+                self.assertIn("sentinel", [tag["id"] for tag in article["products"]])
+                self.assertIn("CVE-2026-100001", article["_text"])
 
     def test_a_cve_id_beyond_the_cut_is_still_found(self):
         article = read_one(

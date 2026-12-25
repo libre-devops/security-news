@@ -66,7 +66,7 @@ class Source:
     group: str  # the filter it sits under, one of GROUPS
     kind: str  # one of KINDS
     home: str  # a page a reader can open, never an API address
-    terms: str  # the licence or terms, in a few words
+    terms: str  # the name of the licence or terms. It is on the page: notes go in a comment
     terms_url: str = ""
     mirrors: tuple[str, ...] = ()  # the same file elsewhere, for when url fails
     product: str | None = None  # the tag every item gets; None classifies by text
@@ -82,6 +82,9 @@ class Source:
     drop_titles: tuple[str, ...] = ()
     keep_titles: tuple[str, ...] = ()
     body: bool = False  # True only where the licence lets the page store the text
+    excerpt: bool = (
+        True  # False where the terms let nothing be copied: a title and a link only
+    )
     handler: Handler | None = None  # None reads it as an RSS or Atom feed
 
     # Fields the page has always been given.
@@ -196,7 +199,7 @@ _CHECKS: dict[str, tuple[Callable[[Any], bool], bool]] = {
         lambda v: isinstance(v, list)
         and 0 < len(v) <= MAX_CVES
         and v == sorted(set(v))
-        and all(re.fullmatch(r"CVE-\d{4}-\d{4,}", i) for i in v),
+        and all(re.fullmatch(r"CVE-\d{4}-\d{4,19}", i) for i in v),
         False,
     ),
     "children": (

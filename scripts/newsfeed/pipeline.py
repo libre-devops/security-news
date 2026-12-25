@@ -126,7 +126,7 @@ def previous_items(source: Source, ctx: Context) -> list[Article]:
             "source": source.name,
             "source_group": source.group,
             "vendor": source.vendor,
-            "summary": truncate(before.get("summary") or ""),
+            "summary": truncate(before.get("summary") or "") if source.excerpt else "",
         }
         if "kind" not in before:
             # From the script before this one. It gave vendor tags for a word in the text, and one

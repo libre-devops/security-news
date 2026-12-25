@@ -41,7 +41,7 @@ RETIRED_IDS = (
     "threat_intel",
 )
 
-TERMS = "Microsoft Terms of Use: personal, non-commercial use"
+TERMS = "Microsoft terms of use"  # personal, non-commercial use
 TERMS_URL = "https://www.microsoft.com/en-us/legal/terms-of-use"
 
 BLOG_URL = "https://www.microsoft.com/en-us/security/blog/"
