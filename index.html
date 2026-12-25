@@ -61,7 +61,7 @@
 
     <!-- Inline theme bootstrap: applies the saved theme before first paint to
          avoid a flash. Whitelisted in the CSP above by its sha256 hash, so it
-         must stay byte-identical to that hash — regenerate the hash if edited. -->
+         must stay byte-identical to that hash: regenerate the hash if edited. -->
     <script>(function(){var s=localStorage.getItem("securitynews-theme");document.documentElement.setAttribute("data-theme",s==="light"?"light":"dark");})();</script>
 </head>
 
@@ -188,8 +188,8 @@
             <select id="sort-by" aria-label="Sort articles">
                 <option value="date-desc">Newest First</option>
                 <option value="date-asc">Oldest First</option>
-                <option value="source">Source A–Z</option>
-                <option value="vendor">Vendor A–Z</option>
+                <option value="source">Source A to Z</option>
+                <option value="vendor">Vendor A to Z</option>
             </select>
         </div>
     </div>

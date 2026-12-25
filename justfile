@@ -192,5 +192,15 @@ py-check:
 serve:
     python3 -m http.server 8000
 
-# Everything that can run offline: Python gates plus the Terraform gates.
-check: py-check validate
+# --- House style ---------------------------------------------------------------------------
+
+# List every break of the wording rules in AI.md. Fails on an error: a dash, a curly quote, an attribution.
+prose:
+    node scripts/check-prose.mjs
+
+# Run the Node tests: the wording check's own tests, and that no file breaks a hard rule.
+test:
+    node --test "scripts/tests/*.test.mjs"
+
+# Everything that can run offline: the Node tests, the Python gates and the Terraform gates.
+check: test py-check validate

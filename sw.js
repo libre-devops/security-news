@@ -25,7 +25,7 @@ const STATIC_ASSETS = [
 const FEED_PATHS = new Set(["/data/feeds.json", "/data/feed.xml"]);
 
 // ---------------------------------------------------------------------------
-// Install — pre-cache static assets, then activate immediately
+// Install: pre-cache static assets, then activate immediately
 // ---------------------------------------------------------------------------
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -39,7 +39,7 @@ self.addEventListener("install", (event) => {
 });
 
 // ---------------------------------------------------------------------------
-// Activate — evict old caches and stale feed entries
+// Activate: evict old caches and stale feed entries
 // ---------------------------------------------------------------------------
 self.addEventListener("activate", (event) => {
   event.waitUntil(
@@ -79,10 +79,10 @@ self.addEventListener("activate", (event) => {
 });
 
 // ---------------------------------------------------------------------------
-// Fetch — route requests to the appropriate strategy
+// Fetch: route requests to the appropriate strategy
 // ---------------------------------------------------------------------------
 self.addEventListener("fetch", (event) => {
-  // Only handle GET — let everything else pass through untouched.
+  // Only handle GET: let everything else pass through untouched.
   if (event.request.method !== "GET") {
     return;
   }
@@ -121,13 +121,13 @@ async function fetchFeed(url) {
           .then((cache) => cache.put(url.pathname, clone))
           .catch((err) => console.warn("[SW] Feed cache write failed:", err));
       } else {
-        console.warn("[SW] Feed response had unexpected Content-Type — not caching:", contentType);
+        console.warn("[SW] Feed response had unexpected Content-Type, not caching:", contentType);
       }
     }
 
     return response;
   } catch {
-    // Network failed — serve stale cached copy if available.
+    // Network failed: serve stale cached copy if available.
     const cached = await caches.match(url.pathname);
     return cached || Response.error();
   }

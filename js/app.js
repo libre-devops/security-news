@@ -13,7 +13,7 @@
     let currentProduct = "all";
     let showBookmarksOnly = false;
 
-    // Validate localStorage contents on load — ensure it's an array of
+    // Validate localStorage contents on load: ensure it's an array of
     // strings before trusting it and fail gracefully if the value is corrupt.
     const bookmarks = new Set(loadBookmarks());
 
@@ -53,7 +53,7 @@
         "message-center": "#0EA5E9",
     };
 
-    // Allowlist of valid product IDs — rejects unexpected values injected via
+    // Allowlist of valid product IDs. Rejects unexpected values injected via
     // feed data before they ever reach a data-* attribute or CSS style.
     const KNOWN_PRODUCT_IDS = new Set(Object.keys(productColors));
 
@@ -98,7 +98,7 @@
     // ---------------------------------------------------------------------------
     function loadTheme() {
         const saved = localStorage.getItem("securitynews-theme") || "dark";
-        // Allowlist the value — only accept known themes, fall back to "dark".
+        // Allowlist the value: only accept known themes, fall back to "dark".
         const theme = saved === "light" ? "light" : "dark";
         document.documentElement.setAttribute("data-theme", theme);
         if (themeToggle) {
@@ -161,7 +161,7 @@
             showLoading(false);
             console.error(err);
 
-            // Build the error UI with DOM methods — no innerHTML with dynamic text.
+            // Build the error UI with DOM methods, no innerHTML with dynamic text.
             articlesGrid.innerHTML = "";
             const wrapper = document.createElement("div");
             wrapper.style.cssText = "grid-column:1/-1;text-align:center;padding:4rem;";
@@ -354,7 +354,7 @@
     }
 
     // ---------------------------------------------------------------------------
-    // Rendering — product filter pills
+    // Rendering: product filter pills
     // ---------------------------------------------------------------------------
     function renderProductFilters() {
         const counts = {};
@@ -398,7 +398,7 @@
     }
 
     // ---------------------------------------------------------------------------
-    // Rendering — article cards
+    // Rendering: article cards
     // ---------------------------------------------------------------------------
     function renderArticles() {
         if (isLoading) return;
@@ -412,7 +412,7 @@
 
         showNoResults(false);
 
-        // Build every card with DOM methods — zero innerHTML with dynamic content.
+        // Build every card with DOM methods, zero innerHTML with dynamic content.
         const fragment = document.createDocumentFragment();
         filteredArticles.forEach((article) => {
             fragment.appendChild(buildCard(article));
@@ -440,8 +440,8 @@
         tagsWrapper.style.cssText = "display:flex;gap:0.5rem;flex-wrap:wrap;";
 
         (article.products || []).forEach((product) => {
-            // Colour is looked up from a static map by a validated key — never
-            // interpolated from raw feed data — so there's no CSS injection risk.
+            // Colour is looked up from a static map by a validated key, never
+            // interpolated from raw feed data, so there's no CSS injection risk.
             const color = productColors[product.id] || "#64748B";
             const tag = document.createElement("span");
             tag.className = "blog-tag";
@@ -458,7 +458,7 @@
         bookmarkBtn.dataset.action = "bookmark";
         // Store the link as a data attribute without encode/decode gymnastics.
         // The link is already validated as a safe http(s) URL, so it's safe to
-        // store directly.  We read it back via dataset.link — no decodeURIComponent
+        // store directly.  We read it back via dataset.link: no decodeURIComponent
         // needed, which eliminates the double-decode risk.
         bookmarkBtn.dataset.link = article.link;
         bookmarkBtn.setAttribute("aria-label", "Toggle bookmark");
@@ -628,7 +628,7 @@
     // ---------------------------------------------------------------------------
 
     /**
-     * Load bookmarks defensively — validate that the stored value is an
+     * Load bookmarks defensively: validate that the stored value is an
      * array of strings, reject anything else, and never throw to the caller.
      */
     function loadBookmarks() {
@@ -657,7 +657,7 @@
     }
 
     function toggleBookmark(link) {
-        // Re-validate the URL before acting on it — belt-and-braces in case
+        // Re-validate the URL before acting on it, belt-and-braces in case
         // something slips through the data pipeline.
         if (!isSafeUrl(link)) {
             console.warn("Refused to bookmark unsafe URL:", link);
@@ -727,7 +727,7 @@
             if (!pill) return;
 
             // Validate the product value against the known list before
-            // assigning it to state — prevents spoofed data-product attributes
+            // assigning it to state. Prevents spoofed data-product attributes
             // (e.g. from a browser extension) from polluting the filter state.
             const productVal = pill.dataset.product;
             if (productVal !== "all" && !KNOWN_PRODUCT_IDS.has(productVal)) return;
@@ -745,7 +745,7 @@
             if (!btn) return;
 
             if (btn.dataset.action === "bookmark") {
-                // Read link directly from dataset — no decodeURIComponent needed.
+                // Read link directly from dataset, no decodeURIComponent needed.
                 toggleBookmark(btn.dataset.link);
                 return;
             }
