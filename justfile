@@ -2,7 +2,7 @@
 #
 # Install just with either:
 #   brew install just
-#   uv tool add rust-just     # then call recipes as: uv run just <recipe>
+#   uv tool install rust-just
 #
 # The terraform recipes wrap the LibreDevOpsHelpers engine functions so local work mirrors the
 # libre-devops/terraform-azure action: the same fmt, validate, tflint and trivy gates, the same
@@ -157,9 +157,9 @@ publish-vars:
 
 # --- Feeds ---------------------------------------------------------------------------------
 
-# Regenerate data/feeds.json and data/feed.xml in place, as the scheduled job does (az login first).
+# Regenerate data/ in place, as the scheduled job does (az login first, for the Message Center).
 feeds:
-    uv run --with-requirements scripts/requirements.txt python scripts/fetch_feeds.py
+    uv run --no-project --with-requirements scripts/requirements.txt python scripts/fetch_feeds.py
 
 # Same, but into a scratch directory, so the committed data files are left alone.
 feeds-dry:
@@ -167,24 +167,48 @@ feeds-dry:
     Set-StrictMode -Version Latest
     $ErrorActionPreference = 'Stop'
     $scratch = Join-Path ([System.IO.Path]::GetTempPath()) ("security-news-" + [guid]::NewGuid())
-    New-Item -ItemType Directory -Path $scratch | Out-Null
     try {
-        Push-Location $scratch
-        uv run --with-requirements '{{ justfile_directory() }}/scripts/requirements.txt' python '{{ justfile_directory() }}/scripts/fetch_feeds.py'
+        uv run --no-project --with-requirements scripts/requirements.txt python scripts/fetch_feeds.py --out $scratch
+        $code = $LASTEXITCODE
     }
     finally {
-        Pop-Location
         Remove-Item $scratch -Recurse -Force -ErrorAction SilentlyContinue
     }
+    exit $code
 
-# Format the Python with black, in place.
+# With no options it prints every item and writes nothing. It takes the script's own as well:
+# `just feeds-local --only sentinel,msrc --dry-run`, or `just feeds-local --out /tmp/feeds`.
+# Run the pipeline on the public feeds only, with no way to a tenant.
+[positional-arguments]
+feeds-local *options="--dry-run":
+    #!/usr/bin/env pwsh
+    Set-StrictMode -Version Latest
+    $ErrorActionPreference = 'Stop'
+    # The Message Center takes a token from this variable, then from the Azure CLI. An empty
+    # folder for the CLI has no login in it, so the script skips that source.
+    $env:MESSAGE_CENTER_ACCESS_TOKEN = $null
+    $env:AZURE_CONFIG_DIR = Join-Path ([System.IO.Path]::GetTempPath()) ("security-news-" + [guid]::NewGuid())
+    New-Item -ItemType Directory -Path $env:AZURE_CONFIG_DIR | Out-Null
+    try {
+        uv run --no-project --with-requirements scripts/requirements.txt python scripts/fetch_feeds.py @args
+        $code = $LASTEXITCODE
+    }
+    finally {
+        Remove-Item $env:AZURE_CONFIG_DIR -Recurse -Force -ErrorAction SilentlyContinue
+    }
+    exit $code
+
+# Run the Python tests. They need no network and no login.
+test-py:
+    uv run --no-project --with-requirements scripts/requirements.txt python -m unittest discover -s tests
+
+# Format the Python with the pinned black, in place.
 py-fmt:
-    uv run --with black black scripts/fetch_feeds.py
+    uv run --no-project --with-requirements scripts/requirements-dev.txt black scripts tests
 
-# Offline gates for the Python: black format check plus an import smoke test.
+# Check the Python's format with the same black.
 py-check:
-    uv run --with black black --check scripts/fetch_feeds.py
-    uv run --with-requirements scripts/requirements.txt python -c "import ast, pathlib; ast.parse(pathlib.Path('scripts/fetch_feeds.py').read_text()); print('fetch_feeds.py parses clean')"
+    uv run --no-project --with-requirements scripts/requirements-dev.txt black --check scripts tests
 
 # --- Site ----------------------------------------------------------------------------------
 
@@ -202,5 +226,5 @@ prose:
 test:
     node --test "scripts/tests/*.test.mjs"
 
-# Everything that can run offline: the Node tests, the Python gates and the Terraform gates.
-check: test py-check validate
+# Everything that can run offline: the tests, the Python format check and the Terraform gates.
+check: test test-py py-check validate

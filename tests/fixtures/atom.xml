@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shaped like a Jekyll blog and a release feed: one entry with both dates, one with only
+     "updated", as GitHub releases and the Google Cloud bulletins write it. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Example Atom blog</title>
+  <link href="https://example.com/" rel="alternate" type="text/html"/>
+  <id>https://example.com/feed.xml</id>
+  <updated>2026-12-20T10:00:00+00:00</updated>
+  <entry>
+    <title>A token that outlived its user</title>
+    <link href="https://example.com/token/" rel="alternate" type="text/html"/>
+    <id>https://example.com/token/</id>
+    <published>2026-12-10T12:00:00+00:00</published>
+    <updated>2026-12-20T10:00:00+01:00</updated>
+    <author><name>Example Author</name></author>
+    <summary type="html">&lt;p&gt;A made-up token in &lt;b&gt;Microsoft Entra&lt;/b&gt; kept working.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>v1.2.0</title>
+    <link href="https://example.com/releases/v1.2.0" rel="alternate" type="text/html"/>
+    <id>tag:example.com,2026:v1.2.0</id>
+    <updated>2026-12-15T00:17:23Z</updated>
+    <content type="html">&lt;h2&gt;Changes&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;One&lt;/li&gt;&lt;li&gt;Two&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>
